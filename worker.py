@@ -10,8 +10,8 @@ ROOT = Path(__file__).resolve().parent
 
 def load():
     release = json.loads((ROOT / "model/release.json").read_bytes())
-    if (release["training_version"], release["release_version"]) != ("R169", "1.2.1"):
-        raise ValueError("Expected ReelName 1.2.1 (R169)")
+    if (release["training_version"], release["release_version"]) != ("R169", "1.2.2"):
+        raise ValueError("Expected ReelName 1.2.2 (R169)")
     manifest = json.loads((ROOT / "model/manifest.json").read_bytes())
     for key, expected in manifest["files"].items():
         path = (ROOT / key).resolve()

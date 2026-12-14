@@ -1,9 +1,9 @@
-# 映名 ReelName 1.2.1 · R169 公开版
+# 映名 ReelName 1.2.2 · R169 公开版
 
-Windows x64 / .NET 10，随包提供本地 CPU 推理环境。开放下载，供非商业使用。第三方组件按各自许可使用，见 `tools/win-x64/licenses`。本版移除了外部片名库和相关索引，不包含原始训练记录。依赖片名库的数字片名、跨语言别名及拼写修复可能与研究版不同。
+Windows x64 / .NET 10，随包提供本地 CPU 推理环境。开放下载，供非商业使用。第三方组件按各自许可使用，见 `tools/win-x64/licenses`。本版默认使用本地片名索引，帮助区分数字片名、年份和季集，恢复别名、标点和分词。包内不含原始片名库或训练记录。在启动进程前设置环境变量 `REELNAME_TITLE_INDEXES=0` 可切换到 1.2.1 的无索引模式。
 
 ```powershell
-dotnet add package ReelName --version 1.2.1 --source .
+dotnet add package ReelName --version 1.2.2 --source .
 ```
 
 ```csharp

@@ -1,6 +1,6 @@
-# 映名 ReelName 1.2.1（R169）· Windows x64
+# 映名 ReelName 1.2.2（R169）· Windows x64
 
-本版开放下载，供非商业使用，不含外部片名库。完整解压，保留 `runtime` 目录，不需要安装 Python 或 .NET。命令在解压目录运行。
+本版开放下载，供非商业使用，默认启用本地片名索引，无需下载片名库。完整解压，保留 `runtime` 目录，不需要安装 Python 或 .NET。命令在解压目录运行。
 
 ```powershell
 .\ReelName.exe "Example.Show.S02E03-E05.1080p.mkv"
@@ -8,6 +8,8 @@
 '{"filename":"News.2025.12.14.1080p.mkv"}' | .\ReelName.exe --jsonl
 .\ReelName.exe --serve
 ```
+
+如需对照上一版，可在启动前设置 `$env:REELNAME_TITLE_INDEXES='0'`。删除该变量并重新启动即可恢复索引。
 
 使用 UTF-8。`--jsonl` 从标准输入逐行读取 JSON，解析时复用一个进程。`--serve` 默认在 `127.0.0.1:8776` 运行本地服务，未启用身份认证，请勿暴露到公网。`GET /health` 查询状态。`POST /parse` 的内容类型为 `application/json`，请求体与 JSON Lines 的每行对象相同。请求大小不超过 1 MiB。
 
