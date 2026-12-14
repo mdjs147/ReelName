@@ -1,0 +1,129 @@
+{"id":"Aniparse-0001","filename":"aim_for_the_top!_gunbuster-ep1.bd(h264.flac.10bit)[kaa][69eccdcf]","expected":{"title":"aim for the top! gunbuster"},"locators":["tests/fixtures/basic_episodes.py#L7"]}
+{"id":"Aniparse-0002","filename":"bakemonogatari - 01 (bd 1280x720 avc aacx2)","expected":{"title":"bakemonogatari"},"locators":["tests/fixtures/basic_episodes.py#L34"]}
+{"id":"Aniparse-0003","filename":"chrono crusade ep. 1-5","expected":{"title":"chrono crusade"},"locators":["tests/fixtures/basic_episodes.py#L62"]}
+{"id":"Aniparse-0004","filename":"cyborg 009 (1968) [tshs] episode 06 [30c15d62]","expected":{"title":"cyborg 009"},"locators":["tests/fixtures/basic_episodes.py#L70"]}
+{"id":"Aniparse-0005","filename":"dragon.ball.kai.-.01.-.1080p.bluray.x264.dhd","expected":{"title":"dragon ball kai"},"locators":["tests/fixtures/basic_episodes.py#L92"]}
+{"id":"Aniparse-0006","filename":"evangelion shin gekijouban q (bdrip 1920x1080 x264 flacx2 5.1ch)-ank","expected":{"title":"evangelion shin gekijouban q"},"locators":["tests/fixtures/basic_episodes.py#L120"]}
+{"id":"Aniparse-0007","filename":"evangelion the new movie q (bd 1280x720 avc aacx2 [5.1+2.0])","expected":{"title":"evangelion the new movie q"},"locators":["tests/fixtures/basic_episodes.py#L147"]}
+{"id":"Aniparse-0008","filename":"eve no jikan 2 [88f4f7f0]","expected":{"title":"eve no jikan"},"locators":["tests/fixtures/basic_episodes.py#L173"]}
+{"id":"Aniparse-0009","filename":"evobot.[watakushi]_akuma_no_riddle_-_01v2_[720p][69a307a2]","expected":{"title":"akuma no riddle"},"locators":["tests/fixtures/basic_episodes.py#L186"]}
+{"id":"Aniparse-0010","filename":"evangelion_1.0_you_are_[not]_alone_(1080p)_[@home]","expected":{"title":"evangelion 1.0 you are [not] alone"},"locators":["tests/fixtures/basic_episodes.py#L213"]}
+{"id":"Aniparse-0011","filename":"gekkan shoujo nozaki-kun [horriblesubs] (1080p)","expected":{"title":"gekkan shoujo nozaki-kun"},"locators":["tests/fixtures/basic_episodes.py#L230"]}
+{"id":"Aniparse-0012","filename":"juuni kokki ep.5","expected":{"title":"juuni kokki"},"locators":["tests/fixtures/basic_episodes.py#L247"]}
+{"id":"Aniparse-0013","filename":"juuousei_-_01_[black_sheep][hdtv_h264_aac][803da487]","expected":{"title":"juuousei"},"locators":["tests/fixtures/basic_episodes.py#L260"]}
+{"id":"Aniparse-0014","filename":"kotonoha no niwa (bd 1280x720 avc aacx3 [5.1+2.0+2.0] subx3)","expected":{"title":"kotonoha no niwa"},"locators":["tests/fixtures/basic_episodes.py#L286"]}
+{"id":"Aniparse-0015","filename":"macross frontier - sayonara no tsubasa (central anime, 720p) [46b35e25]","expected":{"title":"macross frontier - sayonara no tsubasa"},"locators":["tests/fixtures/basic_episodes.py#L314"]}
+{"id":"Aniparse-0016","filename":"magical girl lyrical nanoha a's - 01.dvd[h264.aac][dgz][7a8a7769]","expected":{"title":"magical girl lyrical nanoha a's"},"locators":["tests/fixtures/basic_episodes.py#L332"]}
+{"id":"Aniparse-0017","filename":"mary bell (dvd) - 01v2 [h-b]","expected":{"title":"mary bell"},"locators":["tests/fixtures/basic_episodes.py#L358"]}
+{"id":"Aniparse-0018","filename":"neko no ongaeshi - [hqr.remux-dualaudio][ntv.1280x692.h264](0cdc2145)","expected":{"title":"neko no ongaeshi"},"locators":["tests/fixtures/basic_episodes.py#L381"]}
+{"id":"Aniparse-0019","filename":"noein_[01_of_24]_[ru_jp]_[bodlerov_&_torrents_ru]","expected":{"title":"noein"},"locators":["tests/fixtures/basic_episodes.py#L408"]}
+{"id":"Aniparse-0020","filename":"the idolm@ster 765 pro to iu monogatari","expected":{"title":"the idolm@ster 765 pro to iu monogatari"},"locators":["tests/fixtures/basic_episodes.py#L430"]}
+{"id":"Aniparse-0021","filename":"[46620] re:zero kara hajimeru isekai seikatsu [1080p av1]","expected":{"title":"re:zero kara hajimeru isekai seikatsu"},"locators":["tests/fixtures/basic_episodes.py#L438"]}
+{"id":"Aniparse-0022","filename":"[akh-swe]_fullmetal_alchemist_(2009)_02v2_[h.264.aac][7b2c5e8b]","expected":{"title":"fullmetal alchemist"},"locators":["tests/fixtures/basic_episodes.py#L458"]}
+{"id":"Aniparse-0023","filename":"[anbu-menclave]_canaan_-_01_[1024x576_h.264_aac][12f00e89]","expected":{"title":"canaan"},"locators":["tests/fixtures/basic_episodes.py#L487"]}
+{"id":"Aniparse-0024","filename":"[anbu-umai]_haiyoru!_nyaru-ani_[596dd8e6]","expected":{"title":"haiyoru! nyaru-ani"},"locators":["tests/fixtures/basic_episodes.py#L516"]}
+{"id":"Aniparse-0025","filename":"[anbu]_princess_lover!_-_01_[2048a39a]","expected":{"title":"princess lover!"},"locators":["tests/fixtures/basic_episodes.py#L528"]}
+{"id":"Aniparse-0026","filename":"[aojiaozero][mangaka-san to assistant-san to the animation] ep02 [big][x264_aac][720p]","expected":{"title":"mangaka-san to assistant-san to the animation"},"locators":["tests/fixtures/basic_episodes.py#L545"]}
+{"id":"Aniparse-0027","filename":"[ayako]_infinite_stratos_-_is_-_01v2_[xvid][400p][29675b71]","expected":{"title":"infinite stratos - is"},"locators":["tests/fixtures/basic_episodes.py#L576"]}
+{"id":"Aniparse-0028","filename":"[b-g_&_m.3.3.w]_myself_yourself_12.dvd(h.264_dd2.0)_[cb2b37f1]","expected":{"title":"myself yourself"},"locators":["tests/fixtures/basic_episodes.py#L603"]}
+{"id":"Aniparse-0029","filename":"[bakawolf-m.3.3.w] special a 01 (h.264) [c83164b9]","expected":{"title":"special a"},"locators":["tests/fixtures/basic_episodes.py#L631"]}
+{"id":"Aniparse-0030","filename":"[bludragon] blue submarine no.6 (dvd, r2, dual audio) v3","expected":{"title":"blue submarine no.6"},"locators":["tests/fixtures/basic_episodes.py#L652"]}
+{"id":"Aniparse-0031","filename":"[ch] sword art online extra edition dual audio [bd 480p][10bith.264vorbis]","expected":{"title":"sword art online extra edition"},"locators":["tests/fixtures/basic_episodes.py#L670"]}
+{"id":"Aniparse-0032","filename":"[doremi].ro-kyu-bu!.ss.01.[c1b5ce5d]","expected":{"title":"ro-kyu-bu! ss"},"locators":["tests/fixtures/basic_episodes.py#L699"]}
+{"id":"Aniparse-0033","filename":"[e-haro raws] kore wa zombie desu ka - 03 (tv 1280x720 h264 aac) [888e4991]","expected":{"title":"kore wa zombie desu ka"},"locators":["tests/fixtures/basic_episodes.py#L716"]}
+{"id":"Aniparse-0034","filename":"[edomae subs] kore wa zombie desu ka episode 2","expected":{"title":"kore wa zombie desu ka"},"locators":["tests/fixtures/basic_episodes.py#L745"]}
+{"id":"Aniparse-0035","filename":"[elysium]sora.no.woto.ep07.5(bd.720p.aac)[c37580f8]","expected":{"title":"sora no woto"},"locators":["tests/fixtures/basic_episodes.py#L761"]}
+{"id":"Aniparse-0036","filename":"[erai-raws] one piece - 1000 [1080p][multiple subtitle][f2ae5ff6]","expected":{"title":"one piece"},"locators":["tests/fixtures/basic_episodes.py#L787"]}
+{"id":"Aniparse-0037","filename":"[erogaki-team]_nurse_witch_komugi-chan_magikarte_02.5_[902bb314]","expected":{"title":"nurse witch komugi-chan magikarte"},"locators":["tests/fixtures/basic_episodes.py#L813"]}
+{"id":"Aniparse-0038","filename":"[fbi] baby princess 3d paradise love 01v0 [bd][720p-aac][457cc066]","expected":{"title":"baby princess 3d paradise love"},"locators":["tests/fixtures/basic_episodes.py#L830"]}
+{"id":"Aniparse-0039","filename":"[fff] futsuu no joshikousei ga [locodol] yatte mita. - 01 [bad09c76]","expected":{"title":"futsuu no joshikousei ga [locodol] yatte mita."},"locators":["tests/fixtures/basic_episodes.py#L860"]}
+{"id":"Aniparse-0040","filename":"[fff] red data girl - 10v0 [29ea865b]","expected":{"title":"red data girl"},"locators":["tests/fixtures/basic_episodes.py#L877"]}
+{"id":"Aniparse-0041","filename":"[faggotryraws] bakuman - 01 (nhk e 848x480)","expected":{"title":"bakuman"},"locators":["tests/fixtures/basic_episodes.py#L895"]}
+{"id":"Aniparse-0042","filename":"[frostii]_nodame_cantabile_finale_-_00_[73ad0735]","expected":{"title":"nodame cantabile finale"},"locators":["tests/fixtures/basic_episodes.py#L920"]}
+{"id":"Aniparse-0043","filename":"[grimripper] koi kaze [dual audio] ep01 (c13cefe0)","expected":{"title":"koi kaze"},"locators":["tests/fixtures/basic_episodes.py#L937"]}
+{"id":"Aniparse-0044","filename":"[hakugetsu&mgrt][evangelion 3.0 you can (not) redo][480p][v0]","expected":{"title":"evangelion 3.0 you can (not) redo"},"locators":["tests/fixtures/basic_episodes.py#L957"]}
+{"id":"Aniparse-0045","filename":"[hard-boiled fs]fullmetalalchemist_09","expected":{"title":"fullmetalalchemist"},"locators":["tests/fixtures/basic_episodes.py#L977"]}
+{"id":"Aniparse-0046","filename":"[hien] kotoura-san - special short anime 'haruka's room' - 01 [bd 1080p h.264 10-bit aac][6b6be015]","expected":{"title":"kotoura-san - special short anime 'haruka's room'"},"locators":["tests/fixtures/basic_episodes.py#L993"]}
+{"id":"Aniparse-0047","filename":"[himatsubushi]_sora_no_woto_-_01_-_h264_-_720p_-_e83ad672","expected":{"title":"sora no woto"},"locators":["tests/fixtures/basic_episodes.py#L1023"]}
+{"id":"Aniparse-0048","filename":"[hiryuu] maji de watashi ni koi shinasai!! - 02 [720]","expected":{"title":"maji de watashi ni koi shinasai!!"},"locators":["tests/fixtures/basic_episodes.py#L1049"]}
+{"id":"Aniparse-0049","filename":"[horriblesubs] gintama - 111c [1080p]","expected":{"title":"gintama"},"locators":["tests/fixtures/basic_episodes.py#L1071"]}
+{"id":"Aniparse-0050","filename":"[horriblesubs] heroman - 10_(xvid_animesenshi)","expected":{"title":"heroman"},"locators":["tests/fixtures/basic_episodes.py#L1094"]}
+{"id":"Aniparse-0051","filename":"[horriblesubs] the world god only knows 2 - 03 [720p]","expected":{"title":"the world god only knows 2"},"locators":["tests/fixtures/basic_episodes.py#L1116"]}
+{"id":"Aniparse-0052","filename":"[horriblesubs] tower of druaga - sword of uruk - 04 [480p]","expected":{"title":"tower of druaga - sword of uruk"},"locators":["tests/fixtures/basic_episodes.py#L1138"]}
+{"id":"Aniparse-0053","filename":"[infantjedi] norn9 - norn + nonetto - 12","expected":{"title":"norn9 - norn + nonetto"},"locators":["tests/fixtures/basic_episodes.py#L1160"]}
+{"id":"Aniparse-0054","filename":"[judas] black clover - jump special anime festa 2018","expected":{"title":"black clover - jump special anime festa 2018"},"locators":["tests/fixtures/basic_episodes.py#L1176"]}
+{"id":"Aniparse-0055","filename":"[judas] boruto - ova - the day naruto became hokage","expected":{"title":"boruto - ova - the day naruto became hokage"},"locators":["tests/fixtures/basic_episodes.py#L1187"]}
+{"id":"Aniparse-0056","filename":"[judas] card captor sakura - the movie 2 - the sealed card","expected":{"title":"card captor sakura - the movie 2 - the sealed card"},"locators":["tests/fixtures/basic_episodes.py#L1198"]}
+{"id":"Aniparse-0057","filename":"[judas] initial d - extra stage 2 - sentimental white","expected":{"title":"initial d - extra stage 2 - sentimental white"},"locators":["tests/fixtures/basic_episodes.py#L1209"]}
+{"id":"Aniparse-0058","filename":"[judas] one piece - 1009v2","expected":{"title":"one piece"},"locators":["tests/fixtures/basic_episodes.py#L1220"]}
+{"id":"Aniparse-0059","filename":"[jumonji-giri]_[shinsen-subs][asf]_d.c.ii_da_capo_ii_ep01_(a1fc58a7)","expected":{"title":"d.c.ii da capo ii"},"locators":["tests/fixtures/basic_episodes.py#L1237"]}
+{"id":"Aniparse-0060","filename":"[klf]_d.gray-man_04v2","expected":{"title":"d.gray-man"},"locators":["tests/fixtures/basic_episodes.py#L1256"]}
+{"id":"Aniparse-0061","filename":"[kira-fansub] uchuu no stellvia ep 14 (bd h264 1280x960 24fps aac) [06ee7355]","expected":{"title":"uchuu no stellvia"},"locators":["tests/fixtures/basic_episodes.py#L1273"]}
+{"id":"Aniparse-0062","filename":"[lambda-delta]_umineko_no_naku_koro_ni_-_11_[848x480_h.264_aac][943106ad]","expected":{"title":"umineko no naku koro ni"},"locators":["tests/fixtures/basic_episodes.py#L1306"]}
+{"id":"Aniparse-0063","filename":"[mezashite] aikatsu! ‒ 100 [d035a39f]","expected":{"title":"aikatsu!"},"locators":["tests/fixtures/basic_episodes.py#L1335"]}
+{"id":"Aniparse-0064","filename":"[n logn fansubs] angel beats (9)","expected":{"title":"angel beats"},"locators":["tests/fixtures/basic_episodes.py#L1352"]}
+{"id":"Aniparse-0065","filename":"[namaenai] hidamari sketch x365 - 09a (dvd) [49874745]","expected":{"title":"hidamari sketch x365"},"locators":["tests/fixtures/basic_episodes.py#L1368"]}
+{"id":"Aniparse-0066","filename":"[nishi-taku] tamayura ~graduation photo~ movie part 1 [bd][720p][98965607]","expected":{"title":"tamayura ~graduation photo~ movie part 1"},"locators":["tests/fixtures/basic_episodes.py#L1389"]}
+{"id":"Aniparse-0067","filename":"[nubles] space battleship yamato 2199 (2012) episode 18 (720p 8 bit aac)[ba70ba9c]","expected":{"title":"space battleship yamato 2199"},"locators":["tests/fixtures/basic_episodes.py#L1407"]}
+{"id":"Aniparse-0068","filename":"[r-r] diebuster.ep1 (720p.hi10p.ac3) [82e36a36]","expected":{"title":"diebuster"},"locators":["tests/fixtures/basic_episodes.py#L1441"]}
+{"id":"Aniparse-0069","filename":"[rna]_sakura_taisen_new_york_ny_ep_2_[1590d378]","expected":{"title":"sakura taisen new york ny"},"locators":["tests/fixtures/basic_episodes.py#L1470"]}
+{"id":"Aniparse-0070","filename":"[rax]mezzo(dsa)_-_05_-_[x264_ogg]_[585d9971]","expected":{"title":"mezzo dsa"},"locators":["tests/fixtures/basic_episodes.py#L1487"]}
+{"id":"Aniparse-0071","filename":"[rakuda].gift.~eternal.rainbow~.01.dvd.h.264.vorbis","expected":{"title":"gift ~eternal rainbow~"},"locators":["tests/fixtures/basic_episodes.py#L1510"]}
+{"id":"Aniparse-0072","filename":"[redone] memories off 3.5 - 04 (dvd 10-bit)","expected":{"title":"memories off 3.5"},"locators":["tests/fixtures/basic_episodes.py#L1535"]}
+{"id":"Aniparse-0073","filename":"[reaktor] serial experiments lain - e01 [1080p][x265][10-bit][dual-audio]","expected":{"title":"serial experiments lain"},"locators":["tests/fixtures/basic_episodes.py#L1557"]}
+{"id":"Aniparse-0074","filename":"[ruri]no.6 01 [720p][h264][a956075c]","expected":{"title":"no.6"},"locators":["tests/fixtures/basic_episodes.py#L1587"]}
+{"id":"Aniparse-0075","filename":"[ss]_kemono_no_souja_erin_-_12_(1280x720_h264)_[0f5f884f]","expected":{"title":"kemono no souja erin"},"locators":["tests/fixtures/basic_episodes.py#L1614"]}
+{"id":"Aniparse-0076","filename":"[shinsen-subs]_macross_frontier_-_01b_[4d5ec315]","expected":{"title":"macross frontier"},"locators":["tests/fixtures/basic_episodes.py#L1640"]}
+{"id":"Aniparse-0077","filename":"[spoonsubs]_hidamari_sketch_x365_-_04.1_(dvd)[b6ce8458]","expected":{"title":"hidamari sketch x365"},"locators":["tests/fixtures/basic_episodes.py#L1658"]}
+{"id":"Aniparse-0078","filename":"[subdesu-h] swing out sisters complete version (720p x264 8bit ac3) [3abd57e6]","expected":{"title":"swing out sisters"},"locators":["tests/fixtures/basic_episodes.py#L1678"]}
+{"id":"Aniparse-0079","filename":"[tv-j] kidou senshi gundam uc unicorn - episode.02 [bd 1920x1080 h264+aac(5.1ch jp+en) +sub(jp-en-sp-fr-ch) chap]","expected":{"title":"kidou senshi gundam uc unicorn"},"locators":["tests/fixtures/basic_episodes.py#L1703"]}
+{"id":"Aniparse-0080","filename":"[taka]_fullmetal_alchemist_(2009)_04_[720p][40f2a957]","expected":{"title":"fullmetal alchemist"},"locators":["tests/fixtures/basic_episodes.py#L1748"]}
+{"id":"Aniparse-0081","filename":"[triad]_today_in_class_5-2_-_04","expected":{"title":"today in class 5-2"},"locators":["tests/fixtures/basic_episodes.py#L1776"]}
+{"id":"Aniparse-0082","filename":"[utw-thora] evangelion 3.33 you can (not) redo [bd][1080p,x264,flac][f2060cf5]","expected":{"title":"evangelion 3.33 you can (not) redo"},"locators":["tests/fixtures/basic_episodes.py#L1792"]}
+{"id":"Aniparse-0083","filename":"[utw-tmd]_summer_wars_[bd][h264-720p][truehd5.1][9f311dab]","expected":{"title":"summer wars"},"locators":["tests/fixtures/basic_episodes.py#L1816"]}
+{"id":"Aniparse-0084","filename":"[utw]_accel_world_-_ex01_[bd][h264-720p_aac][3e56ee18]","expected":{"title":"accel world - ex01"},"locators":["tests/fixtures/basic_episodes.py#L1841"]}
+{"id":"Aniparse-0085","filename":"[utw]_fate_zero_-_01_[bd][h264-720p_ac3][02a0491d]","expected":{"title":"fate zero"},"locators":["tests/fixtures/basic_episodes.py#L1865"]}
+{"id":"Aniparse-0086","filename":"[urusai]_bokura_ga_ita_01_[dvd_h264_ac3]_[bfce1627][fixed]","expected":{"title":"bokura ga ita"},"locators":["tests/fixtures/basic_episodes.py#L1894"]}
+{"id":"Aniparse-0087","filename":"[valdikss]_first_squad_the_morment_of_truth_[720x576_h264_dvdscr_eng_hardsub]","expected":{"title":"first squad the morment of truth"},"locators":["tests/fixtures/basic_episodes.py#L1920"]}
+{"id":"Aniparse-0088","filename":"[yoroshiku]_009-1_-_02_(h264)_[36d2444d]","expected":{"title":"009-1"},"locators":["tests/fixtures/basic_episodes.py#L1949"]}
+{"id":"Aniparse-0089","filename":"[yuurisan-subs]_darker_than_black_-_gemini_of_the_meteor_-_01v2_[65274fde].patch","expected":{"title":"darker than black - gemini of the meteor"},"locators":["tests/fixtures/basic_episodes.py#L1969"]}
+{"id":"Aniparse-0090","filename":"[zero-raws] shingeki no kyojin - 25 end (mbs 1280x720 x264 aac)","expected":{"title":"shingeki no kyojin"},"locators":["tests/fixtures/basic_episodes.py#L1987"]}
+{"id":"Aniparse-0091","filename":"[a4e]r.o.d_the_tv_01[divx5.2.1]","expected":{"title":"r.o.d the tv"},"locators":["tests/fixtures/basic_episodes.py#L2018"]}
+{"id":"Aniparse-0092","filename":"[fong] lupin iii - kutabare! nostradamus [bdrip.1080p.10bit.multiaudio]","expected":{"title":"lupin iii - kutabare! nostradamus"},"locators":["tests/fixtures/basic_episodes.py#L2037"]}
+{"id":"Aniparse-0093","filename":"[gg]_kimi_ni_todoke_2nd_season_-_00_[bf735bc4]","expected":{"title":"kimi ni todoke 2nd season"},"locators":["tests/fixtures/basic_episodes.py#L2060"]}
+{"id":"Aniparse-0094","filename":"[kito].nazca.episode.01.dvdrip.[x264.he-aac.{jpn}+sub{fr}]","expected":{"title":"nazca"},"locators":["tests/fixtures/basic_episodes.py#L2077"]}
+{"id":"Aniparse-0095","filename":"]akihitosubs] elfen lied - 12 [bd 1920x1080 x265 10bit 5.1 aac]","expected":{"title":"elfen lied"},"locators":["tests/fixtures/basic_episodes.py#L2103"]}
+{"id":"Aniparse-0096","filename":"Byousoku 5 Centimeter [Blu-ray][1920x1080 h.264][2.0ch AAC][softsubs]","expected":{"title":"Byousoku 5 Centimeter"},"locators":["tests/fixtures/basic_episodes.py#L2133"]}
+{"id":"Aniparse-0097","filename":"eve no jikan 2 [88f4f7f0]","expected":{"title":"eve no jikan 2"},"locators":["tests/fixtures/basic_episodes.py#L2165"]}
+{"id":"Aniparse-0098","filename":"[bludragon] blue submarine no.6 (dvd, r2, dual audio) v3","expected":{"title":"blue submarine no.6"},"locators":["tests/fixtures/basic_episodes.py#L2182"]}
+{"id":"Aniparse-0099","filename":"[ruri]no.6 01 [720p][h264][a956075c]","expected":{"title":"no.6"},"locators":["tests/fixtures/basic_episodes.py#L2207"]}
+{"id":"Aniparse-0100","filename":"after war gundam x - 1x03 - my mount is fierce!","expected":{"title":"after war gundam x"},"locators":["tests/fixtures/seasons.py#L4"]}
+{"id":"Aniparse-0101","filename":"attack on titan season 3","expected":{"title":"attack on titan"},"locators":["tests/fixtures/seasons.py#L23"]}
+{"id":"Aniparse-0102","filename":"ghost_in_the_shell_stand_alone_complex_2nd_gig_ep05v2_excavation_[720p,hdtv,x264,aac_5.1]_-_thora","expected":{"title":"ghost in the shell stand alone complex 2nd gig"},"locators":["tests/fixtures/seasons.py#L36"]}
+{"id":"Aniparse-0103","filename":"hayate no gotoku 2nd season 24 (blu-ray 1080p) [chihiro]","expected":{"title":"hayate no gotoku"},"locators":["tests/fixtures/seasons.py#L70"]}
+{"id":"Aniparse-0104","filename":"mobile_suit_gundam_00_season_2_ep07_a_reunion_and_a_parting_[1080p,bluray,x264]_-_thora","expected":{"title":"mobile suit gundam 00"},"locators":["tests/fixtures/seasons.py#L100"]}
+{"id":"Aniparse-0105","filename":"noragami - s02e06 - what must be done [episode 6]","expected":{"title":"noragami"},"locators":["tests/fixtures/seasons.py#L134"]}
+{"id":"Aniparse-0106","filename":"ookiku furikabutte s2 - 09 (central anime) [bd841253]","expected":{"title":"ookiku furikabutte"},"locators":["tests/fixtures/seasons.py#L153"]}
+{"id":"Aniparse-0107","filename":"the irregular at magic high school - s01e01- enrollment part i","expected":{"title":"the irregular at magic high school"},"locators":["tests/fixtures/seasons.py#L175"]}
+{"id":"Aniparse-0108","filename":"toradora! s01e03-your song","expected":{"title":"toradora!"},"locators":["tests/fixtures/seasons.py#L194"]}
+{"id":"Aniparse-0109","filename":"[(´• ω •`)] nintama rantarou - s23e1821 - buddhist priest-sama is a ninja","expected":{"title":"nintama rantarou"},"locators":["tests/fixtures/seasons.py#L213"]}
+{"id":"Aniparse-0110","filename":"[0x539] somali and the forest spirit - s01e01 (web 1080p hi10p aac) [bb7c6531]","expected":{"title":"somali and the forest spirit"},"locators":["tests/fixtures/seasons.py#L235"]}
+{"id":"Aniparse-0111","filename":"[dragsterps] devilman crybaby s01e04 [720p] [multi-audio] [multi-subs] [24b349d4]","expected":{"title":"devilman crybaby"},"locators":["tests/fixtures/seasons.py#L272"]}
+{"id":"Aniparse-0112","filename":"[ember] natsu no arashi! - s01e01-playback part 2 [bd00f464]","expected":{"title":"natsu no arashi!"},"locators":["tests/fixtures/seasons.py#L306"]}
+{"id":"Aniparse-0113","filename":"[horriblesubs] mob psycho 100 s2 - 07 [1080p]","expected":{"title":"mob psycho 100"},"locators":["tests/fixtures/seasons.py#L329"]}
+{"id":"Aniparse-0114","filename":"[judas] aharen-san wa hakarenai - s01e06v2","expected":{"title":"aharen-san wa hakarenai"},"locators":["tests/fixtures/seasons.py#L356"]}
+{"id":"Aniparse-0115","filename":"[judas] grisaia no kajitsu - s01s02","expected":{"title":"grisaia no kajitsu"},"locators":["tests/fixtures/seasons.py#L378"]}
+{"id":"Aniparse-0116","filename":"[judas] one punch man - s01ova02","expected":{"title":"one punch man"},"locators":["tests/fixtures/seasons.py#L397"]}
+{"id":"Aniparse-0117","filename":"[judas] one-punch man season 1 ova - 05","expected":{"title":"one-punch man"},"locators":["tests/fixtures/seasons.py#L419"]}
+{"id":"Aniparse-0118","filename":"[sfw]_queen's_blade_s2","expected":{"title":"queen's blade"},"locators":["tests/fixtures/seasons.py#L441"]}
+{"id":"Aniparse-0119","filename":"[zza] nanatsu no taizai - s03 - kamigami no gekirin - 21 [1080p.x265]","expected":{"title":"nanatsu no taizai"},"locators":["tests/fixtures/seasons.py#L457"]}
+{"id":"Aniparse-0120","filename":"A.Certain.Scientific.Railgun.S02.1080p-Hi10p.BluRay.FLAC2.0.x264-CTR (English Dubbed Dual Audio)","expected":{"title":"A Certain Scientific Railgun"},"locators":["tests/fixtures/seasons.py#L487"]}
+{"id":"Aniparse-0121","filename":"[judas] amanchu! s1 - ending","expected":{"title":"amanchu!"},"locators":["tests/fixtures/seasons.py#L524"]}
+{"id":"Aniparse-0122","filename":"detective conan - 316-317 [dctp][2411959b]","expected":{"title":"detective conan"},"locators":["tests/fixtures/ranges.py#L4"]}
+{"id":"Aniparse-0123","filename":"dragon_ball_z_movies_8_&_10_[720p,bluray,dts,x264]_-_thora","expected":{"title":"dragon ball z movies 8 & 10"},"locators":["tests/fixtures/ranges.py#L26"]}
+{"id":"Aniparse-0124","filename":"to_aru_kagaku_no_railgun_13-15_[bd_1080p][atsa]","expected":{"title":"to aru kagaku no railgun"},"locators":["tests/fixtures/ranges.py#L52"]}
+{"id":"Aniparse-0125","filename":"[horriblesubs] momokuri - 01+02 [720p]","expected":{"title":"momokuri"},"locators":["tests/fixtures/ranges.py#L79"]}
+{"id":"Aniparse-0126","filename":"[horriblesubs] tsukimonogatari - (01-04) [1080p]","expected":{"title":"tsukimonogatari"},"locators":["tests/fixtures/ranges.py#L104"]}
+{"id":"Aniparse-0127","filename":"[judas] gintama - s01e01-e02 (025-026)","expected":{"title":"gintama"},"locators":["tests/fixtures/ranges.py#L131"]}
+{"id":"Aniparse-0128","filename":"[tsundere] hyouka - 01v2-04 [bdrip h264 1920x1080 10bit flac]","expected":{"title":"hyouka"},"locators":["tests/fixtures/ranges.py#L157"]}
+{"id":"Aniparse-0129","filename":"[horriblesubs] momokuri - 01+07 [720p]","expected":{"title":"momokuri"},"locators":["tests/fixtures/ranges.py#L195"]}

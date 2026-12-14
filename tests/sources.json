@@ -1,0 +1,65 @@
+{
+  "Aniparse": {
+    "cases": 129,
+    "license": "MPL-2.0",
+    "notice": "licenses/Aniparse-MPL-2.0.txt",
+    "repository": "https://github.com/MeGaNeKoS/Aniparse",
+    "revision": "a95d0cee486db93ac5570bfd6136bc992920698e"
+  },
+  "Anitomy": {
+    "cases": 249,
+    "license": "MPL-2.0",
+    "notice": "licenses/MPL-2.0.txt",
+    "repository": "https://github.com/erengy/anitomy",
+    "revision": "8498b538f5ddeedaef1b3fa5ad4bf6d67dd67d35"
+  },
+  "AutoBangumi": {
+    "cases": 67,
+    "license": "MIT",
+    "notice": "licenses/AutoBangumi-MIT.txt",
+    "repository": "https://github.com/EstrellaXD/Auto_Bangumi",
+    "revision": "a091029c252077cf286c4f375b6cfe7b85193bdd"
+  },
+  "BangumiParser": {
+    "cases": 12,
+    "license": "MIT",
+    "notice": "licenses/BangumiParser-MIT.txt",
+    "repository": "https://github.com/easybangumiorg/bangumi-parser",
+    "revision": "c45a80cf45801596caf6665ad085dca319adf137"
+  },
+  "GuessIt": {
+    "cases": 899,
+    "license": "LGPL-3.0",
+    "notice": "licenses/LGPL-3.0.txt",
+    "repository": "https://github.com/guessit-io/guessit",
+    "revision": "6eb95dc39931a96c0573b387a04ec3db9eb655b3"
+  },
+  "Jellyfin": {
+    "cases": 110,
+    "license": "GPL-2.0",
+    "notice": "licenses/Jellyfin-GPL-2.0.txt",
+    "repository": "https://github.com/jellyfin/jellyfin",
+    "revision": "51a3e2d462f9417ab9302b07e220b3eceb503143"
+  },
+  "ParseTorrentTitle": {
+    "cases": 407,
+    "license": "MIT",
+    "notice": "licenses/ParseTorrentTitle-MIT.txt",
+    "repository": "https://github.com/platelminto/parse-torrent-title",
+    "revision": "4e793868512074e49c78e5b714d072f748ab9dc1"
+  },
+  "Radarr": {
+    "cases": 100,
+    "license": "GPL-3.0",
+    "notice": "licenses/GPL-3.0.txt",
+    "repository": "https://github.com/Radarr/Radarr",
+    "revision": "3d5216c8966bafbf5df9cf780edc452347b3d75e"
+  },
+  "Sonarr": {
+    "cases": 686,
+    "license": "GPL-3.0",
+    "notice": "licenses/GPL-3.0.txt",
+    "repository": "https://github.com/Sonarr/Sonarr",
+    "revision": "03f822c78293981e6e1459fbce59d11476b2107f"
+  }
+}

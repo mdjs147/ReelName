@@ -1,0 +1,899 @@
+{"id":"GuessIt-0001","filename":"Fear.and.Loathing.in.Las.Vegas.720p.HDDVD.DTS.x264-ESiR.mkv","expected":{"title":"Fear and Loathing in Las Vegas"},"locators":["guessit/test/movies.yml#L4"]}
+{"id":"GuessIt-0002","filename":"El.dia.de.la.bestia.DVDrip.Spanish.DivX.by.Artik[SEDG].avi","expected":{"title":"El Dia de la Bestia"},"locators":["guessit/test/movies.yml#L14"]}
+{"id":"GuessIt-0003","filename":"Dark.City.(1998).DC.BDRip.720p.DTS.X264-CHD.mkv","expected":{"title":"Dark City"},"locators":["guessit/test/movies.yml#L24"]}
+{"id":"GuessIt-0004","filename":"Sin.City.2005.BDRip.720p.x264.AC3-SEPTiC.mkv","expected":{"title":"Sin City"},"locators":["guessit/test/movies.yml#L34"]}
+{"id":"GuessIt-0005","filename":"Borat.(2006).R5.PROPER.REPACK.DVDRip.XviD-PUKKA.avi","expected":{"title":"Borat"},"locators":["guessit/test/movies.yml#L44"]}
+{"id":"GuessIt-0006","filename":"Enter.the.Void.2009.2in1.1080p.BluRay.DD5.1.x264-EbP.mkv","expected":{"title":"Enter the Void"},"locators":["guessit/test/movies.yml#L53"]}
+{"id":"GuessIt-0007","filename":"[XCT].Le.Prestige.(The.Prestige).DVDRip.[x264.HP.He-Aac.{Fr-Eng}.St{Fr-Eng}.Chaps].mkv","expected":{"title":"Le Prestige"},"locators":["guessit/test/movies.yml#L63"]}
+{"id":"GuessIt-0008","filename":"Battle.Royale.(Batoru.Rowaiaru).(2000).(Special.Edition).CD1of2.DVDRiP.XviD-[ZeaL].avi","expected":{"title":"Battle Royale"},"locators":["guessit/test/movies.yml#L75"]}
+{"id":"GuessIt-0009","filename":"Brazil_Criterion_Edition_(1985).CD2.avi","expected":{"title":"Brazil"},"locators":["guessit/test/movies.yml#L86"]}
+{"id":"GuessIt-0010","filename":"Picnic.at.Hanging.Rock.1975.Criterion.Collection.1080p.BluRay.x264.DTS-WiKi.mkv","expected":{"title":"Picnic at Hanging Rock"},"locators":["guessit/test/movies.yml#L92"]}
+{"id":"GuessIt-0011","filename":"[XCT] Persepolis [H264+Aac-128(Fr-Eng)+ST(Fr-Eng)+Ind].mkv","expected":{"title":"Persepolis"},"locators":["guessit/test/movies.yml#L97"]}
+{"id":"GuessIt-0012","filename":"Toy Story [HDTV 720p English-Spanish].mkv","expected":{"title":"Toy Story"},"locators":["guessit/test/movies.yml#L106"]}
+{"id":"GuessIt-0013","filename":"Office.Space.[Dual-DVDRip].[Spanish-English].[XviD-AC3-AC3].[by.Oswald].avi","expected":{"title":"Office Space"},"locators":["guessit/test/movies.yml#L113"]}
+{"id":"GuessIt-0014","filename":"Wild.Zero.DVDivX-EPiC.avi","expected":{"title":"Wild Zero"},"locators":["guessit/test/movies.yml#L122"]}
+{"id":"GuessIt-0015","filename":"Baraka_Edition_Collector.avi","expected":{"title":"Baraka"},"locators":["guessit/test/movies.yml#L128"]}
+{"id":"GuessIt-0016","filename":"Blade.Runner.(1982).(Director's.Cut).CD1.DVDRip.XviD.AC3-WAF.avi","expected":{"title":"Blade Runner"},"locators":["guessit/test/movies.yml#L132"]}
+{"id":"GuessIt-0017","filename":"UsaBit.com_esd-americanbh.avi","expected":{"title":"American The Bill Hicks Story"},"locators":["guessit/test/movies.yml#L143"]}
+{"id":"GuessIt-0018","filename":"wthd-cab.avi","expected":{"title":"Charlie And Boots"},"locators":["guessit/test/movies.yml#L152"]}
+{"id":"GuessIt-0019","filename":"(1)The Girl With The Dragon Tattoo (2009) BRrip 720 AAC x264.mkv","expected":{"title":"The Girl With The Dragon Tattoo"},"locators":["guessit/test/movies.yml#L159"]}
+{"id":"GuessIt-0020","filename":"arw-repack-greenberg.dvdrip.xvid.avi","expected":{"title":"Greenberg"},"locators":["guessit/test/movies.yml#L170"]}
+{"id":"GuessIt-0021","filename":"Fr - Paris 2054, Renaissance (2005) - De Christian Volckman - (Film Divx Science Fiction Fantastique Thriller Policier N&B).avi","expected":{"title":"Paris 2054, Renaissance"},"locators":["guessit/test/movies.yml#L179"]}
+{"id":"GuessIt-0022","filename":"[阿维达].Avida.2006.FRENCH.DVDRiP.XViD-PROD.avi","expected":{"title":"Avida"},"locators":["guessit/test/movies.yml#L185"]}
+{"id":"GuessIt-0023","filename":"dmd-aw.avi","expected":{"title":"Alice in Wonderland"},"locators":["guessit/test/movies.yml#L194"]}
+{"id":"GuessIt-0024","filename":"personnea_mp.avi","expected":{"title":"Ne Le Dis A Personne"},"locators":["guessit/test/movies.yml#L201"]}
+{"id":"GuessIt-0025","filename":"Enki Bilal - Bunker Palace Hotel (Fr Vhs Rip).avi","expected":{"title":"Bunker Palace Hôtel"},"locators":["guessit/test/movies.yml#L206"]}
+{"id":"GuessIt-0026","filename":"21.(2008).DVDRip.x264.AC3-FtS.[sharethefiles.com].mkv","expected":{"title":"21"},"locators":["guessit/test/movies.yml#L213"]}
+{"id":"GuessIt-0027","filename":"9.2009.Blu-ray.DTS.720p.x264.HDBRiSe.[sharethefiles.com].mkv","expected":{"title":"9"},"locators":["guessit/test/movies.yml#L223"]}
+{"id":"GuessIt-0028","filename":"Mamma.Mia.2008.DVDRip.AC3.XviD-CrazyTeam.avi","expected":{"title":"Mamma Mia"},"locators":["guessit/test/movies.yml#L233"]}
+{"id":"GuessIt-0029","filename":"MASH.(1970).[Divx.5.02][Dual-Subtitulos][DVDRip].ogm","expected":{"title":"MASH"},"locators":["guessit/test/movies.yml#L242"]}
+{"id":"GuessIt-0030","filename":"09.03.08.The.Doors.(1991).BDRip.720p.AC3.X264-HiS@SiLUHD-English.[sharethefiles.com].mkv","expected":{"title":"The Doors"},"locators":["guessit/test/movies.yml#L249"]}
+{"id":"GuessIt-0031","filename":"08.03.09.The.Doors.(1991).BDRip.720p.AC3.X264-HiS@SiLUHD-English.[sharethefiles.com].mkv","expected":{"title":"The Doors"},"locators":["guessit/test/movies.yml#L262"]}
+{"id":"GuessIt-0032","filename":"video_ts-ratatouille.srt","expected":{"title":"Ratatouille"},"locators":["guessit/test/movies.yml#L276"]}
+{"id":"GuessIt-0033","filename":"Comme.Une.Image.FRENCH.DVDRiP.XViD-NTK.par-www.divx-overnet.com.avi","expected":{"title":"Comme une Image"},"locators":["guessit/test/movies.yml#L284"]}
+{"id":"GuessIt-0034","filename":"Fantastic.Mr.Fox.2009.DVDRip.{x264+LC-AAC.5.1}{Fr-Eng}{Sub.Fr-Eng}-™.[sharethefiles.com].mkv","expected":{"title":"Fantastic Mr Fox"},"locators":["guessit/test/movies.yml#L294"]}
+{"id":"GuessIt-0035","filename":"i-smwhr.avi","expected":{"title":"Somewhere"},"locators":["guessit/test/movies.yml#L307"]}
+{"id":"GuessIt-0036","filename":"Moon_(2009).mkv","expected":{"title":"Moon"},"locators":["guessit/test/movies.yml#L315"]}
+{"id":"GuessIt-0037","filename":"Moon_(2009)-x02-Making_Of.mkv","expected":{"title":"Moon"},"locators":["guessit/test/movies.yml#L319"]}
+{"id":"GuessIt-0038","filename":"James_Bond-f17-Goldeneye.mkv","expected":{"title":"Goldeneye"},"locators":["guessit/test/movies.yml#L325"]}
+{"id":"GuessIt-0039","filename":"F1.The.Movie.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-BYNDR.mkv","expected":{"title":"F1 The Movie"},"locators":["guessit/test/movies.yml#L332"]}
+{"id":"GuessIt-0040","filename":"F1.2024.1080p.mkv","expected":{"title":"F1"},"locators":["guessit/test/movies.yml#L337"]}
+{"id":"GuessIt-0041","filename":"James_Bond-f21-Casino_Royale.mkv","expected":{"title":"Casino Royale"},"locators":["guessit/test/movies.yml#L357"]}
+{"id":"GuessIt-0042","filename":"James_Bond-f21-Casino_Royale-x01-Becoming_Bond.mkv","expected":{"title":"Casino Royale"},"locators":["guessit/test/movies.yml#L362"]}
+{"id":"GuessIt-0043","filename":"James_Bond-f21-Casino_Royale-x02-Stunts.mkv","expected":{"title":"Casino Royale"},"locators":["guessit/test/movies.yml#L369"]}
+{"id":"GuessIt-0044","filename":"OSS_117--Cairo,_Nest_of_Spies.mkv","expected":{"title":"OSS 117"},"locators":["guessit/test/movies.yml#L376"]}
+{"id":"GuessIt-0045","filename":"The Godfather Part 3.mkv","expected":{"title":"The Godfather","part":3},"locators":["guessit/test/movies.yml#L380"]}
+{"id":"GuessIt-0046","filename":"The Godfather Part III.mkv","expected":{"title":"The Godfather","part":3},"locators":["guessit/test/movies.yml#L381"]}
+{"id":"GuessIt-0047","filename":"Foobar Part VI.mkv","expected":{"title":"Foobar","part":6},"locators":["guessit/test/movies.yml#L385"]}
+{"id":"GuessIt-0048","filename":"The_Insider-(1999)-x02-60_Minutes_Interview-1996.mp4","expected":{"title":"The Insider"},"locators":["guessit/test/movies.yml#L389"]}
+{"id":"GuessIt-0049","filename":"Rush.._Beyond_The_Lighted_Stage-x09-Between_Sun_and_Moon-2002_Hartford.mkv","expected":{"title":"Rush Beyond The Lighted Stage"},"locators":["guessit/test/movies.yml#L395"]}
+{"id":"GuessIt-0050","filename":"Indiana.Jones.and.the.Temple.of.Doom.1984.HDTV.720p.x264.AC3.5.1-REDµX.mkv","expected":{"title":"Indiana Jones and the Temple of Doom"},"locators":["guessit/test/movies.yml#L401"]}
+{"id":"GuessIt-0051","filename":"The.Director’s.Notebook.2006.Blu-Ray.x264.DXVA.720p.AC3-de[42].mkv","expected":{"title":"The Director’s Notebook"},"locators":["guessit/test/movies.yml#L411"]}
+{"id":"GuessIt-0052","filename":"ano-cosmo.720p.mkv","expected":{"title":"Cosmopolis"},"locators":["guessit/test/movies.yml#L422"]}
+{"id":"GuessIt-0053","filename":"La.Science.Des.Reves.FRENCH.DVDRip.XviD-MP-AceBot.avi","expected":{"title":"La Science des Rêves"},"locators":["guessit/test/movies.yml#L431"]}
+{"id":"GuessIt-0054","filename":"The_Italian_Job.mkv","expected":{"title":"The Italian Job"},"locators":["guessit/test/movies.yml#L441"]}
+{"id":"GuessIt-0055","filename":"The.Rum.Diary.2011.1080p.BluRay.DTS.x264.D-Z0N3.mkv","expected":{"title":"The Rum Diary"},"locators":["guessit/test/movies.yml#L444"]}
+{"id":"GuessIt-0056","filename":"Life.Of.Pi.2012.1080p.BluRay.DTS.x264.D-Z0N3.mkv","expected":{"title":"Life Of Pi"},"locators":["guessit/test/movies.yml#L453"]}
+{"id":"GuessIt-0057","filename":"The.Kings.Speech.2010.1080p.BluRay.DTS.x264.D Z0N3.mkv","expected":{"title":"The Kings Speech"},"locators":["guessit/test/movies.yml#L462"]}
+{"id":"GuessIt-0058","filename":"Street.Kings.2008.BluRay.1080p.DTS.x264.dxva EuReKA.mkv","expected":{"title":"Street Kings"},"locators":["guessit/test/movies.yml#L471"]}
+{"id":"GuessIt-0059","filename":"2001.A.Space.Odyssey.1968.HDDVD.1080p.DTS.x264.dxva EuReKA.mkv","expected":{"title":"2001 A Space Odyssey"},"locators":["guessit/test/movies.yml#L481"]}
+{"id":"GuessIt-0060","filename":"2012.2009.720p.BluRay.x264.DTS WiKi.mkv","expected":{"title":"2012"},"locators":["guessit/test/movies.yml#L491"]}
+{"id":"GuessIt-0061","filename":"XD607ebb-BRc59935-5155473f-1c5f49.avi","expected":{"title":"Dead Man Down"},"locators":["guessit/test/movies.yml#L500"]}
+{"id":"GuessIt-0062","filename":"Pacific.Rim.3D.2013.COMPLETE.BLURAY-PCH.avi","expected":{"title":"Pacific Rim"},"locators":["guessit/test/movies.yml#L510"]}
+{"id":"GuessIt-0063","filename":"Immersion.French.2011.STV.READNFO.QC.FRENCH.ENGLISH.NTSC.DVDR.nfo","expected":{"title":"Immersion French"},"locators":["guessit/test/movies.yml#L519"]}
+{"id":"GuessIt-0064","filename":"Immersion.French.2011.STV.READNFO.QC.FRENCH.NTSC.DVDR.nfo","expected":{"title":"Immersion French"},"locators":["guessit/test/movies.yml#L528"]}
+{"id":"GuessIt-0065","filename":"Immersion.French.2011.STV.READNFO.QC.NTSC.DVDR.nfo","expected":{"title":"Immersion"},"locators":["guessit/test/movies.yml#L535"]}
+{"id":"GuessIt-0066","filename":"French.Immersion.2011.STV.READNFO.QC.ENGLISH.NTSC.DVDR.nfo","expected":{"title":"French Immersion"},"locators":["guessit/test/movies.yml#L542"]}
+{"id":"GuessIt-0067","filename":"Howl's_Moving_Castle_(2004)_[720p,HDTV,x264,DTS]-FlexGet.avi","expected":{"title":"Howl's Moving Castle"},"locators":["guessit/test/movies.yml#L549"]}
+{"id":"GuessIt-0068","filename":"Pirates de langkasuka.2008.FRENCH.1920X1080.h264.AVC.AsiaRa.mkv","expected":{"title":"Pirates de langkasuka"},"locators":["guessit/test/movies.yml#L558"]}
+{"id":"GuessIt-0069","filename":"Masala (2013) Telugu Movie HD DVDScr XviD - Exclusive.avi","expected":{"title":"Masala"},"locators":["guessit/test/movies.yml#L566"]}
+{"id":"GuessIt-0070","filename":"Django Unchained 2012 DVDSCR X264 AAC-P2P.nfo","expected":{"title":"Django Unchained"},"locators":["guessit/test/movies.yml#L574"]}
+{"id":"GuessIt-0071","filename":"Ejecutiva.En.Apuros(2009).BLURAY.SCR.Xvid.Spanish.LanzamientosD.nfo","expected":{"title":"Ejecutiva En Apuros"},"locators":["guessit/test/movies.yml#L583"]}
+{"id":"GuessIt-0072","filename":"Die.Schluempfe.2.German.DL.1080p.BluRay.x264-EXQUiSiTE.mkv","expected":{"title":"Die Schluempfe 2"},"locators":["guessit/test/movies.yml#L591"]}
+{"id":"GuessIt-0073","filename":"Rocky 1976 French SubForced BRRip x264 AC3-FUNKY.mkv","expected":{"title":"Rocky"},"locators":["guessit/test/movies.yml#L601"]}
+{"id":"GuessIt-0074","filename":"REDLINE (BD 1080p H264 10bit FLAC) [3xR].mkv","expected":{"title":"REDLINE"},"locators":["guessit/test/movies.yml#L611"]}
+{"id":"GuessIt-0075","filename":"The.Lizzie.McGuire.Movie.(2003).HR.DVDRiP.avi","expected":{"title":"The Lizzie McGuire Movie"},"locators":["guessit/test/movies.yml#L619"]}
+{"id":"GuessIt-0076","filename":"Hua.Mulan.BRRIP.MP4.x264.720p-HR.avi","expected":{"title":"Hua Mulan"},"locators":["guessit/test/movies.yml#L625"]}
+{"id":"GuessIt-0077","filename":"Dr.Seuss.The.Lorax.2012.DVDRip.LiNE.XviD.AC3.HQ.Hive-CM8.mp4","expected":{"title":"Dr Seuss The Lorax"},"locators":["guessit/test/movies.yml#L633"]}
+{"id":"GuessIt-0078","filename":"Star Wars： Episode IV - A New Hope (2004) Special Edition.MKV","expected":{"title":"Star Wars: Episode IV"},"locators":["guessit/test/movies.yml#L643"]}
+{"id":"GuessIt-0079","filename":"Dr.LiNE.The.Lorax.2012.DVDRip.LiNE.XviD.AC3.HQ.Hive-CM8.mp4","expected":{"title":"Dr LiNE The Lorax"},"locators":["guessit/test/movies.yml#L649"]}
+{"id":"GuessIt-0080","filename":"Dr.LiNE.The.Lorax.2012.DVDRip.XviD.AC3.HQ.Hive-CM8.mp4","expected":{"title":"Dr LiNE The Lorax"},"locators":["guessit/test/movies.yml#L659"]}
+{"id":"GuessIt-0081","filename":"entre.ciel.et.terre.(1994).dvdrip.h264.aac-psypeon.avi","expected":{"title":"entre ciel et terre"},"locators":["guessit/test/movies.yml#L678"]}
+{"id":"GuessIt-0082","filename":"Yves.Saint.Laurent.2013.FRENCH.DVDSCR.MD.XviD-ViVARiUM.avi","expected":{"title":"Yves Saint Laurent"},"locators":["guessit/test/movies.yml#L687"]}
+{"id":"GuessIt-0083","filename":"Echec et Mort - Hard to Kill - Steven Seagal Multi 1080p BluRay x264 CCATS.avi","expected":{"title":"Echec et Mort"},"locators":["guessit/test/movies.yml#L696"]}
+{"id":"GuessIt-0084","filename":"Lindon (MKV 1080p tvripHD).mkv","expected":{"title":"Paparazzi"},"locators":["guessit/test/movies.yml#L707"]}
+{"id":"GuessIt-0085","filename":"some.movie.720p.bluray.x264-mind.mkv","expected":{"title":"some movie"},"locators":["guessit/test/movies.yml#L718"]}
+{"id":"GuessIt-0086","filename":"Dr LiNE The Lorax 720p h264 BluRay.mkv","expected":{"title":"Dr LiNE The Lorax"},"locators":["guessit/test/movies.yml#L725"]}
+{"id":"GuessIt-0087","filename":"Elle.s.en.va.720p.mkv","expected":{"title":"Elle s en va"},"locators":["guessit/test/movies.yml#L748"]}
+{"id":"GuessIt-0088","filename":"FooBar.7.PDTV-FlexGet.mkv","expected":{"title":"FooBar 7"},"locators":["guessit/test/movies.yml#L752"]}
+{"id":"GuessIt-0089","filename":"FooBar.7.PDTV-FlexGet.mkv","expected":{"title":"FooBar","episodes":[7]},"locators":["guessit/test/episodes.yml#L1012"]}
+{"id":"GuessIt-0090","filename":"h265 - HEVC Riddick Unrated Director Cut French 1080p DTS.mkv","expected":{"title":"Riddick"},"locators":["guessit/test/movies.yml#L757"]}
+{"id":"GuessIt-0091","filename":"[h265 - HEVC] Riddick Unrated Director Cut French [1080p DTS].mkv","expected":{"title":"Riddick"},"locators":["guessit/test/movies.yml#L765"]}
+{"id":"GuessIt-0092","filename":"Barbecue-2014-French-mHD-1080p.mkv","expected":{"title":"Barbecue"},"locators":["guessit/test/movies.yml#L1982"]}
+{"id":"GuessIt-0093","filename":"Underworld Quadrilogie VO+VFF+VFQ 1080p HDlight.x264~Tonyk~Monde Infernal.mkv","expected":{"title":"Underworld Quadrilogie"},"locators":["guessit/test/movies.yml#L780"]}
+{"id":"GuessIt-0094","filename":"Movie.2020.VOF.1080p.WEB.H264-GRP.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L788"]}
+{"id":"GuessIt-0095","filename":"Movie.2020.MULTi.VF2.1080p.WEB.H264-GRP.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L795"]}
+{"id":"GuessIt-0096","filename":"Movie.2020.VF2.1080p.WEB.H264-GRP.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L802"]}
+{"id":"GuessIt-0097","filename":"A Bout Portant (The Killers).PAL.Multi.DVD-R-KZ.mkv","expected":{"title":"A Bout Portant"},"locators":["guessit/test/movies.yml#L821"]}
+{"id":"GuessIt-0098","filename":"Mise à Sac (Alain Cavalier, 1967) [Vhs.Rip.Vff].mkv","expected":{"title":"Mise à Sac"},"locators":["guessit/test/movies.yml#L815"]}
+{"id":"GuessIt-0099","filename":"Youth.In.Revolt.(Be.Bad).2009.MULTI.1080p.LAME3＊92-MEDIOZZ.mkv","expected":{"title":"Youth In Revolt"},"locators":["guessit/test/movies.yml#L828"]}
+{"id":"GuessIt-0100","filename":"La Defense Lincoln (The Lincoln Lawyer) 2011 [DVDRIP][Vostfr].mkv","expected":{"title":"La Defense Lincoln"},"locators":["guessit/test/movies.yml#L836"]}
+{"id":"GuessIt-0101","filename":"[h265 - HEVC] Fight Club French 1080p DTS.mkv","expected":{"title":"Fight Club"},"locators":["guessit/test/movies.yml#L843"]}
+{"id":"GuessIt-0102","filename":"Love Gourou (Mike Myers) - FR.mkv","expected":{"title":"Love Gourou"},"locators":["guessit/test/movies.yml#L850"]}
+{"id":"GuessIt-0103","filename":"[h265 - hevc] transformers 2 1080p french ac3 6ch.mkv","expected":{"title":"transformers 2"},"locators":["guessit/test/movies.yml#L854"]}
+{"id":"GuessIt-0104","filename":"1.Angry.Man.1957.mkv","expected":{"title":"1 Angry Man"},"locators":["guessit/test/movies.yml#L862"]}
+{"id":"GuessIt-0105","filename":"12.Angry.Men.1957.mkv","expected":{"title":"12 Angry Men"},"locators":["guessit/test/movies.yml#L866"]}
+{"id":"GuessIt-0106","filename":"123.Angry.Men.1957.mkv","expected":{"title":"123 Angry Men"},"locators":["guessit/test/movies.yml#L870"]}
+{"id":"GuessIt-0107","filename":"Looney Tunes 1444x866 Porky's Last Stand.mkv","expected":{"title":"Looney Tunes"},"locators":["guessit/test/movies.yml#L874"]}
+{"id":"GuessIt-0108","filename":"Das.Appartement.German.AC3D.DL.720p.BluRay.x264-TVP.mkv","expected":{"title":"Das Appartement"},"locators":["guessit/test/movies.yml#L878"]}
+{"id":"GuessIt-0109","filename":"Das.Appartement.GERMAN.AC3D.DL.720p.BluRay.x264-TVP.mkv","expected":{"title":"Das Appartement"},"locators":["guessit/test/movies.yml#L890"]}
+{"id":"GuessIt-0110","filename":"Hyena.Road.2015.German.1080p.DL.DTSHD.Bluray.x264-pmHD.mkv","expected":{"title":"Hyena Road"},"locators":["guessit/test/movies.yml#L914"]}
+{"id":"GuessIt-0111","filename":"Name.BDMux.720p.mkv","expected":{"title":"Name"},"locators":["guessit/test/movies.yml#L927"]}
+{"id":"GuessIt-0112","filename":"Name.BRMux.720p.mkv","expected":{"title":"Name"},"locators":["guessit/test/movies.yml#L934"]}
+{"id":"GuessIt-0113","filename":"Name.BDRipMux.720p.mkv","expected":{"title":"Name"},"locators":["guessit/test/movies.yml#L941"]}
+{"id":"GuessIt-0114","filename":"Name.BRRipMux.720p.mkv","expected":{"title":"Name"},"locators":["guessit/test/movies.yml#L948"]}
+{"id":"GuessIt-0115","filename":"Secondary Education (2013).mkv","expected":{"title":"Secondary Education"},"locators":["guessit/test/movies.yml#L955"]}
+{"id":"GuessIt-0116","filename":"Mad Max Beyond Thunderdome ().mkv","expected":{"title":"Mad Max Beyond Thunderdome"},"locators":["guessit/test/movies.yml#L961"]}
+{"id":"GuessIt-0117","filename":"Hacksaw Ridge 2016 Multi 2160p UHD BluRay Hevc10 HDR10 DTSHD & ATMOS 7.1 -DDR.mkv","expected":{"title":"Hacksaw Ridge"},"locators":["guessit/test/movies.yml#L965"]}
+{"id":"GuessIt-0118","filename":"Special.Correspondents.2016.iTA.ENG.4K.2160p.NetflixUHD.TeamPremium.mp4","expected":{"title":"Special Correspondents"},"locators":["guessit/test/movies.yml#L979"]}
+{"id":"GuessIt-0119","filename":"Suicide Squad EXTENDED (2016) 2160p 4K UltraHD Blu-Ray x265 (HEVC 10bit BT709) Dolby Atmos 7.1 -DDR.mkv","expected":{"title":"Suicide Squad"},"locators":["guessit/test/movies.yml#L996"]}
+{"id":"GuessIt-0120","filename":"Queen - A Kind of Magic (Alternative Extended Version) 2CD 2014.mkv","expected":{"title":"Queen"},"locators":["guessit/test/movies.yml#L1009"]}
+{"id":"GuessIt-0121","filename":"Jour.de.Fete.1949.ALTERNATiVE.CUT.1080p.BluRay.x264-SADPANDA[rarbg].mkv","expected":{"title":"Jour de Fete"},"locators":["guessit/test/movies.yml#L1017"]}
+{"id":"GuessIt-0122","filename":"The.Movie.CONVERT.720p.HDTV.x264-C4TV.mkv","expected":{"title":"The Movie"},"locators":["guessit/test/movies.yml#L1026"]}
+{"id":"GuessIt-0123","filename":"Its.A.Wonderful.Life.1946.Colorized.720p.BRRip.999MB.MkvCage.com.mkv","expected":{"title":"Its A Wonderful Life"},"locators":["guessit/test/movies.yml#L1035"]}
+{"id":"GuessIt-0124","filename":"Alien DC (1979) [1080p].mkv","expected":{"title":"Alien"},"locators":["guessit/test/movies.yml#L1045"]}
+{"id":"GuessIt-0125","filename":"Requiem.For.A.Dream.2000.DC.1080p.BluRay.x264.anoXmous.mkv","expected":{"title":"Requiem For A Dream"},"locators":["guessit/test/movies.yml#L1052"]}
+{"id":"GuessIt-0126","filename":"Before.the.Flood.2016.DOCU.1080p.WEBRip.x264.DD5.1-FGT.mkv","expected":{"title":"Before the Flood"},"locators":["guessit/test/movies.yml#L1062"]}
+{"id":"GuessIt-0127","filename":"Zootopia.2016.HDRip.1.46Gb.Dub.MegaPeer.mkv","expected":{"title":"Zootopia"},"locators":["guessit/test/movies.yml#L1074"]}
+{"id":"GuessIt-0128","filename":"Suntan.2016.FESTiVAL.DVDRip.x264-IcHoR.mkv","expected":{"title":"Suntan"},"locators":["guessit/test/movies.yml#L1083"]}
+{"id":"GuessIt-0129","filename":"Hardwired.STV.NFOFiX.FRENCH.DVDRiP.XviD-SURViVAL.mkv","expected":{"title":"Hardwired"},"locators":["guessit/test/movies.yml#L1093"]}
+{"id":"GuessIt-0130","filename":"Maze.Runner.The.Scorch.Trials.OM.2015.WEB-DLRip.by.Seven.mkv","expected":{"title":"Maze Runner The Scorch Trials"},"locators":["guessit/test/movies.yml#L1111"]}
+{"id":"GuessIt-0131","filename":"Foo Bar 2015 Open Matte 1080p WEB-DL DD+5.1 H.264.mkv","expected":{"title":"Foo Bar"},"locators":["guessit/test/movies.yml#L1119"]}
+{"id":"GuessIt-0132","filename":"foo.bar.2015.open.matte.1080p.web-dl.dd+5.1.h.264.mkv","expected":{"title":"foo bar"},"locators":["guessit/test/movies.yml#L1130"]}
+{"id":"GuessIt-0133","filename":"The.Matrix.1999.COMPLETE.BLURAY-GRP.mkv","expected":{"title":"The Matrix"},"locators":["guessit/test/movies.yml#L1141"]}
+{"id":"GuessIt-0134","filename":"Heat.1995.COMPLETE.BLURAY.REMUX-GRP.mkv","expected":{"title":"Heat"},"locators":["guessit/test/movies.yml#L1149"]}
+{"id":"GuessIt-0135","filename":"The.Matrix.COMPLETE.BLURAY-GRP.mkv","expected":{"title":"The Matrix"},"locators":["guessit/test/movies.yml#L1160"]}
+{"id":"GuessIt-0136","filename":"Lord.of.the.Rings.Trilogy.COMPLETE.BLURAY-GRP.mkv","expected":{"title":"Lord of the Rings Trilogy"},"locators":["guessit/test/movies.yml#L1167"]}
+{"id":"GuessIt-0137","filename":"All.Fall.Down.x264.PROOFFIX-OUTLAWS.mkv","expected":{"title":"All Fall Down"},"locators":["guessit/test/movies.yml#L1174"]}
+{"id":"GuessIt-0138","filename":"The.Last.Survivors.2014.PROOF.SAMPLE.FiX.BDRip.x264-TOPCAT.mkv","expected":{"title":"The Last Survivors"},"locators":["guessit/test/movies.yml#L1182"]}
+{"id":"GuessIt-0139","filename":"Bad Santa 2 2016 THEATRiCAL FRENCH BDRip XviD-EXTREME.mkv","expected":{"title":"Bad Santa 2"},"locators":["guessit/test/movies.yml#L1191"]}
+{"id":"GuessIt-0140","filename":"The Lord of the Rings The Fellowship of the Ring THEATRICAL EDITION (2001) [1080p].mkv","expected":{"title":"The Lord of the Rings The Fellowship of the Ring"},"locators":["guessit/test/movies.yml#L1202"]}
+{"id":"GuessIt-0141","filename":"World War Z (2013) Theatrical Cut 720p BluRay x264.mkv","expected":{"title":"World War Z"},"locators":["guessit/test/movies.yml#L1209"]}
+{"id":"GuessIt-0142","filename":"The Heartbreak Kid (1993) UNCUT 720p WEBRip x264.mkv","expected":{"title":"The Heartbreak Kid"},"locators":["guessit/test/movies.yml#L1218"]}
+{"id":"GuessIt-0143","filename":"Mrs.Doubtfire.1993.720p.OAR.Bluray.DTS.x264-CtrlHD.mkv","expected":{"title":"Mrs Doubtfire"},"locators":["guessit/test/movies.yml#L1228"]}
+{"id":"GuessIt-0144","filename":"Aliens.SE.1986.BDRip.1080p.mkv","expected":{"title":"Aliens"},"locators":["guessit/test/movies.yml#L1239"]}
+{"id":"GuessIt-0145","filename":"10 Cloverfield Lane.[Blu-Ray 1080p].[MULTI].mkv","expected":{"title":"10 Cloverfield Lane"},"locators":["guessit/test/movies.yml#L1248"]}
+{"id":"GuessIt-0146","filename":"007.Spectre.[HDTC.MD].[TRUEFRENCH].mkv","expected":{"title":"007 Spectre"},"locators":["guessit/test/movies.yml#L1256"]}
+{"id":"GuessIt-0147","filename":"We.Are.X.2016.LIMITED.BDRip.x264-BiPOLAR.mkv","expected":{"title":"We Are X"},"locators":["guessit/test/movies.yml#L1263"]}
+{"id":"GuessIt-0148","filename":"The Rack (VHS) [1956] Paul Newman.mkv","expected":{"title":"The Rack"},"locators":["guessit/test/movies.yml#L1273"]}
+{"id":"GuessIt-0149","filename":"Les.Magiciens.1976.VHSRip.XViD.MKO.mkv","expected":{"title":"Les Magiciens"},"locators":["guessit/test/movies.yml#L1279"]}
+{"id":"GuessIt-0150","filename":"The Boss Baby 2017 720p CAM x264 AC3 TiTAN.mkv","expected":{"title":"The Boss Baby"},"locators":["guessit/test/movies.yml#L1288"]}
+{"id":"GuessIt-0151","filename":"The.Boss.Baby.2017.HDCAM.XviD-MrGrey.mkv","expected":{"title":"The Boss Baby"},"locators":["guessit/test/movies.yml#L1298"]}
+{"id":"GuessIt-0152","filename":"The Martian 2015 Multi 2160p 4K UHD Bluray HEVC10 SDR DTSHD 7.1 -Zeus.mkv","expected":{"title":"The Martian"},"locators":["guessit/test/movies.yml#L1306"]}
+{"id":"GuessIt-0153","filename":"Fantastic Beasts and Where to Find Them 2016 Multi 2160p UHD BluRay HEVC HDR Atmos7.1-DDR.mkv","expected":{"title":"Fantastic Beasts and Where to Find Them"},"locators":["guessit/test/movies.yml#L1320"]}
+{"id":"GuessIt-0154","filename":"Life of Pi 2012 2160p 4K BluRay HDR10 HEVC BT2020 DTSHD 7.1 subs -DDR.mkv","expected":{"title":"Life of Pi"},"locators":["guessit/test/movies.yml#L1333"]}
+{"id":"GuessIt-0155","filename":"Captain.America.Civil.War.HDR.1080p.HEVC.10bit.BT.2020.DTS-HD.MA.7.1-VISIONPLUSHDR.mkv","expected":{"title":"Captain America Civil War"},"locators":["guessit/test/movies.yml#L1342"]}
+{"id":"GuessIt-0156","filename":"Deadpool.2016.4K.2160p.UHD.HQ.8bit.BluRay.8CH.x265.HEVC-MZABI.mkv","expected":{"title":"Deadpool"},"locators":["guessit/test/movies.yml#L1354"]}
+{"id":"GuessIt-0157","filename":"Fantastic.Beasts.and.Where.to.Find.Them.2016.2160p.4K.UHD.10bit.HDR.BluRay.7.1.x265.HEVC-MZABI.mkv","expected":{"title":"Fantastic Beasts and Where to Find Them"},"locators":["guessit/test/movies.yml#L1366"]}
+{"id":"GuessIt-0158","filename":"The.Arrival.4K.HDR.HEVC.10bit.BT2020.DTS.HD-MA-MadVR.HDR10.Dolby.Vision-VISIONPLUSHDR1000.mkv","expected":{"title":"The Arrival"},"locators":["guessit/test/movies.yml#L1379"]}
+{"id":"GuessIt-0159","filename":"Foo.Bar.2021.DV.2160p.WEB-DL.x265-ASDF.mkv","expected":{"title":"Foo Bar"},"locators":["guessit/test/movies.yml#L1390"]}
+{"id":"GuessIt-0160","filename":"Some.Movie.2017.2160p.UHD.BluRay.DTS-HD.MA.5.1.DoVi.x265-NoGroup.mkv","expected":{"title":"Some Movie"},"locators":["guessit/test/movies.yml#L1398"]}
+{"id":"GuessIt-0161","filename":"How To Steal A Dog.2014.BluRay.1080p.12bit.HEVC.OPUS 5.1-Hn1Dr2.mkv","expected":{"title":"How To Steal A Dog"},"locators":["guessit/test/movies.yml#L2178"]}
+{"id":"GuessIt-0162","filename":"Interstelar.2014.IMAX.RUS.BDRip.x264.-HELLYWOOD.mkv","expected":{"title":"Interstelar"},"locators":["guessit/test/movies.yml#L1424"]}
+{"id":"GuessIt-0163","filename":"The.Dark.Knight.IMAX.EDITION.HQ.BluRay.1080p.x264.AC3.Hindi.Eng.ETRG.mkv","expected":{"title":"The Dark Knight"},"locators":["guessit/test/movies.yml#L1436"]}
+{"id":"GuessIt-0164","filename":"The.Martian.2015.4K.UHD.UPSCALED-ETRG.mkv","expected":{"title":"The Martian"},"locators":["guessit/test/movies.yml#L1448"]}
+{"id":"GuessIt-0165","filename":"Heathers.1988.1080p.BluRay.ARROW.4K.RESTORED.Plus.Comm.DTS.x264-MaG.mkv","expected":{"title":"Heathers"},"locators":["guessit/test/movies.yml#L1456"]}
+{"id":"GuessIt-0166","filename":"The.Woman.2011.1080p.BluRay.4K.REMASTERED.Remux.AVC.DTS-HD.MA.5.1-PTP.mkv","expected":{"title":"The Woman"},"locators":["guessit/test/movies.yml#L1464"]}
+{"id":"GuessIt-0167","filename":"Delibal 2015 720p Upscale DVDRip x264 DD5.1 AC3.mkv","expected":{"title":"Delibal"},"locators":["guessit/test/movies.yml#L1472"]}
+{"id":"GuessIt-0168","filename":"Casablanca [Ultimate Collector's Edition].1942.BRRip.XviD-VLiS.mkv","expected":{"title":"Casablanca"},"locators":["guessit/test/movies.yml#L1483"]}
+{"id":"GuessIt-0169","filename":"Batman V Superman Dawn of Justice 2016 Extended Cut Ultimate Edition HDRip x264 AC3-DaDDy.mkv","expected":{"title":"Batman V Superman Dawn of Justice"},"locators":["guessit/test/movies.yml#L1493"]}
+{"id":"GuessIt-0170","filename":"Stargate SG1 Ultimate Fan Collection.mkv","expected":{"title":"Stargate SG1"},"locators":["guessit/test/movies.yml#L1503"]}
+{"id":"GuessIt-0171","filename":"The.Jungle.Book.2016.MULTi.1080p.BluRay.x264.DTS-HD.MA.7.1.DTS-HD.HRA.5.1-LeRalou.mkv","expected":{"title":"The Jungle Book"},"locators":["guessit/test/movies.yml#L1507"]}
+{"id":"GuessIt-0172","filename":"Terminus.2015.BluRay.1080p.x264.DTS-HD.HRA.5.1-LTT.mkv","expected":{"title":"Terminus"},"locators":["guessit/test/movies.yml#L1520"]}
+{"id":"GuessIt-0173","filename":"Ghost.in.the.Shell.1995.1080p.Bluray.DTSES.x264-SHiTSoNy.mkv","expected":{"title":"Ghost in the Shell"},"locators":["guessit/test/movies.yml#L1532"]}
+{"id":"GuessIt-0174","filename":"The.Boss.Baby.2017.BluRay.1080p.DTS-ES.x264-PRoDJi.mkv","expected":{"title":"The Boss Baby"},"locators":["guessit/test/movies.yml#L1540"]}
+{"id":"GuessIt-0175","filename":"Title.2000.720p.BluRay.DDEX.x264-HDClub.mkv","expected":{"title":"Title"},"locators":["guessit/test/movies.yml#L1551"]}
+{"id":"GuessIt-0176","filename":"Jack Reacher Never Go Back 2016 720p Bluray DD-EX x264-BluPanther.mkv","expected":{"title":"Jack Reacher Never Go Back"},"locators":["guessit/test/movies.yml#L1563"]}
+{"id":"GuessIt-0177","filename":"blow-how.to.be.single.2016.1080p.bluray.x264.mkv","expected":{"title":"How To Be Single"},"locators":["guessit/test/movies.yml#L1587"]}
+{"id":"GuessIt-0178","filename":"After.the.Storm.2016.720p.YIFY.mkv","expected":{"title":"After the Storm"},"locators":["guessit/test/movies.yml#L1597"]}
+{"id":"GuessIt-0179","filename":"Battle Royale 2000 DC (1080p Bluray x265 HEVC 10bit AAC 7.1 Japanese Tigole).mkv","expected":{"title":"Battle Royale"},"locators":["guessit/test/movies.yml#L1604"]}
+{"id":"GuessIt-0180","filename":"Congo.The.Grand.Inga.Project.2013.1080p.BluRay.x264-OBiTS.mkv","expected":{"title":"Congo The Grand Inga Project"},"locators":["guessit/test/movies.yml#L1617"]}
+{"id":"GuessIt-0181","filename":"Congo.The.Grand.Inga.Project.2013.BRRip.XviD.MP3-RARBG.mkv","expected":{"title":"Congo The Grand Inga Project"},"locators":["guessit/test/movies.yml#L1626"]}
+{"id":"GuessIt-0182","filename":"Congo.The.Grand.Inga.Project.2013.720p.BluRay.H264.AAC-RARBG.mkv","expected":{"title":"Congo The Grand Inga Project"},"locators":["guessit/test/movies.yml#L1636"]}
+{"id":"GuessIt-0183","filename":"Mit.dem.Bauch.durch.die.Wand.SWiSSGERMAN.DOKU.DVDRiP.x264-DEFLOW.mkv","expected":{"title":"Mit dem Bauch durch die Wand"},"locators":["guessit/test/movies.yml#L1646"]}
+{"id":"GuessIt-0184","filename":"InDefinitely.Maybe.2008.1080p.EUR.BluRay.VC-1.DTS-HD.MA.5.1-FGT.mkv","expected":{"title":"InDefinitely Maybe"},"locators":["guessit/test/movies.yml#L1655"]}
+{"id":"GuessIt-0185","filename":"Bjyukujyo Kyoushi Kan XXX 720P WEBRIP MP4-GUSH.mkv","expected":{"title":"Bjyukujyo Kyoushi Kan"},"locators":["guessit/test/movies.yml#L1667"]}
+{"id":"GuessIt-0186","filename":"The.Man.With.The.Golden.Arm.1955.1080p.BluRay.x264.DTS-FGT.mkv","expected":{"title":"The Man With The Golden Arm"},"locators":["guessit/test/movies.yml#L1676"]}
+{"id":"GuessIt-0187","filename":"blow-how.to.be.single.2016.1080p.bluray.x264.mkv","expected":{"title":"how to be single"},"locators":["guessit/test/movies.yml#L1686"]}
+{"id":"GuessIt-0188","filename":"ulshd-the.right.stuff.1983.multi.1080p.bluray.x264.mkv","expected":{"title":"the right stuff"},"locators":["guessit/test/movies.yml#L1696"]}
+{"id":"GuessIt-0189","filename":"FROZEN [2010] LiMiTED DVDRip H262 AAC[ ENG SUBS]-MANTESH.mkv","expected":{"title":"FROZEN"},"locators":["guessit/test/movies.yml#L1707"]}
+{"id":"GuessIt-0190","filename":"Family.Katta.2016.1080p.WEB-DL.H263.DD5.1.ESub-DDR.mkv","expected":{"title":"Family Katta"},"locators":["guessit/test/movies.yml#L1719"]}
+{"id":"GuessIt-0191","filename":"Bad Boys 2 1080i.mpg2.rus.eng.ts","expected":{"title":"Bad Boys 2"},"locators":["guessit/test/movies.yml#L1731"]}
+{"id":"GuessIt-0192","filename":"Alien.Director.Cut.Ita.Eng.VP9.Opus.AlphaBot.webm","expected":{"title":"Alien"},"locators":["guessit/test/movies.yml#L2183"]}
+{"id":"GuessIt-0193","filename":"X-Men.Apocalypse.2016.complete.hdts.pcm.TrueFrench-Scarface45.avi","expected":{"title":"X-Men Apocalypse"},"locators":["guessit/test/movies.yml#L1761"]}
+{"id":"GuessIt-0194","filename":"Tears.of.Steel.2012.2160p.DMRip.Eng.HDCLUB.mkv","expected":{"title":"Tears of Steel"},"locators":["guessit/test/movies.yml#L1772"]}
+{"id":"GuessIt-0195","filename":"Open Season 2 (2008) - Bluray-1080p.x264.DTS.mkv","expected":{"title":"Open Season 2"},"locators":["guessit/test/movies.yml#L1783"]}
+{"id":"GuessIt-0196","filename":"Re-Animator.1985.INTEGRAL VERSION LIMITED EDITION.1080p.BluRay.REMUX.AVC.DTS-HD MA 5.1-LAZY.mkv","expected":{"title":"Re-Animator"},"locators":["guessit/test/movies.yml#L1794"]}
+{"id":"GuessIt-0197","filename":"The.Movie.2016.2160p.UHD.BluRay.REMUX.HDR.HEVC.DTS-X-NOGROUP.mkv","expected":{"title":"The Movie"},"locators":["guessit/test/movies.yml#L1808"]}
+{"id":"GuessIt-0198","filename":"Test (2013) [WEBDL-1080p] [x264 AC3] [ENG+RU+PT] [NTb].mkv","expected":{"title":"Test"},"locators":["guessit/test/movies.yml#L1822"]}
+{"id":"GuessIt-0199","filename":"[nextorrent.org] Bienvenue.Au.Gondwana.2016.FRENCH.DVDRiP.XViD-AViTECH.avi","expected":{"title":"Bienvenue Au Gondwana"},"locators":["guessit/test/movies.yml#L1834"]}
+{"id":"GuessIt-0200","filename":"Star Trek First Contact (1996) Blu-Ray 1080p24 H.264 TrueHD 5.1 CtrlHD.mkv","expected":{"title":"Star Trek First Contact"},"locators":["guessit/test/movies.yml#L1846"]}
+{"id":"GuessIt-0201","filename":"The.Hobbit.The.Desolation.of.Smaug.Extended.HFR.48fps.ITA.ENG.AC3.BDRip.1080p.x264_ZMachine.mkv","expected":{"title":"The Hobbit The Desolation of Smaug"},"locators":["guessit/test/movies.yml#L1858"]}
+{"id":"GuessIt-0202","filename":"Test (2013) [WEBDL-1080p] [x264 AC3] [ENG+PT+DE] [STANDARD].mkv","expected":{"title":"Test"},"locators":["guessit/test/movies.yml#L1872"]}
+{"id":"GuessIt-0203","filename":"Test (2013) [WEBDL-1080p] [x264 AC3] [ENG+DE+IT] [STANDARD].mkv","expected":{"title":"Test"},"locators":["guessit/test/movies.yml#L1883"]}
+{"id":"GuessIt-0204","filename":"Ant-Man.and.the.Wasp.2018.Digital.Extras.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTG.mkv","expected":{"title":"Ant-Man and the Wasp"},"locators":["guessit/test/movies.yml#L1894"]}
+{"id":"GuessIt-0205","filename":"Ant-Man.and.the.Wasp.2018.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTG.mkv","expected":{"title":"Ant-Man and the Wasp"},"locators":["guessit/test/movies.yml#L1907"]}
+{"id":"GuessIt-0206","filename":"Avengers.Infinity.War.2018.3D.Hybrid.REPACK.1080p.BluRay.REMUX.AVC.Atmos-EPSiLON.mk3d.mkv","expected":{"title":"Avengers Infinity War"},"locators":["guessit/test/movies.yml#L1919"]}
+{"id":"GuessIt-0207","filename":"Ouija.Seance.The.Final.Game.2018.1080p.WEB-DL.DD5.1.H264-CMRG.mkv","expected":{"title":"Ouija Seance The Final Game"},"locators":["guessit/test/movies.yml#L1936"]}
+{"id":"GuessIt-0208","filename":"The.Girl.in.the.Spiders.Web.2019.1080p.WEB-DL.x264.AC3-EVO.mkv","expected":{"title":"The Girl in the Spiders Web"},"locators":["guessit/test/movies.yml#L1947"]}
+{"id":"GuessIt-0209","filename":"Kes.1969.1080p.BluRay.FLAC1.0.x264-DON.mkv","expected":{"title":"Kes"},"locators":["guessit/test/movies.yml#L1958"]}
+{"id":"GuessIt-0210","filename":"Some.Movie.2019.Micro-HD.1080p.x264-GRP.mkv","expected":{"title":"Some Movie"},"locators":["guessit/test/movies.yml#L1972"]}
+{"id":"GuessIt-0211","filename":"The.Immigrant.1917.1080p.BluRay.x264-GRP.mkv","expected":{"title":"The Immigrant"},"locators":["guessit/test/movies.yml#L1992"]}
+{"id":"GuessIt-0212","filename":"Us.2019.mkv","expected":{"title":"Us"},"locators":["guessit/test/movies.yml#L2005"]}
+{"id":"GuessIt-0213","filename":"The.Collector.2009.1080p.mkv","expected":{"title":"The Collector"},"locators":["guessit/test/movies.yml#L2011"]}
+{"id":"GuessIt-0214","filename":"The.Convert.2024.1080p.mkv","expected":{"title":"The Convert"},"locators":["guessit/test/movies.yml#L2016"]}
+{"id":"GuessIt-0215","filename":"xXx.2002.1080p.mkv","expected":{"title":"xXx"},"locators":["guessit/test/movies.yml#L2022"]}
+{"id":"GuessIt-0216","filename":"It.Ends.With.Us.2024.1080p.mkv","expected":{"title":"It Ends With Us"},"locators":["guessit/test/movies.yml#L2028"]}
+{"id":"GuessIt-0217","filename":"It.Ends.With.[Us].2019.1080p.mkv","expected":{"title":"It Ends With"},"locators":["guessit/test/movies.yml#L2051"]}
+{"id":"GuessIt-0218","filename":"[YTS.MX] Movie Name (2019) 1080p BluRay (YIFY).mkv","expected":{"title":"Movie Name"},"locators":["guessit/test/movies.yml#L2059"]}
+{"id":"GuessIt-0219","filename":"The.Last.of.Us.2023.1080p.BluRay.x264-GROUP.mkv","expected":{"title":"The Last of Us"},"locators":["guessit/test/movies.yml#L2073"]}
+{"id":"GuessIt-0220","filename":"Some.Title.1983.LDRip.x264-GRP.mkv","expected":{"title":"Some Title"},"locators":["guessit/test/movies.yml#L2081"]}
+{"id":"GuessIt-0221","filename":"Some.Title.1983.Laserdisc.x264-GRP.mkv","expected":{"title":"Some Title"},"locators":["guessit/test/movies.yml#L2088"]}
+{"id":"GuessIt-0222","filename":"Dr.Line.Seuss.The.Lorax.2012.DVDRip.LiNE.XviD.AC3.HQ.Hive-CM8.mp4","expected":{"title":"Dr Line Seuss The Lorax"},"locators":["guessit/test/movies.yml#L2096"]}
+{"id":"GuessIt-0223","filename":"www.Tamilblasters.party - The Wheel of Time (2021) 720p x264.mkv","expected":{"title":"The Wheel of Time"},"locators":["guessit/test/movies.yml#L2107"]}
+{"id":"GuessIt-0224","filename":"www.TamilBlasters.vip - Shang-Chi (2021) 720p BDRip x264.mkv","expected":{"title":"Shang-Chi"},"locators":["guessit/test/movies.yml#L2114"]}
+{"id":"GuessIt-0225","filename":"www.5MovieRulz.show - Khel Khel Mein (2024) 1080p x264.mkv","expected":{"title":"Khel Khel Mein"},"locators":["guessit/test/movies.yml#L2122"]}
+{"id":"GuessIt-0226","filename":"www.1TamilMV.pics - 777 Charlie (2022) 720p x264.mkv","expected":{"title":"777 Charlie"},"locators":["guessit/test/movies.yml#L2129"]}
+{"id":"GuessIt-0227","filename":"劇場版 ペンギン・ハイウェイ Penguin Highway The Movie (BD 1280x720 AVC).mp4","expected":{"title":"Penguin Highway The Movie"},"locators":["guessit/test/movies.yml#L2137"]}
+{"id":"GuessIt-0228","filename":"Opus.2025.Hybrid.2160p.WEB-DL.DV.HDR.DDP5.1.Atmos.H265-AOC.mkv","expected":{"title":"Opus"},"locators":["guessit/test/movies.yml#L2147"]}
+{"id":"GuessIt-0229","filename":"Something.Opus.2025.1080p.WEB-DL.DDP5.1-AOC.mkv","expected":{"title":"Something Opus"},"locators":["guessit/test/movies.yml#L2155"]}
+{"id":"GuessIt-0230","filename":"opus.2025.1080p.web-dl.ddp5.1.atmos.h265-aoc.mkv","expected":{"title":"opus"},"locators":["guessit/test/movies.yml#L2161"]}
+{"id":"GuessIt-0231","filename":"something.opus.2025.1080p.web-dl.ddp5.1-aoc.mkv","expected":{"title":"something opus"},"locators":["guessit/test/movies.yml#L2166"]}
+{"id":"GuessIt-0232","filename":"foo.opus.bar.2025.1080p.web-dl.ddp5.1-aoc.mkv","expected":{"title":"foo opus bar"},"locators":["guessit/test/movies.yml#L2171"]}
+{"id":"GuessIt-0233","filename":"Les.Profs.2013.FRENCH.AC3.1080.x264-Ox.mkv","expected":{"title":"Les Profs"},"locators":["guessit/test/movies.yml#L2230"]}
+{"id":"GuessIt-0234","filename":"Movie.Name.2013.720.x264-Ox.mkv","expected":{"title":"Movie Name"},"locators":["guessit/test/movies.yml#L2239"]}
+{"id":"GuessIt-0235","filename":"Movie.Name.2013.2160.x265-Ox.mkv","expected":{"title":"Movie Name"},"locators":["guessit/test/movies.yml#L2207"]}
+{"id":"GuessIt-0236","filename":"Movie Name 2013 1080 x265 Ox.mkv","expected":{"title":"Movie Name"},"locators":["guessit/test/movies.yml#L2215"]}
+{"id":"GuessIt-0237","filename":"Movie.Name.2013.1080-x264-Ox.mkv","expected":{"title":"Movie Name"},"locators":["guessit/test/movies.yml#L2221"]}
+{"id":"GuessIt-0238","filename":"Jackass.2.5.2007.DVDRip.x264.AC3-DEEP.mkv","expected":{"title":"Jackass 2.5"},"locators":["guessit/test/movies.yml#L2250"]}
+{"id":"GuessIt-0239","filename":"Jackass.3.5.2011.Unrated.720p.BluRay.DD5.1.x264-EbP.mkv","expected":{"title":"Jackass 3.5"},"locators":["guessit/test/movies.yml#L2262"]}
+{"id":"GuessIt-0240","filename":"Jackass.4.5.2022.1080p.NF.WEB-DL.DDP5.1.x264-KHN.mkv","expected":{"title":"Jackass 4.5"},"locators":["guessit/test/movies.yml#L2275"]}
+{"id":"GuessIt-0241","filename":"The.Taking.of.Pelham.1.2.3.2009.1080p.BluRay.DTS.x264-EbP.mkv","expected":{"title":"The Taking of Pelham 1.2.3"},"locators":["guessit/test/movies.yml#L2300"]}
+{"id":"GuessIt-0242","filename":"Ghost.In.The.Shell.2.0.2008.1080p.BluRay.x264-MOOVEE.mkv","expected":{"title":"Ghost In The Shell 2.0"},"locators":["guessit/test/movies.yml#L2313"]}
+{"id":"GuessIt-0243","filename":"M3GAN.2.0.2025.UNRATED.1080p.BluRay.x264-ROEN.mkv","expected":{"title":"M3GAN 2.0"},"locators":["guessit/test/movies.yml#L2323"]}
+{"id":"GuessIt-0244","filename":"Movie.AAC2.0.2008.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L2344"]}
+{"id":"GuessIt-0245","filename":"Movie.AAC.2.0.2008.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L2345"]}
+{"id":"GuessIt-0246","filename":"M3GAN 2.0 (2025).mkv","expected":{"title":"M3GAN 2.0"},"locators":["guessit/test/movies.yml#L2353"]}
+{"id":"GuessIt-0247","filename":"Ghost in the Shell 2.0 (2008).mkv","expected":{"title":"Ghost in the Shell 2.0"},"locators":["guessit/test/movies.yml#L2359"]}
+{"id":"GuessIt-0248","filename":"Movie 1994-2004 1080p.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L2366"]}
+{"id":"GuessIt-0249","filename":"Show 2005 - 2013 Complete.mkv","expected":{"title":"Show"},"locators":["guessit/test/movies.yml#L2372"]}
+{"id":"GuessIt-0250","filename":"Show (2011 to 2017) Complete.mkv","expected":{"title":"Show"},"locators":["guessit/test/movies.yml#L2377"]}
+{"id":"GuessIt-0251","filename":"Show 2005–2013 Complete.mkv","expected":{"title":"Show"},"locators":["guessit/test/movies.yml#L2382"]}
+{"id":"GuessIt-0252","filename":"Trilogy (1999-2003) 1080p.mkv","expected":{"title":"Trilogy"},"locators":["guessit/test/movies.yml#L2387"]}
+{"id":"GuessIt-0253","filename":"Show 2005-2013 2020 1080p.mkv","expected":{"title":"Show"},"locators":["guessit/test/movies.yml#L2393"]}
+{"id":"GuessIt-0254","filename":"Show (2013-2005) Complete.mkv","expected":{"title":"Show"},"locators":["guessit/test/movies.yml#L2399"]}
+{"id":"GuessIt-0255","filename":"Film (2010) (2015 Remaster) 1080p.mkv","expected":{"title":"Film"},"locators":["guessit/test/movies.yml#L2403"]}
+{"id":"GuessIt-0256","filename":"Movie.1999.2005.Remastered.1080p.mkv","expected":{"title":"Movie 1999"},"locators":["guessit/test/movies.yml#L2408"]}
+{"id":"GuessIt-0257","filename":"S.W.A.T (2017).mkv","expected":{"title":"S.W.A.T"},"locators":["guessit/test/movies.yml#L2413"]}
+{"id":"GuessIt-0258","filename":"M＊A＊S＊H.mkv","expected":{"title":"M*A*S*H"},"locators":["guessit/test/movies.yml#L2418"]}
+{"id":"GuessIt-0259","filename":"a＊b＊c.mkv","expected":{"title":"a*b*c"},"locators":["guessit/test/movies.yml#L2423"]}
+{"id":"GuessIt-0260","filename":"a＊b＊c＊d.mkv","expected":{"title":"a*b*c*d"},"locators":["guessit/test/movies.yml#L2428"]}
+{"id":"GuessIt-0261","filename":"Movie.2020.Castellano.1080p.WEB.H264-GRP.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L2434"]}
+{"id":"GuessIt-0262","filename":"Movie.2020.SPANISH.Castellano.1080p.WEB.H264-GRP.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L2440"]}
+{"id":"GuessIt-0263","filename":"Movie.1990.VHS.x264-GRP.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L2446"]}
+{"id":"GuessIt-0264","filename":"Movie.1990.VHSx264-GRP.mkv","expected":{"title":"Movie"},"locators":["guessit/test/movies.yml#L2454"]}
+{"id":"GuessIt-0265","filename":"Californication.2x05.Vaginatown.HDTV.XviD-0TV.avi","expected":{"title":"Californication","season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L4"]}
+{"id":"GuessIt-0266","filename":"Dexter.5x02.Hello,.Bandit.ENG.-.sub.FR.HDTV.XviD-AlFleNi-TeaM.[tvu.org.ru].avi","expected":{"title":"Dexter","season":5,"episodes":[2]},"locators":["guessit/test/episodes.yml#L14"]}
+{"id":"GuessIt-0267","filename":"Treme.1x03.Right.Place,.Wrong.Time.HDTV.XviD-NoTV.avi","expected":{"title":"Treme","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L27"]}
+{"id":"GuessIt-0268","filename":"Duckman - S1E13 Joking The Chicken (unedited).avi","expected":{"title":"Duckman","season":1,"episodes":[13]},"locators":["guessit/test/episodes.yml#L36"]}
+{"id":"GuessIt-0269","filename":"Simpsons,.The.12x08.A.Bas.Le.Sergent.Skinner.FR.avi","expected":{"title":"The Simpsons","season":12,"episodes":[8]},"locators":["guessit/test/episodes.yml#L56"]}
+{"id":"GuessIt-0270","filename":"Duckman - 101 (01) - 20021107 - I, Duckman.avi","expected":{"title":"Duckman","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L49"]}
+{"id":"GuessIt-0271","filename":"[™] Futurama - S03E22 - Le chef de fer à 30% ( 30 Percent Iron Chef ).mkv","expected":{"title":"Futurama","season":3,"episodes":[22]},"locators":["guessit/test/episodes.yml#L63"]}
+{"id":"GuessIt-0272","filename":"The Office - S06xE01.avi","expected":{"title":"The Office","season":6,"episodes":[1]},"locators":["guessit/test/episodes.yml#L69"]}
+{"id":"GuessIt-0273","filename":"The Office [401] Fun Run.avi","expected":{"title":"The Office","season":4,"episodes":[1]},"locators":["guessit/test/episodes.yml#L74"]}
+{"id":"GuessIt-0274","filename":"Mad.Men.S01E01.avi","expected":{"title":"Mad Men","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L80"]}
+{"id":"GuessIt-0275","filename":"Psych.S02E02.65.Million.Years.Off.avi","expected":{"title":"Psych","season":2,"episodes":[2]},"locators":["guessit/test/episodes.yml#L86"]}
+{"id":"GuessIt-0276","filename":"Psych.S02E03.Psy.Vs.Psy.Français.srt","expected":{"title":"Psych","season":2,"episodes":[3]},"locators":["guessit/test/episodes.yml#L95"]}
+{"id":"GuessIt-0277","filename":"Pure.Laine.1x01.Toutes.Couleurs.Unies.FR.(Québec).DVB-Kceb.[tvu.org.ru].avi","expected":{"title":"Pure Laine","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L105"]}
+{"id":"GuessIt-0278","filename":"2x05 - Pure Laine - Je Me Souviens.avi","expected":{"title":"Pure Laine","season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L115"]}
+{"id":"GuessIt-0279","filename":"Tout sur moi - S02E02 - Ménage à trois (14-01-2008) [Rip by Ampli].avi","expected":{"title":"Tout sur moi","season":2,"episodes":[2]},"locators":["guessit/test/episodes.yml#L121"]}
+{"id":"GuessIt-0280","filename":"The.Mentalist.2x21.18-5-4.ENG.-.sub.FR.HDTV.XviD-AlFleNi-TeaM.[tvu.org.ru].avi","expected":{"title":"The Mentalist","season":2,"episodes":[21]},"locators":["guessit/test/episodes.yml#L128"]}
+{"id":"GuessIt-0281","filename":"Dr._Slump_-_003_DVB-Rip_Catalan_by_kelf.avi","expected":{"title":"Dr Slump","episodes":[3]},"locators":["guessit/test/episodes.yml#L140"]}
+{"id":"GuessIt-0282","filename":"Neverwhere.05.Down.Street.[tvu.org.ru].avi","expected":{"title":"Neverwhere","episodes":[5]},"locators":["guessit/test/episodes.yml#L159"]}
+{"id":"GuessIt-0283","filename":"South.Park.4x07.Cherokee.Hair.Tampons.DVDRip.[tvu.org.ru].avi","expected":{"title":"South Park","season":4,"episodes":[7]},"locators":["guessit/test/episodes.yml#L165"]}
+{"id":"GuessIt-0284","filename":"Kaamelott - Livre V - Ep 23 - Le Forfait.avi","expected":{"title":"Kaamelott","episodes":[23]},"locators":["guessit/test/episodes.yml#L174"]}
+{"id":"GuessIt-0285","filename":"Duckman - 110 (10) - 20021218 - Cellar Beware.avi","expected":{"title":"Duckman","season":1,"episodes":[10]},"locators":["guessit/test/episodes.yml#L180"]}
+{"id":"GuessIt-0286","filename":"Breaking.Bad.(Minisodes).01.Good.Cop.Bad.Cop.WEBRip.XviD.avi","expected":{"title":"Breaking Bad","episodes":[1]},"locators":["guessit/test/episodes.yml#L192"]}
+{"id":"GuessIt-0287","filename":"My.Name.Is.Earl.S01Extras.-.Bad.Karma.DVDRip.XviD.avi","expected":{"title":"My Name Is Earl","season":1},"locators":["guessit/test/episodes.yml#L201"]}
+{"id":"GuessIt-0288","filename":"Episode 4 - Kim Kelly Is My Friend-eng(1).srt","expected":{"title":"Freaks And Geeks","season":1,"episodes":[4]},"locators":["guessit/test/episodes.yml#L209"]}
+{"id":"GuessIt-0289","filename":"The.Big.Bang.Theory.S01E01.mkv","expected":{"title":"The Big Bang Theory","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L216"]}
+{"id":"GuessIt-0290","filename":"Parks_and_Recreation-s03-e01.mkv","expected":{"title":"Parks and Recreation","season":3,"episodes":[1]},"locators":["guessit/test/episodes.yml#L221"]}
+{"id":"GuessIt-0291","filename":"Parks_and_Recreation-s03-e02-Flu_Season.mkv","expected":{"title":"Parks and Recreation","season":3,"episodes":[2]},"locators":["guessit/test/episodes.yml#L226"]}
+{"id":"GuessIt-0292","filename":"Parks_and_Recreation-s03-x01.mkv","expected":{"title":"Parks and Recreation","season":3,"episodes":[1]},"locators":["guessit/test/episodes.yml#L232"]}
+{"id":"GuessIt-0293","filename":"Parks_and_Recreation-s03-x02-Gag_Reel.mkv","expected":{"title":"Parks and Recreation","season":3,"episodes":[2]},"locators":["guessit/test/episodes.yml#L237"]}
+{"id":"GuessIt-0294","filename":"Band_of_Brothers-e01-Currahee.mkv","expected":{"title":"Band of Brothers","episodes":[1]},"locators":["guessit/test/episodes.yml#L243"]}
+{"id":"GuessIt-0295","filename":"Band_of_Brothers-x02-We_Stand_Alone_Together.mkv","expected":{"title":"Band of Brothers"},"locators":["guessit/test/episodes.yml#L248"]}
+{"id":"GuessIt-0296","filename":"Mad.M-5x9.mkv","expected":{"title":"Mad M","season":5,"episodes":[9]},"locators":["guessit/test/episodes.yml#L253"]}
+{"id":"GuessIt-0297","filename":"new.girl.117.hdtv-lol.mp4","expected":{"title":"new girl","season":1,"episodes":[17]},"locators":["guessit/test/episodes.yml#L258"]}
+{"id":"GuessIt-0298","filename":"Kaamelott - 5x44x45x46x47x48x49x50.avi","expected":{"title":"Kaamelott","season":5,"episodes":[44,45,46,47,48,49,50]},"locators":["guessit/test/episodes.yml#L265"]}
+{"id":"GuessIt-0299","filename":"Example S01E01-02.avi","expected":{"title":"Example","season":1,"episodes":[1,2]},"locators":["guessit/test/episodes.yml#L270"]}
+{"id":"GuessIt-0300","filename":"Example S01E01E02.avi","expected":{"title":"Example","season":1,"episodes":[1,2]},"locators":["guessit/test/episodes.yml#L271"]}
+{"id":"GuessIt-0301","filename":"Baccano!_-_T1_-_Trailer_-_[Ayu](dae8173e).mkv","expected":{"title":"Baccano!"},"locators":["guessit/test/episodes.yml#L276"]}
+{"id":"GuessIt-0302","filename":"Doctor Who (2005) - S06E01 - The Impossible Astronaut (1).avi","expected":{"title":"Doctor Who","season":6,"episodes":[1]},"locators":["guessit/test/episodes.yml#L283"]}
+{"id":"GuessIt-0303","filename":"The Sopranos - [05x07] - In Camelot.mp4","expected":{"title":"The Sopranos","season":5,"episodes":[7]},"locators":["guessit/test/episodes.yml#L290"]}
+{"id":"GuessIt-0304","filename":"The.Office.(US).1x03.Health.Care.HDTV.XviD-LOL.avi","expected":{"title":"The Office","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L296"]}
+{"id":"GuessIt-0305","filename":"Futurama_-_S03_DVD_Bonus_-_Deleted_Scenes_Part_3.ogm","expected":{"title":"Futurama","season":3,"part":3},"locators":["guessit/test/episodes.yml#L306"]}
+{"id":"GuessIt-0306","filename":"Ben.and.Kate.S01E02.720p.HDTV.X264-DIMENSION.mkv","expected":{"title":"Ben and Kate","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L313"]}
+{"id":"GuessIt-0307","filename":"Drawn Together 1x04 Requiem for a Reality Show.avi","expected":{"title":"Drawn Together","season":1,"episodes":[4]},"locators":["guessit/test/episodes.yml#L322"]}
+{"id":"GuessIt-0308","filename":"Sons.of.Anarchy.S05E06.720p.WEB.DL.DD5.1.H.264-CtrlHD.mkv","expected":{"title":"Sons of Anarchy","season":5,"episodes":[6]},"locators":["guessit/test/episodes.yml#L328"]}
+{"id":"GuessIt-0309","filename":"Doctor Who (2005) - S06E13 - The Wedding of River Song.mkv","expected":{"title":"Doctor Who","season":6,"episodes":[13]},"locators":["guessit/test/episodes.yml#L339"]}
+{"id":"GuessIt-0310","filename":"E13 - The Wedding of River Song.mkv","expected":{"title":"Doctor Who","season":6,"episodes":[13]},"locators":["guessit/test/episodes.yml#L347"]}
+{"id":"GuessIt-0311","filename":"The.Simpsons.S24E03.Adventures.in.Baby-Getting.720p.WEB-DL.DD5.1.H.264-CtrlHD.mkv","expected":{"title":"The Simpsons","season":24,"episodes":[3]},"locators":["guessit/test/episodes.yml#L353"]}
+{"id":"GuessIt-0312","filename":"Da Vinci's Demons - 1x04 - The Magician.mkv","expected":{"title":"Da Vinci's Demons","season":1,"episodes":[4]},"locators":["guessit/test/episodes.yml#L379"]}
+{"id":"GuessIt-0313","filename":"CSI.S013E18.Sheltered.720p.WEB-DL.DD5.1.H.264.mkv","expected":{"title":"CSI","season":13,"episodes":[18]},"locators":["guessit/test/episodes.yml#L385"]}
+{"id":"GuessIt-0314","filename":"Game of Thrones S03E06 1080i HDTV DD5.1 MPEG2-TrollHD.ts","expected":{"title":"Game of Thrones","season":3,"episodes":[6]},"locators":["guessit/test/episodes.yml#L396"]}
+{"id":"GuessIt-0315","filename":"gossip.girl.s01e18.hdtv.xvid-2hd.eng.srt","expected":{"title":"gossip girl","season":1,"episodes":[18]},"locators":["guessit/test/episodes.yml#L407"]}
+{"id":"GuessIt-0316","filename":"Wheels.S03E01E02.720p.HDTV.x264-IMMERSE.mkv","expected":{"title":"Wheels","season":3,"episodes":[1,2]},"locators":["guessit/test/episodes.yml#L416"]}
+{"id":"GuessIt-0317","filename":"Wheels.S03E01-02.720p.HDTV.x264-IMMERSE.mkv","expected":{"title":"Wheels","season":3,"episodes":[1,2]},"locators":["guessit/test/episodes.yml#L425"]}
+{"id":"GuessIt-0318","filename":"Wheels.S03E01-E02.720p.HDTV.x264-IMMERSE.mkv","expected":{"title":"Wheels","season":3,"episodes":[1,2]},"locators":["guessit/test/episodes.yml#L434"]}
+{"id":"GuessIt-0319","filename":"Wheels.S03E01-04.720p.HDTV.x264-IMMERSE.mkv","expected":{"title":"Wheels","season":3,"episodes":[1,2,3,4]},"locators":["guessit/test/episodes.yml#L443"]}
+{"id":"GuessIt-0320","filename":"Marvels.Agents.of.S.H.I.E.L.D-S01E06.720p.HDTV.X264-DIMENSION.mkv","expected":{"title":"Marvels Agents of S.H.I.E.L.D","season":1,"episodes":[6]},"locators":["guessit/test/episodes.yml#L452"]}
+{"id":"GuessIt-0321","filename":"Marvels.Agents.of.S.H.I.E.L.D.S01E06.720p.HDTV.X264-DIMENSION.mkv","expected":{"title":"Marvels Agents of S.H.I.E.L.D.","season":1,"episodes":[6]},"locators":["guessit/test/episodes.yml#L461"]}
+{"id":"GuessIt-0322","filename":"Marvels.Agents.of.S.H.I.E.L.D..S01E06.720p.HDTV.X264-DIMENSION.mkv","expected":{"title":"Marvels Agents of S.H.I.E.L.D.","season":1,"episodes":[6]},"locators":["guessit/test/episodes.yml#L470"]}
+{"id":"GuessIt-0323","filename":"N.C.I.S - S01E01 - Yankee White.mkv","expected":{"title":"N.C.I.S","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L479"]}
+{"id":"GuessIt-0324","filename":"J.A.G - 1x01 - A New Life.avi","expected":{"title":"J.A.G","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L485"]}
+{"id":"GuessIt-0325","filename":"M＊A＊S＊H.S01E01.mkv","expected":{"title":"M*A*S*H","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L491"]}
+{"id":"GuessIt-0326","filename":"Friday Night Lights S01E19 - Ch-Ch-Ch-Ch-Changes.avi","expected":{"title":"Friday Night Lights","season":1,"episodes":[19]},"locators":["guessit/test/episodes.yml#L498"]}
+{"id":"GuessIt-0327","filename":"Dexter Saison VII FRENCH.BDRip.XviD-MiND.nfo","expected":{"title":"Dexter","season":7},"locators":["guessit/test/episodes.yml#L504"]}
+{"id":"GuessIt-0328","filename":"[Erai-raws] Show Name - 02 [720p][Multi].strm.mkv","expected":{"title":"Show Name","episodes":[2]},"locators":["guessit/test/episodes.yml#L513"]}
+{"id":"GuessIt-0329","filename":"Show.Name.S01E02.1080p-NINJA.strm.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L521"]}
+{"id":"GuessIt-0330","filename":"Show.Name.S01E02.1080p-NINJA.vtt.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L530"]}
+{"id":"GuessIt-0331","filename":"1923.S01E01.mkv","expected":{"title":"1923","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L539"]}
+{"id":"GuessIt-0332","filename":"1923.S02E04.1080p.mkv","expected":{"title":"1923","season":2,"episodes":[4]},"locators":["guessit/test/episodes.yml#L546"]}
+{"id":"GuessIt-0333","filename":"1969.S01E01.mkv","expected":{"title":"1969","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L554"]}
+{"id":"GuessIt-0334","filename":"1923.S01E01.mkv","expected":{"title":"1923","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L561"]}
+{"id":"GuessIt-0335","filename":"1923.Foo.S01E01.mkv","expected":{"title":"Foo","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L569"]}
+{"id":"GuessIt-0336","filename":"Dexter Saison sept FRENCH.BDRip.XviD-MiND.nfo","expected":{"title":"Dexter","season":7},"locators":["guessit/test/episodes.yml#L577"]}
+{"id":"GuessIt-0337","filename":"Pokémon S16 - E29 - 1280＊720 HDTV VF.mkv","expected":{"title":"Pokémon","season":16,"episodes":[29]},"locators":["guessit/test/episodes.yml#L586"]}
+{"id":"GuessIt-0338","filename":"One.Piece.E576.VOSTFR.720p.HDTV.x264-MARINE-FORD.mkv","expected":{"title":"One Piece","episodes":[576]},"locators":["guessit/test/episodes.yml#L594"]}
+{"id":"GuessIt-0339","filename":"Dexter.S08E12.FINAL.MULTi.1080p.BluRay.x264-MiND.mkv","expected":{"title":"Dexter","season":8,"episodes":[12]},"locators":["guessit/test/episodes.yml#L603"]}
+{"id":"GuessIt-0340","filename":"One Piece - E623 VOSTFR HD [www.manga-ddl-free.com].mkv","expected":{"title":"One Piece","episodes":[623]},"locators":["guessit/test/episodes.yml#L614"]}
+{"id":"GuessIt-0341","filename":"Falling Skies Saison 1.HDLight.720p.x264.VFF.mkv","expected":{"title":"Falling Skies","season":1},"locators":["guessit/test/episodes.yml#L621"]}
+{"id":"GuessIt-0342","filename":"Lupin.S04E07.VOF.1080p.WEB.EAC3.Atmos.5.1.H265-SUPPLY.mkv","expected":{"title":"Lupin","season":4,"episodes":[7]},"locators":["guessit/test/episodes.yml#L630"]}
+{"id":"GuessIt-0343","filename":"Le.Seigneur.des.anneaux.Les.Anneaux.de.pouvoir.2022.S03E01.REPACK.MULTi.VF2.2160p.DV.HDR10P.WEB.EAC3.5.1.Atmos.H265-FRQC.mkv","expected":{"title":"Le Seigneur des anneaux Les Anneaux de pouvoir","season":3,"episodes":[1]},"locators":["guessit/test/episodes.yml#L640"]}
+{"id":"GuessIt-0344","filename":"Sleepy.Hollow.S01E09.720p.WEB-DL.DD5.1.H.264-BP.mkv","expected":{"title":"Sleepy Hollow","season":1,"episodes":[9]},"locators":["guessit/test/episodes.yml#L650"]}
+{"id":"GuessIt-0345","filename":"Sleepy.Hollow.S01E09.720p.WEB-DL.DD5.1.H.264-BS.mkv","expected":{"title":"Sleepy Hollow","season":1,"episodes":[9]},"locators":["guessit/test/episodes.yml#L661"]}
+{"id":"GuessIt-0346","filename":"Battlestar.Galactica.S00.Pilot.FRENCH.DVDRip.XviD-NOTAG.avi","expected":{"title":"Battlestar Galactica","season":0},"locators":["guessit/test/episodes.yml#L672"]}
+{"id":"GuessIt-0347","filename":"The Big Bang Theory S00E00 Unaired Pilot VOSTFR TVRip XviD-VioCs.mkv","expected":{"title":"The Big Bang Theory","season":0,"episodes":[0]},"locators":["guessit/test/episodes.yml#L683"]}
+{"id":"GuessIt-0348","filename":"The Big Bang Theory S01E00 PROPER Unaired Pilot TVRip XviD-GIGGITY.mkv","expected":{"title":"The Big Bang Theory","season":1,"episodes":[0]},"locators":["guessit/test/episodes.yml#L694"]}
+{"id":"GuessIt-0349","filename":"Pawn.Stars.S2014E18.720p.HDTV.x264-KILLERS.mkv","expected":{"title":"Pawn Stars","season":2014,"episodes":[18]},"locators":["guessit/test/episodes.yml#L705"]}
+{"id":"GuessIt-0350","filename":"2.Broke.Girls.S03E10.480p.HDTV.x264-mSD.mkv","expected":{"title":"2 Broke Girls","season":3,"episodes":[10]},"locators":["guessit/test/episodes.yml#L715"]}
+{"id":"GuessIt-0351","filename":"the.100.109.hdtv-lol.mp4","expected":{"title":"the 100","season":1,"episodes":[9]},"locators":["guessit/test/episodes.yml#L724"]}
+{"id":"GuessIt-0352","filename":"Criminal.Minds.5x03.Reckoner.ENG.-.sub.FR.HDTV.XviD-STi.[tvu.org.ru].avi","expected":{"title":"Criminal Minds","season":5,"episodes":[3]},"locators":["guessit/test/episodes.yml#L731"]}
+{"id":"GuessIt-0353","filename":"03-Criminal.Minds.avi","expected":{"title":"Criminal Minds","episodes":[3]},"locators":["guessit/test/episodes.yml#L743"]}
+{"id":"GuessIt-0354","filename":"[Evil-Saizen]_Laughing_Salesman_14_[DVD][1C98686A].mkv","expected":{"title":"Laughing Salesman","episodes":[14]},"locators":["guessit/test/episodes.yml#L747"]}
+{"id":"GuessIt-0355","filename":"[Kaylith] Zankyou no Terror - 04 [480p][B4D4514E].mp4","expected":{"title":"Zankyou no Terror","episodes":[4]},"locators":["guessit/test/episodes.yml#L754"]}
+{"id":"GuessIt-0356","filename":"[PuyaSubs!] Seirei Tsukai no Blade Dance - 05 [720p][32DD560E].mkv","expected":{"title":"Seirei Tsukai no Blade Dance","episodes":[5]},"locators":["guessit/test/episodes.yml#L761"]}
+{"id":"GuessIt-0357","filename":"[Doremi].Happiness.Charge.Precure.27.[1280x720].[DC91581A].mkv","expected":{"title":"Happiness Charge Precure","episodes":[27]},"locators":["guessit/test/episodes.yml#L768"]}
+{"id":"GuessIt-0358","filename":"[BOIL] Inazuma Eleven - Choujigen Dream Match (DVDrip 1280x720up) [B97A2B39].mkv","expected":{"title":"Inazuma Eleven"},"locators":["guessit/test/episodes.yml#L777"]}
+{"id":"GuessIt-0359","filename":"[Daisei] Free!：Iwatobi Swim Club - 01 ~ (BD 720p 10-bit AAC) [99E8E009].mkv","expected":{"title":"Free!：Iwatobi Swim Club","episodes":[1]},"locators":["guessit/test/episodes.yml#L788"]}
+{"id":"GuessIt-0360","filename":"[Tsundere] Boku wa Tomodachi ga Sukunai - 03 [BDRip h264 1920x1080 10bit FLAC][AF0C22CC].mkv","expected":{"title":"Boku wa Tomodachi ga Sukunai","episodes":[3]},"locators":["guessit/test/episodes.yml#L798"]}
+{"id":"GuessIt-0361","filename":"[t.3.3.d]_Mikakunin_de_Shinkoukei_-_12_[720p][5DDC1352].mkv","expected":{"title":"Mikakunin de Shinkoukei","episodes":[12]},"locators":["guessit/test/episodes.yml#L809"]}
+{"id":"GuessIt-0362","filename":"[Anime-Koi] Sabagebu! - 06 [h264-720p][ABB3728A].mkv","expected":{"title":"Sabagebu!","episodes":[6]},"locators":["guessit/test/episodes.yml#L816"]}
+{"id":"GuessIt-0363","filename":"[aprm-Diogo4D] [BD][1080p] Nagi no Asukara 08 [4D102B7C].mkv","expected":{"title":"Nagi no Asukara","episodes":[8]},"locators":["guessit/test/episodes.yml#L824"]}
+{"id":"GuessIt-0364","filename":"[Akindo-SSK] Zankyou no Terror - 05 [720P][Sub_ITA][F5CCE87C].mkv","expected":{"title":"Zankyou no Terror","episodes":[5]},"locators":["guessit/test/episodes.yml#L832"]}
+{"id":"GuessIt-0365","filename":"Naruto Shippuden Episode 366 VOSTFR.avi","expected":{"title":"Naruto Shippuden","episodes":[366]},"locators":["guessit/test/episodes.yml#L840"]}
+{"id":"GuessIt-0366","filename":"Naruto Shippuden Episode 366v2 VOSTFR.avi","expected":{"title":"Naruto Shippuden","episodes":[366]},"locators":["guessit/test/episodes.yml#L845"]}
+{"id":"GuessIt-0367","filename":"[HorribleSubs] Ao Haru Ride - 06 [480p].mkv","expected":{"title":"Ao Haru Ride","episodes":[6]},"locators":["guessit/test/episodes.yml#L851"]}
+{"id":"GuessIt-0368","filename":"[DeadFish] Tari Tari - 01 [BD][720p][AAC].mp4","expected":{"title":"Tari Tari","episodes":[1]},"locators":["guessit/test/episodes.yml#L857"]}
+{"id":"GuessIt-0369","filename":"[NoobSubs] Sword Art Online II 06 (720p 8bit AAC).mp4","expected":{"title":"Sword Art Online II","episodes":[6]},"locators":["guessit/test/episodes.yml#L865"]}
+{"id":"GuessIt-0370","filename":"[DeadFish] 01 - Tari Tari [BD][720p][AAC].mp4","expected":{"title":"Tari Tari","episodes":[1]},"locators":["guessit/test/episodes.yml#L873"]}
+{"id":"GuessIt-0371","filename":"[NoobSubs] 06 Sword Art Online II (720p 8bit AAC).mp4","expected":{"title":"Sword Art Online II","episodes":[6]},"locators":["guessit/test/episodes.yml#L881"]}
+{"id":"GuessIt-0372","filename":"[DeadFish] 12 - Tari Tari [BD][720p][AAC].mp4","expected":{"title":"Tari Tari","episodes":[12]},"locators":["guessit/test/episodes.yml#L889"]}
+{"id":"GuessIt-0373","filename":"Something.Season.2.1of4.Ep.Title.HDTV.torrent.mkv","expected":{"title":"Something","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L897"]}
+{"id":"GuessIt-0374","filename":"Something.Season.2of5.3of9.Ep.Title.HDTV.torrent.mkv","expected":{"title":"Something","season":2,"episodes":[3]},"locators":["guessit/test/episodes.yml#L906"]}
+{"id":"GuessIt-0375","filename":"Something.Other.Season.3of5.Complete.HDTV.torrent.mkv","expected":{"title":"Something Other","season":3},"locators":["guessit/test/episodes.yml#L916"]}
+{"id":"GuessIt-0376","filename":"Something.Other.Season.1-3.avi","expected":{"title":"Something Other"},"locators":["guessit/test/episodes.yml#L924"]}
+{"id":"GuessIt-0377","filename":"Something.Other.Season.1&3.avi","expected":{"title":"Something Other"},"locators":["guessit/test/episodes.yml#L928"]}
+{"id":"GuessIt-0378","filename":"Something.Other.Season.1&3-1to12ep.avi","expected":{"title":"Something Other"},"locators":["guessit/test/episodes.yml#L932"]}
+{"id":"GuessIt-0379","filename":"W2Test.123.HDTV.XViD-FlexGet.mkv","expected":{"title":"W2Test","episodes":[123]},"locators":["guessit/test/episodes.yml#L944"]}
+{"id":"GuessIt-0380","filename":"FooBar.0307.PDTV-FlexGet.mkv","expected":{"title":"FooBar","season":3,"episodes":[7]},"locators":["guessit/test/episodes.yml#L979"]}
+{"id":"GuessIt-0381","filename":"FooBar.307.PDTV-FlexGet.mkv","expected":{"title":"FooBar","season":3,"episodes":[7]},"locators":["guessit/test/episodes.yml#L986"]}
+{"id":"GuessIt-0382","filename":"FooBar.07.PDTV-FlexGet.mkv","expected":{"title":"FooBar","episodes":[7]},"locators":["guessit/test/episodes.yml#L993"]}
+{"id":"GuessIt-0383","filename":"FooBar.07v4.PDTV-FlexGet.mkv","expected":{"title":"FooBar","episodes":[7]},"locators":["guessit/test/episodes.yml#L999"]}
+{"id":"GuessIt-0384","filename":"FooBar.7v3.PDTV-FlexGet.mkv","expected":{"title":"FooBar","episodes":[7]},"locators":["guessit/test/episodes.yml#L1019"]}
+{"id":"GuessIt-0385","filename":"Test.S02E01.hdtv.real.proper.mkv","expected":{"title":"Test","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1027"]}
+{"id":"GuessIt-0386","filename":"Real.Test.S02E01.hdtv.proper.mkv","expected":{"title":"Real Test","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1035"]}
+{"id":"GuessIt-0387","filename":"Test.Real.S02E01.hdtv.proper.mkv","expected":{"title":"Test Real","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1043"]}
+{"id":"GuessIt-0388","filename":"Test.S02E01.hdtv.proper.mkv","expected":{"title":"Test","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1051"]}
+{"id":"GuessIt-0389","filename":"Test.S02E01.hdtv.real.repack.proper.mkv","expected":{"title":"Test","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1059"]}
+{"id":"GuessIt-0390","filename":"Date.Show.03-29-2012.HDTV.XViD-FlexGet.mkv","expected":{"title":"Date Show"},"locators":["guessit/test/episodes.yml#L1067"]}
+{"id":"GuessIt-0391","filename":"Something.1x5.Season.Complete-FlexGet.mkv","expected":{"title":"Something","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L1074"]}
+{"id":"GuessIt-0392","filename":"Something Seasons 1 & 2 - Complete.mkv","expected":{"title":"Something"},"locators":["guessit/test/episodes.yml#L1081"]}
+{"id":"GuessIt-0393","filename":"Something Seasons 4 Complete.mkv","expected":{"title":"Something","season":4},"locators":["guessit/test/episodes.yml#L1088"]}
+{"id":"GuessIt-0394","filename":"Something.1xAll.Season.Complete-FlexGet.mkv","expected":{"title":"Something","season":1},"locators":["guessit/test/episodes.yml#L1093"]}
+{"id":"GuessIt-0395","filename":"Something.1xAll-FlexGet.mkv","expected":{"title":"Something","season":1},"locators":["guessit/test/episodes.yml#L1099"]}
+{"id":"GuessIt-0396","filename":"FlexGet.US.S2013E14.Title.Here.720p.HDTV.AAC5.1.x264-NOGRP.mkv","expected":{"title":"FlexGet","season":2013,"episodes":[14]},"locators":["guessit/test/episodes.yml#L1105"]}
+{"id":"GuessIt-0397","filename":"FlexGet.14.of.21.Title.Here.720p.HDTV.AAC5.1.x264-NOGRP.mkv","expected":{"title":"FlexGet","episodes":[14]},"locators":["guessit/test/episodes.yml#L1119"]}
+{"id":"GuessIt-0398","filename":"FlexGet.Series.2013.14.of.21.Title.Here.720p.HDTV.AAC5.1.x264-NOGRP.mkv","expected":{"title":"FlexGet Series","season":2013,"episodes":[14]},"locators":["guessit/test/episodes.yml#L1131"]}
+{"id":"GuessIt-0399","filename":"Show.Name.Capitulo.5.de.12.HDTV.x264-GRUPO.mkv","expected":{"title":"Show Name","episodes":[5]},"locators":["guessit/test/episodes.yml#L1146"]}
+{"id":"GuessIt-0400","filename":"Serie.Temporada.1.de.5.1080p.WEB-DL.mkv","expected":{"title":"Serie","season":1},"locators":["guessit/test/episodes.yml#L1154"]}
+{"id":"GuessIt-0401","filename":"Show.Name.Episodio.5.di.12.ITA.1080p.BluRay.mkv","expected":{"title":"Show Name","episodes":[5]},"locators":["guessit/test/episodes.yml#L1161"]}
+{"id":"GuessIt-0402","filename":"Show.Name.Stagione.1.di.5.720p.mkv","expected":{"title":"Show Name","season":1},"locators":["guessit/test/episodes.yml#L1169"]}
+{"id":"GuessIt-0403","filename":"Show.Name.Folge.5.von.12.German.HDTV.mkv","expected":{"title":"Show Name","episodes":[5]},"locators":["guessit/test/episodes.yml#L1175"]}
+{"id":"GuessIt-0404","filename":"Show.Name.Aflevering.5.van.12.1080p.mkv","expected":{"title":"Show Name","episodes":[5]},"locators":["guessit/test/episodes.yml#L1182"]}
+{"id":"GuessIt-0405","filename":"Show.Name.Episodul.5.din.12.HDTV.mkv","expected":{"title":"Show Name","episodes":[5]},"locators":["guessit/test/episodes.yml#L1188"]}
+{"id":"GuessIt-0406","filename":"Show.Name.5.серия.из.12.WEB-DL.1080p.mkv","expected":{"title":"Show Name","episodes":[5]},"locators":["guessit/test/episodes.yml#L1195"]}
+{"id":"GuessIt-0407","filename":"Show.Name.Season.2.AV1.1080p.mkv","expected":{"title":"Show Name","season":2},"locators":["guessit/test/episodes.yml#L1203"]}
+{"id":"GuessIt-0408","filename":"Something.S04E05E09.mkv","expected":{"title":"Something","season":4,"episodes":[5,9]},"locators":["guessit/test/episodes.yml#L1209"]}
+{"id":"GuessIt-0409","filename":"FooBar 360 1080i.mkv","expected":{"title":"FooBar","season":3,"episodes":[60]},"locators":["guessit/test/episodes.yml#L1222"]}
+{"id":"GuessIt-0410","filename":"FooBar 360.mkv","expected":{"title":"FooBar","season":3,"episodes":[60]},"locators":["guessit/test/episodes.yml#L1228"]}
+{"id":"GuessIt-0411","filename":"BarFood christmas special HDTV.mkv","expected":{"title":"BarFood"},"locators":["guessit/test/episodes.yml#L1234"]}
+{"id":"GuessIt-0412","filename":"Something.2008x12.13-FlexGet.mkv","expected":{"title":"Something"},"locators":["guessit/test/episodes.yml#L1241"]}
+{"id":"GuessIt-0413","filename":"[Ignored] Test 12.mkv","expected":{"title":"Test","episodes":[12]},"locators":["guessit/test/episodes.yml#L1246"]}
+{"id":"GuessIt-0414","filename":"[FlexGet] Test 12.mkv","expected":{"title":"Test","episodes":[12]},"locators":["guessit/test/episodes.yml#L1251"]}
+{"id":"GuessIt-0415","filename":"Test.13.HDTV-Ignored.mkv","expected":{"title":"Test","episodes":[13]},"locators":["guessit/test/episodes.yml#L1275"]}
+{"id":"GuessIt-0416","filename":"Test.13.HDTV-FlexGet.mkv","expected":{"title":"Test","episodes":[13]},"locators":["guessit/test/episodes.yml#L1281"]}
+{"id":"GuessIt-0417","filename":"Test.14.HDTV-Name.mkv","expected":{"title":"Test","episodes":[14]},"locators":["guessit/test/episodes.yml#L1287"]}
+{"id":"GuessIt-0418","filename":"Real.Time.With.Bill.Maher.2014.10.31.HDTV.XviD-AFG.avi","expected":{"title":"Real Time With Bill Maher"},"locators":["guessit/test/episodes.yml#L1293"]}
+{"id":"GuessIt-0419","filename":"Arrow.S03E21.Al.Sah-Him.1080p.WEB-DL.DD5.1.H.264-BS.mkv","expected":{"title":"Arrow","season":3,"episodes":[21]},"locators":["guessit/test/episodes.yml#L1300"]}
+{"id":"GuessIt-0420","filename":"How to Make It in America - S02E06 - I'm Sorry, Who's Yosi？.mkv","expected":{"title":"How to Make It in America","season":2,"episodes":[6]},"locators":["guessit/test/episodes.yml#L1312"]}
+{"id":"GuessIt-0421","filename":"24.S05E07.FRENCH.DVDRip.XviD-FiXi0N.avi","expected":{"title":"24","season":5,"episodes":[7]},"locators":["guessit/test/episodes.yml#L1318"]}
+{"id":"GuessIt-0422","filename":"12.Monkeys.S01E12.FRENCH.BDRip.x264-VENUE.mkv","expected":{"title":"12 Monkeys","season":1,"episodes":[12]},"locators":["guessit/test/episodes.yml#L1328"]}
+{"id":"GuessIt-0423","filename":"90.Day.Fiance.S02E07.I.Have.To.Tell.You.Something.720p.HDTV.x264-W4F.mkv","expected":{"title":"90 Day Fiance","season":2,"episodes":[7]},"locators":["guessit/test/episodes.yml#L1338"]}
+{"id":"GuessIt-0424","filename":"Doctor.Who.2005.S04E06.FRENCH.LD.DVDRip.XviD-TRACKS.avi","expected":{"title":"Doctor Who","season":4,"episodes":[6]},"locators":["guessit/test/episodes.yml#L1347"]}
+{"id":"GuessIt-0425","filename":"Astro.Le.Petit.Robot.S01E01+02.FRENCH.DVDRiP.X264.INT-BOOLZ.mkv","expected":{"title":"Astro Le Petit Robot","season":1,"episodes":[1,2]},"locators":["guessit/test/episodes.yml#L1358"]}
+{"id":"GuessIt-0426","filename":"Annika.Bengtzon.2012.E01.Le.Testament.De.Nobel.FRENCH.DVDRiP.XViD-STVFRV.avi","expected":{"title":"Annika Bengtzon","episodes":[1]},"locators":["guessit/test/episodes.yml#L1368"]}
+{"id":"GuessIt-0427","filename":"Dead.Set.02.FRENCH.LD.DVDRip.XviD-EPZ.avi","expected":{"title":"Dead Set","episodes":[2]},"locators":["guessit/test/episodes.yml#L1379"]}
+{"id":"GuessIt-0428","filename":"Phineas and Ferb S01E00 & S01E01 & S01E02.mkv","expected":{"title":"Phineas and Ferb","season":1,"episodes":[0,1,2]},"locators":["guessit/test/episodes.yml#L1388"]}
+{"id":"GuessIt-0429","filename":"Show.Name.S01E02.S01E03.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3]},"locators":["guessit/test/episodes.yml#L1393"]}
+{"id":"GuessIt-0430","filename":"Show Name - S01E02 - S01E03 - S01E04 - Ep Name.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3,4]},"locators":["guessit/test/episodes.yml#L1401"]}
+{"id":"GuessIt-0431","filename":"Show.Name.1x02.1x03.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3]},"locators":["guessit/test/episodes.yml#L1407"]}
+{"id":"GuessIt-0432","filename":"Show Name - 1x02 - 1x03 - 1x04 - Ep Name.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3,4]},"locators":["guessit/test/episodes.yml#L1415"]}
+{"id":"GuessIt-0433","filename":"Show.Name.S01E02.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1421"]}
+{"id":"GuessIt-0434","filename":"Show Name - S01E02 - My Ep Name.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1429"]}
+{"id":"GuessIt-0435","filename":"Show Name - S01.E03 - My Ep Name.mkv","expected":{"title":"Show Name","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L1435"]}
+{"id":"GuessIt-0436","filename":"Show.Name.S01E02E03.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3]},"locators":["guessit/test/episodes.yml#L1441"]}
+{"id":"GuessIt-0437","filename":"Show Name - S01E02-03 - My Ep Name.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3]},"locators":["guessit/test/episodes.yml#L1449"]}
+{"id":"GuessIt-0438","filename":"Show.Name.S01.E02.E03.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3]},"locators":["guessit/test/episodes.yml#L1455"]}
+{"id":"GuessIt-0439","filename":"Show_Name.1x02.HDTV_XViD_Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1460"]}
+{"id":"GuessIt-0440","filename":"Show Name - 1x02 - My Ep Name.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1468"]}
+{"id":"GuessIt-0441","filename":"Show_Name.1x02x03x04.HDTV_XViD_Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3,4]},"locators":["guessit/test/episodes.yml#L1474"]}
+{"id":"GuessIt-0442","filename":"Show Name - 1x02-03-04 - My Ep Name.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3,4]},"locators":["guessit/test/episodes.yml#L1482"]}
+{"id":"GuessIt-0443","filename":"Show.Name.100.Event.2010.11.23.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[0]},"locators":["guessit/test/episodes.yml#L1489"]}
+{"id":"GuessIt-0444","filename":"Show.Name.101.Event.2010.11.23.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1499"]}
+{"id":"GuessIt-0445","filename":"Show.Name.2010.11.23.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name"},"locators":["guessit/test/episodes.yml#L1509"]}
+{"id":"GuessIt-0446","filename":"Show Name - 2010-11-23 - Ep Name.mkv","expected":{"title":"Show Name"},"locators":["guessit/test/episodes.yml#L1515"]}
+{"id":"GuessIt-0447","filename":"Show Name Season 1 Episode 2 Ep Name.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1520"]}
+{"id":"GuessIt-0448","filename":"Show.Name.S01.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","season":1},"locators":["guessit/test/episodes.yml#L1526"]}
+{"id":"GuessIt-0449","filename":"Show.Name.E02-03.mkv","expected":{"title":"Show Name","episodes":[2,3]},"locators":["guessit/test/episodes.yml#L1533"]}
+{"id":"GuessIt-0450","filename":"Show.Name.E02.2010.mkv","expected":{"title":"Show Name","episodes":[2]},"locators":["guessit/test/episodes.yml#L1537"]}
+{"id":"GuessIt-0451","filename":"Show.Name.E23.Test.mkv","expected":{"title":"Show Name","episodes":[23]},"locators":["guessit/test/episodes.yml#L1542"]}
+{"id":"GuessIt-0452","filename":"Show.Name.Part.3.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","part":3},"locators":["guessit/test/episodes.yml#L1547"]}
+{"id":"GuessIt-0453","filename":"Show.Name.Part.1.and.Part.2.Blah-Group.mkv","expected":{"title":"Show Name"},"locators":["guessit/test/episodes.yml#L1556"]}
+{"id":"GuessIt-0454","filename":"Show Name - 01 - Ep Name.mkv","expected":{"title":"Show Name","episodes":[1]},"locators":["guessit/test/episodes.yml#L1562"]}
+{"id":"GuessIt-0455","filename":"01 - Ep Name.mkv","expected":{"title":"Ep Name","episodes":[1]},"locators":["guessit/test/episodes.yml#L1567"]}
+{"id":"GuessIt-0456","filename":"Show.Name.102.HDTV.XViD.Etc-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1571"]}
+{"id":"GuessIt-0457","filename":"[HorribleSubs] Maria the Virgin Witch - 01 [720p].mkv","expected":{"title":"Maria the Virgin Witch","episodes":[1]},"locators":["guessit/test/episodes.yml#L1579"]}
+{"id":"GuessIt-0458","filename":"[ISLAND]One_Piece_679_[VOSTFR]_[V1]_[8bit]_[720p]_[EB7838FC].mp4","expected":{"title":"One Piece","episodes":[679]},"locators":["guessit/test/episodes.yml#L1585"]}
+{"id":"GuessIt-0459","filename":"[ISLAND]One_Piece_679_[VOSTFR]_[8bit]_[720p]_[EB7838FC].mp4","expected":{"title":"One Piece","episodes":[679]},"locators":["guessit/test/episodes.yml#L1595"]}
+{"id":"GuessIt-0460","filename":"[Kaerizaki-Fansub]_One_Piece_679_[VOSTFR][HD_1280x720].mp4","expected":{"title":"One Piece","episodes":[679]},"locators":["guessit/test/episodes.yml#L1604"]}
+{"id":"GuessIt-0461","filename":"[Kaerizaki-Fansub]_One_Piece_679_[VOSTFR][FANSUB][HD_1280x720].mp4","expected":{"title":"One Piece","episodes":[679]},"locators":["guessit/test/episodes.yml#L1612"]}
+{"id":"GuessIt-0462","filename":"[Kaerizaki-Fansub]_One_Piece_681_[VOSTFR][HD_1280x720]_V2.mp4","expected":{"title":"One Piece","episodes":[681]},"locators":["guessit/test/episodes.yml#L1620"]}
+{"id":"GuessIt-0463","filename":"[Kaerizaki-Fansub] High School DxD New 04 VOSTFR HD (1280x720) V2.mp4","expected":{"title":"High School DxD New","episodes":[4]},"locators":["guessit/test/episodes.yml#L1629"]}
+{"id":"GuessIt-0464","filename":"[Kaerizaki-Fansub] One Piece 603 VOSTFR PS VITA (960x544) V2.mp4","expected":{"title":"One Piece","episodes":[603]},"locators":["guessit/test/episodes.yml#L1638"]}
+{"id":"GuessIt-0465","filename":"[Group Name] Show Name.13.mkv","expected":{"title":"Show Name","episodes":[13]},"locators":["guessit/test/episodes.yml#L1647"]}
+{"id":"GuessIt-0466","filename":"[Group Name] Show Name - 13.mkv","expected":{"title":"Show Name","episodes":[13]},"locators":["guessit/test/episodes.yml#L1652"]}
+{"id":"GuessIt-0467","filename":"[Group Name] Show Name 13.mkv","expected":{"title":"Show Name","episodes":[13]},"locators":["guessit/test/episodes.yml#L1657"]}
+{"id":"GuessIt-0468","filename":"[Stratos-Subs]_Infinite_Stratos_-_12_(1280x720_H.264_AAC)_[379759DB].mkv","expected":{"title":"Infinite Stratos","episodes":[12]},"locators":["guessit/test/episodes.yml#L1666"]}
+{"id":"GuessIt-0469","filename":"MKV].mkv","expected":{"title":"Bleach","episodes":[312]},"locators":["guessit/test/episodes.yml#L1677"]}
+{"id":"GuessIt-0470","filename":"[Ayako]_Infinite_Stratos_-_IS_-_07_[H264][720p][EB7838FC].mkv","expected":{"title":"Infinite Stratos","episodes":[7]},"locators":["guessit/test/episodes.yml#L1684"]}
+{"id":"GuessIt-0471","filename":"[Ayako] Infinite Stratos - IS - 07v2 [H264][720p][44419534].mkv","expected":{"title":"Infinite Stratos","episodes":[7]},"locators":["guessit/test/episodes.yml#L1692"]}
+{"id":"GuessIt-0472","filename":"[Ayako-Shikkaku] Oniichan no Koto Nanka Zenzen Suki Janain Dakara ne - 10 [LQ][h264][720p] [8853B21C].mkv","expected":{"title":"Oniichan no Koto Nanka Zenzen Suki Janain Dakara ne","episodes":[10]},"locators":["guessit/test/episodes.yml#L1701"]}
+{"id":"GuessIt-0473","filename":"Bleach - s16e03-04 - 313-314.mkv","expected":{"title":"Bleach","season":16,"episodes":[3,4]},"locators":["guessit/test/episodes.yml#L1709"]}
+{"id":"GuessIt-0474","filename":"Bleach.s16e03-04.313-314-GROUP.mkv","expected":{"title":"Bleach","season":16,"episodes":[3,4]},"locators":["guessit/test/episodes.yml#L1710"]}
+{"id":"GuessIt-0475","filename":"Bleach s16e03e04 313-314.mkv","expected":{"title":"Bleach","season":16,"episodes":[3,4]},"locators":["guessit/test/episodes.yml#L1711"]}
+{"id":"GuessIt-0476","filename":"Bleach - 313-314.mkv","expected":{"title":"Bleach","episodes":[313,314]},"locators":["guessit/test/episodes.yml#L1717"]}
+{"id":"GuessIt-0477","filename":"[ShinBunBu-Subs] Bleach - 02-03 (CX 1280x720 x264 AAC).mkv","expected":{"title":"Bleach","episodes":[2,3]},"locators":["guessit/test/episodes.yml#L1722"]}
+{"id":"GuessIt-0478","filename":"003. Show Name - Ep Name.avi","expected":{"title":"Show Name","episodes":[3]},"locators":["guessit/test/episodes.yml#L1730"]}
+{"id":"GuessIt-0479","filename":"003-004. Show Name - Ep Name.avi","expected":{"title":"Show Name","episodes":[3,4]},"locators":["guessit/test/episodes.yml#L1735"]}
+{"id":"GuessIt-0480","filename":"One Piece - 102.mkv","expected":{"title":"One Piece","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1740"]}
+{"id":"GuessIt-0481","filename":"[ACX]_Wolf's_Spirit_001.mkv","expected":{"title":"Wolf's Spirit","episodes":[1]},"locators":["guessit/test/episodes.yml#L1745"]}
+{"id":"GuessIt-0482","filename":"Project.Runway.S14E00.and.S14E01.(Eng.Subs).SDTV.x264-[2Maverick].mp4","expected":{"title":"Project Runway","season":14,"episodes":[0,1]},"locators":["guessit/test/episodes.yml#L1750"]}
+{"id":"GuessIt-0483","filename":"[Hatsuyuki-Kaitou]_Fairy_Tail_2_-_16-20_[720p][10bit].torrent.mkv","expected":{"title":"Fairy Tail 2","episodes":[16,17,18,19,20]},"locators":["guessit/test/episodes.yml#L1759"]}
+{"id":"GuessIt-0484","filename":"[Hatsuyuki-Kaitou]_Fairy_Tail_2_-_16-20_(191-195)_[720p][10bit].torrent.mkv","expected":{"title":"Fairy Tail 2","episodes":[16,17,18,19,20]},"locators":["guessit/test/episodes.yml#L1766"]}
+{"id":"GuessIt-0485","filename":"Mob Psycho 100 - 09 [1080p].mkv","expected":{"title":"Mob Psycho 100","episodes":[9]},"locators":["guessit/test/episodes.yml#L1774"]}
+{"id":"GuessIt-0486","filename":"[Golumpa] Star Blazers 2202 - 22 (a.k.a. Yamato 2022) whatever.mkv","expected":{"title":"Star Blazers 2202","season":2022,"episodes":[22]},"locators":["guessit/test/episodes.yml#L1781"]}
+{"id":"GuessIt-0487","filename":"[SubsPlease] Fairy Tail - 100 Years Quest - 05 (1080p).mkv","expected":{"title":"Fairy Tail","episodes":[5]},"locators":["guessit/test/episodes.yml#L1790"]}
+{"id":"GuessIt-0488","filename":"[Hatsuyuki-Kaitou]_Fairy_Tail_2_-_52_(227)_test.mkv","expected":{"title":"Fairy Tail 2","episodes":[52]},"locators":["guessit/test/episodes.yml#L1799"]}
+{"id":"GuessIt-0489","filename":"[Hatsuyuki] Dragon Ball Kai (2014) - 002 (100) test.mkv","expected":{"title":"Dragon Ball Kai","season":2014,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1806"]}
+{"id":"GuessIt-0490","filename":"[Deep] Tegami Bachi (REVERSE) - Letter Bee - 29 (04) test.mkv","expected":{"title":"Tegami Bachi","episodes":[4]},"locators":["guessit/test/episodes.yml#L1815"]}
+{"id":"GuessIt-0491","filename":"[SCY] Attack on Titan Season 3 - 11 (BD 1080p Hi10 FLAC) [1FA13150].mkv","expected":{"title":"Attack on Titan","season":3,"episodes":[11]},"locators":["guessit/test/episodes.yml#L1823"]}
+{"id":"GuessIt-0492","filename":"[Erai-raws] Granblue Fantasy The Animation Season 2 - 08 [1080p][Multiple Subtitle].mkv","expected":{"title":"Granblue Fantasy The Animation","season":2,"episodes":[8]},"locators":["guessit/test/episodes.yml#L1837"]}
+{"id":"GuessIt-0493","filename":"[HR] Boku no Hero Academia 87 (S4-24) [1080p HEVC Multi-Subs] HR-GZ.mkv","expected":{"title":"Boku no Hero Academia 87","season":4,"episodes":[24]},"locators":["guessit/test/episodes.yml#L1847"]}
+{"id":"GuessIt-0494","filename":"[0x539] Somali and the Forest Spirit - S01E01 (WEB 1080p test).mkv","expected":{"title":"Somali and the Forest Spirit","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1860"]}
+{"id":"GuessIt-0495","filename":"Coupling Season 1 - 4 Complete DVDRip - x264 - MKV by RiddlerA.mkv","expected":{"title":"Coupling"},"locators":["guessit/test/episodes.yml#L1871"]}
+{"id":"GuessIt-0496","filename":"Once Upon a Time [S01-07] (2011-2017) WEB-DLRip by Generalfilm.mkv","expected":{"title":"Once Upon a Time"},"locators":["guessit/test/episodes.yml#L1883"]}
+{"id":"GuessIt-0497","filename":"Show 12 - 24.mkv","expected":{"title":"Show","episodes":[12,24]},"locators":["guessit/test/episodes.yml#L1894"]}
+{"id":"GuessIt-0498","filename":"The Wire Season 1 - 5 1080p BluRay.mkv","expected":{"title":"The Wire"},"locators":["guessit/test/episodes.yml#L1901"]}
+{"id":"GuessIt-0499","filename":"Looney Tunes 1940x01 Porky's Last Stand.mkv","expected":{"title":"Looney Tunes","season":1940,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1908"]}
+{"id":"GuessIt-0500","filename":"The.Good.Wife.S06E09.Trust.Issues.720p.WEB-DL.DD5.1.H.264-CtrlHD.mkv","expected":{"title":"The Good Wife","season":6,"episodes":[9]},"locators":["guessit/test/episodes.yml#L1915"]}
+{"id":"GuessIt-0501","filename":"Fear the Walking Dead - 01x02 - So Close, Yet So Far.REPACK-KILLERS.French.C.updated.Addic7ed.com.mkv","expected":{"title":"Fear the Walking Dead","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1927"]}
+{"id":"GuessIt-0502","filename":"Fear the Walking Dead - 01x02 - En Close, Yet En Far.REPACK-KILLERS.French.C.updated.Addic7ed.com.mkv","expected":{"title":"Fear the Walking Dead","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1936"]}
+{"id":"GuessIt-0503","filename":"The.Daily.Show.2015.07.22.Jake.Gyllenhaal.720p.HDTV.x264-BATV.mkv","expected":{"title":"The Daily Show"},"locators":["guessit/test/episodes.yml#L1945"]}
+{"id":"GuessIt-0504","filename":"my 720p show S01E02.mkv","expected":{"title":"my 720p show","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1957"]}
+{"id":"GuessIt-0505","filename":"my 720p show S01E02 720p.mkv","expected":{"title":"my 720p show","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1963"]}
+{"id":"GuessIt-0506","filename":"Show S01E02.mkv","expected":{"title":"Show","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L1974"]}
+{"id":"GuessIt-0507","filename":"Foo's &amp; Bars (2009) S01E01 720p XviD-2HD[AOEU].mkv","expected":{"title":"Foo's &amp; Bars","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L1980"]}
+{"id":"GuessIt-0508","filename":"Date.Series.10-11-2008.XViD.mkv","expected":{"title":"Date Series"},"locators":["guessit/test/episodes.yml#L1989"]}
+{"id":"GuessIt-0509","filename":"scrubs.s06e09.dvdrip.xvid-wat.avi","expected":{"title":"Scrubs","season":6,"episodes":[9]},"locators":["guessit/test/episodes.yml#L1994"]}
+{"id":"GuessIt-0510","filename":"[PuyaSubs!] Digimon Adventure tri - 01 [720p][F9967949].mkv","expected":{"title":"Digimon Adventure tri","episodes":[1]},"locators":["guessit/test/episodes.yml#L2005"]}
+{"id":"GuessIt-0511","filename":"Sherlock.S01.720p.BluRay.x264-AVCHD.mkv","expected":{"title":"Sherlock","season":1},"locators":["guessit/test/episodes.yml#L2013"]}
+{"id":"GuessIt-0512","filename":"Running.Wild.With.Bear.Grylls.S02E07.Michael.B.Jordan.PROPER.HDTV.x264-W4F.avi","expected":{"title":"Running Wild With Bear Grylls","season":2,"episodes":[7]},"locators":["guessit/test/episodes.yml#L2020"]}
+{"id":"GuessIt-0513","filename":"Homeland.S05E11.Our.Man.in.Damascus.German.Sub.720p.HDTV.x264.iNTERNAL-BaCKToRG.mkv","expected":{"title":"Homeland","season":5,"episodes":[11]},"locators":["guessit/test/episodes.yml#L2032"]}
+{"id":"GuessIt-0514","filename":"Breaking.Bad.S01E01.2008.BluRay.VC1.1080P.5.1.WMV-NOVO.mkv","expected":{"title":"Breaking Bad","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L2144"]}
+{"id":"GuessIt-0515","filename":"Cosmos.A.Space.Time.Odyssey.S01E02.HDTV.x264.PROPER-LOL.mkv","expected":{"title":"Cosmos A Space Time Odyssey","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2156"]}
+{"id":"GuessIt-0516","filename":"Fear.The.Walking.Dead.S02E01.HDTV.x264.AAC.MP4-k3n.mkv","expected":{"title":"Fear The Walking Dead","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L2068"]}
+{"id":"GuessIt-0517","filename":"Elementary.S01E01.Pilot.DVDSCR.x264.PREAiR-NoGRP.mkv","expected":{"title":"Elementary","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L2167"]}
+{"id":"GuessIt-0518","filename":"Once.Upon.a.Time.S05E19.HDTV.x264.REPACK-LOL[ettv].mkv","expected":{"title":"Once Upon a Time","season":5,"episodes":[19]},"locators":["guessit/test/episodes.yml#L2091"]}
+{"id":"GuessIt-0519","filename":"Show.Name.S01E03.WEB-DL.x264.HUN-nIk.mkv","expected":{"title":"Show Name","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L2102"]}
+{"id":"GuessIt-0520","filename":"Game.of.Thrones.S6.Ep5.X265.Dolby.2.0.KTM3.mp4","expected":{"title":"Game of Thrones","season":6,"episodes":[5]},"locators":["guessit/test/episodes.yml#L2112"]}
+{"id":"GuessIt-0521","filename":"Fargo.-.Season.1.-.720p.BluRay.-.x264.-.ShAaNiG.mkv","expected":{"title":"Fargo","season":1},"locators":["guessit/test/episodes.yml#L2123"]}
+{"id":"GuessIt-0522","filename":"Show.Name.S02E02.Episode.Title.1080p.WEB-DL.x264.5.1Ch.-.Group.mkv","expected":{"title":"Show Name","season":2,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2132"]}
+{"id":"GuessIt-0523","filename":"Fear.The.Walking.Dead.S02E01.HDTV.x264.AAC.MP4-k3n.mp4","expected":{"title":"Fear The Walking Dead","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L2181"]}
+{"id":"GuessIt-0524","filename":"Game.of.Thrones.S03.1080p.BluRay.DTS-HD.MA.5.1.AVC.REMUX-FraMeSToR.mkv","expected":{"title":"Game of Thrones","season":3},"locators":["guessit/test/episodes.yml#L2192"]}
+{"id":"GuessIt-0525","filename":"Show.Name.S01E02.HDTV.x264.NL-subs-ABC.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2204"]}
+{"id":"GuessIt-0526","filename":"Friends.S01-S10.COMPLETE.720p.BluRay.x264-PtM.mkv","expected":{"title":"Friends"},"locators":["guessit/test/episodes.yml#L2214"]}
+{"id":"GuessIt-0527","filename":"Duck.Dynasty.S02E07.Streik.German.DOKU.DL.WS.DVDRiP.x264-CDP.mkv","expected":{"title":"Duck Dynasty","season":2,"episodes":[7]},"locators":["guessit/test/episodes.yml#L2234"]}
+{"id":"GuessIt-0528","filename":"Family.Guy.S13E14.JOLO.German.AC3D.DL.720p.WebHD.x264-CDD.mkv","expected":{"title":"Family Guy","season":13,"episodes":[14]},"locators":["guessit/test/episodes.yml#L2248"]}
+{"id":"GuessIt-0529","filename":"Breaking.Bad.COMPLETE.1080p.BluRay.x264-GRP.mkv","expected":{"title":"Breaking Bad"},"locators":["guessit/test/episodes.yml#L2263"]}
+{"id":"GuessIt-0530","filename":"The.Wire.COMPLETE.SERIES.720p.BluRay-GRP.mkv","expected":{"title":"The Wire"},"locators":["guessit/test/episodes.yml#L2272"]}
+{"id":"GuessIt-0531","filename":"Chernobyl.COMPLETE.MINISERIES.1080p.WEB-GRP.mkv","expected":{"title":"Chernobyl"},"locators":["guessit/test/episodes.yml#L2280"]}
+{"id":"GuessIt-0532","filename":"The.Wire.COMPLETE.SERIES.2002.720p.BluRay-GRP.mkv","expected":{"title":"The Wire"},"locators":["guessit/test/episodes.yml#L2289"]}
+{"id":"GuessIt-0533","filename":"Chernobyl.2019.COMPLETE.MINISERIES.1080p.WEB-GRP.mkv","expected":{"title":"Chernobyl"},"locators":["guessit/test/episodes.yml#L2298"]}
+{"id":"GuessIt-0534","filename":"Kampen Om Tungtvannet aka The Heavy Water War COMPLETE 720p x265 HEVC-Lund.mkv","expected":{"title":"Kampen Om Tungtvannet aka The Heavy Water War"},"locators":["guessit/test/episodes.yml#L2307"]}
+{"id":"GuessIt-0535","filename":"How.I.Met.Your.Mother.COMPLETE.SERIES.DVDRip.XviD-AR.mkv","expected":{"title":"How I Met Your Mother"},"locators":["guessit/test/episodes.yml#L2315"]}
+{"id":"GuessIt-0536","filename":"Friends.INTEGRALE.MULTi.1080p.BluRay-GRP.mkv","expected":{"title":"Friends"},"locators":["guessit/test/episodes.yml#L2324"]}
+{"id":"GuessIt-0537","filename":"Friends.INTÉGRALE.MULTi.1080p.BluRay-GRP.mkv","expected":{"title":"Friends"},"locators":["guessit/test/episodes.yml#L2325"]}
+{"id":"GuessIt-0538","filename":"Malcolm.LIntegrale.FRENCH.DVDRip-GRP.mkv","expected":{"title":"Malcolm"},"locators":["guessit/test/episodes.yml#L2334"]}
+{"id":"GuessIt-0539","filename":"Malcolm.L'Integrale.FRENCH.DVDRip-GRP.mkv","expected":{"title":"Malcolm"},"locators":["guessit/test/episodes.yml#L2335"]}
+{"id":"GuessIt-0540","filename":"Engrenages.Coffret.Integrale.FRENCH.1080p-GRP.mkv","expected":{"title":"Engrenages"},"locators":["guessit/test/episodes.yml#L2343"]}
+{"id":"GuessIt-0541","filename":"Breaking.Bad.INTEGRALE.Saison.1.FRENCH.1080p-GRP.mkv","expected":{"title":"Breaking Bad","season":1},"locators":["guessit/test/episodes.yml#L2351"]}
+{"id":"GuessIt-0542","filename":"Show Name The Complete Seasons 1 to 5 720p BluRay x265 HEVC-SUJAIDR[UTR].mkv","expected":{"title":"Show Name"},"locators":["guessit/test/episodes.yml#L2360"]}
+{"id":"GuessIt-0543","filename":"Fear.the.Walking.Dead.-.Season.2.epi.02.XviD.Eng.Ac3-5.1.sub.ita.eng.iCV-MIRCrew.mkv","expected":{"title":"Fear the Walking Dead","season":2,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2375"]}
+{"id":"GuessIt-0544","filename":"Game.Of.Thrones.S06E04.720p.PROPER.HDTV.x264-HDD.mkv","expected":{"title":"Game Of Thrones","season":6,"episodes":[4]},"locators":["guessit/test/episodes.yml#L2389"]}
+{"id":"GuessIt-0545","filename":"Marvels.Daredevil.S02E04.WEBRip.x264-NF69.mkv","expected":{"title":"Marvels Daredevil","season":2,"episodes":[4]},"locators":["guessit/test/episodes.yml#L2401"]}
+{"id":"GuessIt-0546","filename":"The.Walking.Dead.S06E01.FRENCH.1080p.WEB-DL.DD5.1.HEVC.x265-GOLF68.mkv","expected":{"title":"The Walking Dead","season":6,"episodes":[1]},"locators":["guessit/test/episodes.yml#L2412"]}
+{"id":"GuessIt-0547","filename":"American.Crime.S01E03.FASTSUB.VOSTFR.720p.HDTV.x264-F4ST.mkv","expected":{"title":"American Crime","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L2425"]}
+{"id":"GuessIt-0548","filename":"Gotham.S02E12.FASTSUB.VOSTFR.HDTV.X264-F4ST3R.mkv","expected":{"title":"Gotham","season":2,"episodes":[12]},"locators":["guessit/test/episodes.yml#L2437"]}
+{"id":"GuessIt-0549","filename":"Australian.Story.2016.05.23.Into.The.Fog.of.War.Part.1.360p.LDTV.WEBRIP.[MPup].mkv","expected":{"title":"Australian Story","part":1},"locators":["guessit/test/episodes.yml#L2449"]}
+{"id":"GuessIt-0550","filename":"Show.Name.S04E06.FRENCH.AHDTV.XviD.mkv","expected":{"title":"Show Name","season":4,"episodes":[6]},"locators":["guessit/test/episodes.yml#L2461"]}
+{"id":"GuessIt-0551","filename":"Show.Name.s06e14.WEBDLRip.-qqss44.avi","expected":{"title":"Show Name","season":6,"episodes":[14]},"locators":["guessit/test/episodes.yml#L2471"]}
+{"id":"GuessIt-0552","filename":"Steven.Universe.S03E06.Steven.Floats.720p.WEBCap.x264-SRS.mkv","expected":{"title":"Steven Universe","season":3,"episodes":[6]},"locators":["guessit/test/episodes.yml#L2482"]}
+{"id":"GuessIt-0553","filename":"Show.Name.S05E09.Some.Episode.Title.WS.DSR.x264-[NY2].mkv","expected":{"title":"Show Name","season":5,"episodes":[9]},"locators":["guessit/test/episodes.yml#L2495"]}
+{"id":"GuessIt-0554","filename":"Squidbillies.S04E05.WS.DSRip.XviD-aAF.mkv","expected":{"title":"Squidbillies","season":4,"episodes":[5]},"locators":["guessit/test/episodes.yml#L2507"]}
+{"id":"GuessIt-0555","filename":"The.B＊.B＊.T＊.S10E01.1080p.HDTV.X264-DIMENSION.mkv","expected":{"title":"The B B T","season":10,"episodes":[1]},"locators":["guessit/test/episodes.yml#L2518"]}
+{"id":"GuessIt-0556","filename":"[Y-F] Very long Show Name Here - 03 Vostfr HD 8bits.mkv","expected":{"title":"Very long Show Name Here","episodes":[3]},"locators":["guessit/test/episodes.yml#L2529"]}
+{"id":"GuessIt-0557","filename":"[.www.site.com.].-.Snooze.and.Go.Sleep.S03E02.1080p.HEVC.x265-MeGusta.mkv","expected":{"title":"Snooze and Go Sleep","season":3,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2538"]}
+{"id":"GuessIt-0558","filename":"show.name.0106.720p-group.mkv","expected":{"title":"Show Name","season":1,"episodes":[6]},"locators":["guessit/test/episodes.yml#L2548"]}
+{"id":"GuessIt-0559","filename":"Coupling - (4x03) - Bed Time.mkv","expected":{"title":"Coupling","season":4,"episodes":[3]},"locators":["guessit/test/episodes.yml#L2562"]}
+{"id":"GuessIt-0560","filename":"Vice.News.Tonight.2016.10.10.1080p.HBO.WEBRip.AAC2.0.H.264-monkee.mkv","expected":{"title":"Vice News Tonight"},"locators":["guessit/test/episodes.yml#L2573"]}
+{"id":"GuessIt-0561","filename":"frasier.s8e6-768660.srt","expected":{"title":"frasier","season":8,"episodes":[6]},"locators":["guessit/test/episodes.yml#L2585"]}
+{"id":"GuessIt-0562","filename":"Show.Name.S03E15.480p.177mb.Proper.HDTV.x264.mkv","expected":{"title":"Show Name","season":3,"episodes":[15]},"locators":["guessit/test/episodes.yml#L2593"]}
+{"id":"GuessIt-0563","filename":"Show.Name.S03E15.480p.4.8GB.Proper.HDTV.x264.mkv","expected":{"title":"Show Name","season":3,"episodes":[15]},"locators":["guessit/test/episodes.yml#L2605"]}
+{"id":"GuessIt-0564","filename":"Show.Name.S03.1.1TB.Proper.HDTV.x264.mkv","expected":{"title":"Show Name","season":3},"locators":["guessit/test/episodes.yml#L2617"]}
+{"id":"GuessIt-0565","filename":"Some.Show.S02E14.1080p.HDTV.X264-reenc.GROUP.mkv","expected":{"title":"Some Show","season":2,"episodes":[14]},"locators":["guessit/test/episodes.yml#L2627"]}
+{"id":"GuessIt-0566","filename":"Some.Show.S02E14.1080p.HDTV.X264-re-enc.GROUP.mkv","expected":{"title":"Some Show","season":2,"episodes":[14]},"locators":["guessit/test/episodes.yml#L2628"]}
+{"id":"GuessIt-0567","filename":"Some.Show.S02E14.1080p.HDTV.X264-re-encoded.GROUP.mkv","expected":{"title":"Some Show","season":2,"episodes":[14]},"locators":["guessit/test/episodes.yml#L2629"]}
+{"id":"GuessIt-0568","filename":"Some.Show.S02E14.1080p.HDTV.X264-reencoded.GROUP.mkv","expected":{"title":"Some Show","season":2,"episodes":[14]},"locators":["guessit/test/episodes.yml#L2630"]}
+{"id":"GuessIt-0569","filename":"Show.Name.2016.S01E01.2160p.AMZN.WEBRip.DDP5.1.x264-Group.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L2642"]}
+{"id":"GuessIt-0570","filename":"Show Name S02e19 [Mux - H264 - Ita Aac] DLMux by UBi.mkv","expected":{"title":"Show Name","season":2,"episodes":[19]},"locators":["guessit/test/episodes.yml#L2657"]}
+{"id":"GuessIt-0571","filename":"Show Name S01e10[Mux - 1080p - H264 - Ita Eng Ac3 - Sub Ita Eng]DLMux By GiuseppeTnT Littlelinx.mkv","expected":{"title":"Show Name","season":1,"episodes":[10]},"locators":["guessit/test/episodes.yml#L2669"]}
+{"id":"GuessIt-0572","filename":"Show Name S04e07-08 [H264 - Ita Aac] HDTVMux by Group.mkv","expected":{"title":"Show Name","season":4,"episodes":[7,8]},"locators":["guessit/test/episodes.yml#L2683"]}
+{"id":"GuessIt-0573","filename":"Show Name 3x18 Un Tuffo Nel Passato ITA HDTVMux x264 Group.mkv","expected":{"title":"Show Name","season":3,"episodes":[18]},"locators":["guessit/test/episodes.yml#L2695"]}
+{"id":"GuessIt-0574","filename":"Show.Name.S03.1080p.BlurayMUX.AVC.DTS-HD.MA.mkv","expected":{"title":"Show Name","season":3},"locators":["guessit/test/episodes.yml#L2707"]}
+{"id":"GuessIt-0575","filename":"Show.Name.-.07.(2016).[RH].[English.Dubbed][WEBRip]..[HD.1080p].mkv","expected":{"title":"Show Name","episodes":[7]},"locators":["guessit/test/episodes.yml#L2718"]}
+{"id":"GuessIt-0576","filename":"Show.Name.-.476-479.(2007).[HorribleSubs][WEBRip]..[HD.720p].mkv","expected":{"title":"Show Name","episodes":[476,477,478,479]},"locators":["guessit/test/episodes.yml#L4331"]}
+{"id":"GuessIt-0577","filename":"Proof.2015.S01E10.1080p.WEB-DL.DD5.1.H.264-KINGS.mkv","expected":{"title":"Proof","season":1,"episodes":[10]},"locators":["guessit/test/episodes.yml#L2754"]}
+{"id":"GuessIt-0578","filename":"Show.Name.S06E16.HC.SWESUB.HDTV.x264.mkv","expected":{"title":"Show Name","season":6,"episodes":[16]},"locators":["guessit/test/episodes.yml#L2768"]}
+{"id":"GuessIt-0579","filename":"White.Rabbit.Project.S01E08.1080p.NF.WEBRip.DD5.1.x264-ViSUM.mkv","expected":{"title":"White Rabbit Project","season":1,"episodes":[8]},"locators":["guessit/test/episodes.yml#L2778"]}
+{"id":"GuessIt-0580","filename":"S02E06 - Playtime Is Different.mp4","expected":{"title":"Daniel Tiger's Neighborhood","season":2,"episodes":[6]},"locators":["guessit/test/episodes.yml#L2794"]}
+{"id":"GuessIt-0581","filename":"160725_02.mkv","expected":{"title":"Zoo","season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L2802"]}
+{"id":"GuessIt-0582","filename":"mxNMuJWeO7PUWCMEwqKSsS6D8Vs9S6V3PHD.mkv","expected":{"title":"We Bare Bears","season":1,"episodes":[14]},"locators":["guessit/test/episodes.yml#L2815"]}
+{"id":"GuessIt-0583","filename":"gNWDXow11s7E0X7GTDrZ.mkv","expected":{"title":"Beyond","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2829"]}
+{"id":"GuessIt-0584","filename":"161219_06.mkv","expected":{"title":"Bones","season":12,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2844"]}
+{"id":"GuessIt-0585","filename":"QoQ-sbuSLN.462.H.1.5DD.LD-BEW.p0801.70E10S.5102.sregnesseM.ehT.mkv","expected":{"title":"The Messengers","season":1,"episodes":[7]},"locators":["guessit/test/episodes.yml#L2858"]}
+{"id":"GuessIt-0586","filename":"LN-462.H.0.2CAA.LD-BEW.p0801.eiL.uoY.yaW.eht.evoL.10E20S.retraC.gnidniF.mkv","expected":{"title":"Finding Carter","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L2873"]}
+{"id":"GuessIt-0587","filename":"sbuS LN-1.5DD LD-BEW p0801 21E20S toboR .rM.mkv","expected":{"title":"Mr Robot","season":2,"episodes":[12]},"locators":["guessit/test/episodes.yml#L2887"]}
+{"id":"GuessIt-0588","filename":"Show.Name.-.Temporada.1.720p.HDTV.x264[Cap.102]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2898"]}
+{"id":"GuessIt-0589","filename":"Show.Name.-.Temporada.1.720p.HDTV.x264[Cap.102]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2899"]}
+{"id":"GuessIt-0590","filename":"Show.Name.-.Temporada.1.720p.HDTV.x264[Cap.102]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2900"]}
+{"id":"GuessIt-0591","filename":"Show Name - Temporada 4 [HDTV][Cap.408][Espanol Castellano].mkv","expected":{"title":"Show Name","season":4,"episodes":[8]},"locators":["guessit/test/episodes.yml#L2912"]}
+{"id":"GuessIt-0592","filename":"Show Name - Temporada 4 [HDTV][Cap.408][Español Castellano].mkv","expected":{"title":"Show Name","season":4,"episodes":[8]},"locators":["guessit/test/episodes.yml#L2913"]}
+{"id":"GuessIt-0593","filename":"Show.Name.-.Temporada1.[HDTV][Cap.105][Español.Castellano].mkv","expected":{"title":"Show Name","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L2927"]}
+{"id":"GuessIt-0594","filename":"Show.Name.-.Temporada1.[HDTV][Cap.105][Español].mkv","expected":{"title":"Show Name","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L2936"]}
+{"id":"GuessIt-0595","filename":"Show.Name.-.Temporada.1.720p.HDTV.x264[Cap.102_104]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":1,"episodes":[2,3,4]},"locators":["guessit/test/episodes.yml#L2945"]}
+{"id":"GuessIt-0596","filename":"Show.Name.-.Temporada.15.720p.HDTV.x264[Cap.1503]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":15,"episodes":[3]},"locators":["guessit/test/episodes.yml#L2957"]}
+{"id":"GuessIt-0597","filename":"Show.Name.-.Temporada.15.720p.HDTV.x264[Cap.1503_1506]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":15,"episodes":[3,4,5,6]},"locators":["guessit/test/episodes.yml#L2969"]}
+{"id":"GuessIt-0598","filename":"Show.Name.-.Temp.1.720p.HDTV.x264[Cap.102]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2981"]}
+{"id":"GuessIt-0599","filename":"Show.Name.-.Tem.1.720p.HDTV.x264[Cap.102]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L2993"]}
+{"id":"GuessIt-0600","filename":"Show.Name.-.Tem.1.720p.HDTV.x264[Cap.112_114.Final]SPANISH.AUDIO-NEWPCT.mkv","expected":{"title":"Show Name","season":1,"episodes":[12,13,14]},"locators":["guessit/test/episodes.yml#L3005"]}
+{"id":"GuessIt-0601","filename":"Mastercook Italia - Stagione 6 (2016) 720p ep13 spyro.mkv","expected":{"title":"Mastercook Italia","season":6,"episodes":[13]},"locators":["guessit/test/episodes.yml#L3017"]}
+{"id":"GuessIt-0602","filename":"Mastercook Italia - Stagione 6 (2016) 720p Episodio 13 spyro.mkv","expected":{"title":"Mastercook Italia","season":6,"episodes":[13]},"locators":["guessit/test/episodes.yml#L3027"]}
+{"id":"GuessIt-0603","filename":"Show Name 3x18 Un Tuffo Nel Passato ITA HDTVMux x264 NovaRip.mkv","expected":{"title":"Show Name","season":3,"episodes":[18]},"locators":["guessit/test/episodes.yml#L3051"]}
+{"id":"GuessIt-0604","filename":"Show.Name.S01E09.Subbed.1080p.BluRay.x264-RRH.mkv","expected":{"title":"Show Name","season":1,"episodes":[9]},"locators":["guessit/test/episodes.yml#L3068"]}
+{"id":"GuessIt-0605","filename":"Show.Name.S06E05.1080p.WEBRip.Legendado.PT-BR.mkv","expected":{"title":"Show Name","season":6,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3080"]}
+{"id":"GuessIt-0606","filename":"Show.Name.S06E05.1080p.WEBRip.Legendas.PT-BR.mkv","expected":{"title":"Show Name","season":6,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3081"]}
+{"id":"GuessIt-0607","filename":"Show.Name.S06E05.1080p.WEBRip.Legenda.PT-BR.mkv","expected":{"title":"Show Name","season":6,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3082"]}
+{"id":"GuessIt-0608","filename":"Show.Name.S01E07.Super, Title.WEB-DL 720p.br.srt","expected":{"title":"Show Name","season":1,"episodes":[7]},"locators":["guessit/test/episodes.yml#L3092"]}
+{"id":"GuessIt-0609","filename":"Show.Name.S06E05.1080p.WEBRip.Legendado.PT.mkv","expected":{"title":"Show Name","season":6,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3107"]}
+{"id":"GuessIt-0610","filename":"Show.Name.S05E01.SPANISH.SUBBED.720p.HDTV.x264-sPHD.mkv","expected":{"title":"Show Name","season":5,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3117"]}
+{"id":"GuessIt-0611","filename":"Show.Name.S01E01.German.Subbed.HDTV.XviD-ASAP.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3128"]}
+{"id":"GuessIt-0612","filename":"Show.Name.S04E21.Aint.Nothing.Like.the.Real.Thing.German.Custom.Subbed.720p.HDTV.x264.iNTERNAL-BaCKToRG.mkv","expected":{"title":"Show Name","season":4,"episodes":[21]},"locators":["guessit/test/episodes.yml#L3138"]}
+{"id":"GuessIt-0613","filename":"Show.Name.S01.Season.Complet.WEBRiP.Ro.Subbed.TM.mkv","expected":{"title":"Show Name","season":1},"locators":["guessit/test/episodes.yml#L3149"]}
+{"id":"GuessIt-0614","filename":"Show.Name.(2013).Season.3.-.Eng.Soft.Subtitles.720p.WEBRip.x264.[MKV,AC3,5.1].Ehhhh.mkv","expected":{"title":"Show Name","season":3},"locators":["guessit/test/episodes.yml#L3157"]}
+{"id":"GuessIt-0615","filename":"Show.Name.S02E03.720p.HDTV.x264-Belex.-.Dual.Audio.-.Dublado.mkv","expected":{"title":"Show Name","season":2,"episodes":[3]},"locators":["guessit/test/episodes.yml#L3173"]}
+{"id":"GuessIt-0616","filename":"Show.Name.S06E10.1080p.WEB-DL.DUAL.[Dublado].RK.mkv","expected":{"title":"Show Name","season":6,"episodes":[10]},"locators":["guessit/test/episodes.yml#L3185"]}
+{"id":"GuessIt-0617","filename":"Show.Name.S06E12.720p.WEB-DL.Dual.Audio.Dublado.mkv","expected":{"title":"Show Name","season":6,"episodes":[12]},"locators":["guessit/test/episodes.yml#L3196"]}
+{"id":"GuessIt-0618","filename":"Show.Name.S05E07.720p.DUBLADO.HDTV.x264-0SEC-pia.mkv","expected":{"title":"Show Name","season":5,"episodes":[7]},"locators":["guessit/test/episodes.yml#L3206"]}
+{"id":"GuessIt-0619","filename":"Show.Name.S02E07.Shiva.AC3.Dubbed.WEBRip.x264.mkv","expected":{"title":"Show Name","season":2,"episodes":[7]},"locators":["guessit/test/episodes.yml#L3218"]}
+{"id":"GuessIt-0620","filename":"Show.Name.S05.1080p.BluRay.x264-Belex.-.Dual.Audio.+.Legendas.mkv","expected":{"title":"Show Name","season":5},"locators":["guessit/test/episodes.yml#L3243"]}
+{"id":"GuessIt-0621","filename":"Show.Name.S01E03.HDTV.Subtitulado.Esp.SC.mkv","expected":{"title":"Show Name","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L3255"]}
+{"id":"GuessIt-0622","filename":"Show.Name.S01E03.HDTV.Subtitulado.Espanol.SC.mkv","expected":{"title":"Show Name","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L3256"]}
+{"id":"GuessIt-0623","filename":"Show.Name.S01E03.HDTV.Subtitulado.Español.SC.mkv","expected":{"title":"Show Name","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L3257"]}
+{"id":"GuessIt-0624","filename":"Show.Name.S02E08.720p.WEB-DL.Subtitles.mkv","expected":{"title":"Show Name","season":2,"episodes":[8]},"locators":["guessit/test/episodes.yml#L3267"]}
+{"id":"GuessIt-0625","filename":"Show.Name.S02E08.Subbed.720p.WEB-DL.mkv","expected":{"title":"Show Name","season":2,"episodes":[8]},"locators":["guessit/test/episodes.yml#L3268"]}
+{"id":"GuessIt-0626","filename":"Show.Name.s01e01.german.Dubbed.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3278"]}
+{"id":"GuessIt-0627","filename":"Show.Name.S06E05.Das.Toor.German.AC3.Dubbed.HDTV.German.mkv","expected":{"title":"Show Name","season":6,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3285"]}
+{"id":"GuessIt-0628","filename":"Show.Name.S01E01.Savage.Season.GERMAN.DUBBED.WS.HDTVRip.x264-TVP.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3294"]}
+{"id":"GuessIt-0629","filename":"[AnimeRG].Show.Name.-.03.[Eng.Dubbed].[720p].[WEB-DL].[JRR].mkv","expected":{"title":"Show Name","episodes":[3]},"locators":["guessit/test/episodes.yml#L3307"]}
+{"id":"GuessIt-0630","filename":"[RH].Show.Name.-.03.[English.Dubbed].[1080p].mkv","expected":{"title":"Show Name","episodes":[3]},"locators":["guessit/test/episodes.yml#L3317"]}
+{"id":"GuessIt-0631","filename":"Show.Name.S05E05.HDTV.XviD-AFG.HebSubs.mkv","expected":{"title":"Show Name","season":5,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3326"]}
+{"id":"GuessIt-0632","filename":"Show Name - S02E31 - Episode 55 (720p.HDTV).mkv","expected":{"title":"Show Name","season":2,"episodes":[31]},"locators":["guessit/test/episodes.yml#L3336"]}
+{"id":"GuessIt-0633","filename":"Show.Name.S02E06.eps2.4.m4ster-s1ave.aes.1080p.AMZN.WEBRip.DD5.1.x264-GROUP.mkv","expected":{"title":"Show Name","season":2,"episodes":[6]},"locators":["guessit/test/episodes.yml#L3346"]}
+{"id":"GuessIt-0634","filename":"Show.Name.S01E05.3xpl0its.wmv.720p.WEBdl.EN-SUB.x264-[MULVAcoded].mkv","expected":{"title":"Show Name","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3361"]}
+{"id":"GuessIt-0635","filename":"Show Name S01E06 DVD-RIP x264-S4L.mkv","expected":{"title":"Show Name","season":1,"episodes":[6]},"locators":["guessit/test/episodes.yml#L3374"]}
+{"id":"GuessIt-0636","filename":"[SuperGroup].Show.Name.-.06.[720.Hi10p][1F5578AC].mkv","expected":{"title":"Show Name","episodes":[6]},"locators":["guessit/test/episodes.yml#L3399"]}
+{"id":"GuessIt-0637","filename":"[SuperGroup].Show.Name.-.06.[1080.Hi10p][1F5578AC].mkv","expected":{"title":"Show Name","episodes":[6]},"locators":["guessit/test/episodes.yml#L3409"]}
+{"id":"GuessIt-0638","filename":"[MK-Pn8].Dimension.W.-.05.[720p][Hi10][Dual][TV-Dub][EDA6E7F1].mkv","expected":{"title":"Dimension W","episodes":[5]},"locators":["guessit/test/episodes.yml#L3418"]}
+{"id":"GuessIt-0639","filename":"[Zero-Raws].Show.Name.493-498.&.500-507.(CX.1280x720.VFR.x264.AAC).mkv","expected":{"title":"Show Name","episodes":[493,494,495,496,497,498,500,501,502,503,504,505,506,507]},"locators":["guessit/test/episodes.yml#L3431"]}
+{"id":"GuessIt-0640","filename":"Show.Name.S01E06.NetflixUHD.mkv","expected":{"title":"Show Name","season":1,"episodes":[6]},"locators":["guessit/test/episodes.yml#L3442"]}
+{"id":"GuessIt-0641","filename":"Show.Name.S04E13.FINAL.MULTI.DD51.2160p.NetflixUHDRip.x265-TVS.mkv","expected":{"title":"Show Name","season":4,"episodes":[13]},"locators":["guessit/test/episodes.yml#L3450"]}
+{"id":"GuessIt-0642","filename":"Show.Name.S06E11.Of.Late.I.Think.of.Rosewood.iTunesHD.x264.mkv","expected":{"title":"Show Name","season":6,"episodes":[11]},"locators":["guessit/test/episodes.yml#L3466"]}
+{"id":"GuessIt-0643","filename":"Show.Name.S01.720p.iTunes.h264-Group.mkv","expected":{"title":"Show Name","season":1},"locators":["guessit/test/episodes.yml#L3476"]}
+{"id":"GuessIt-0644","filename":"Show.Name.1x01.eps1.0.hellofriend.(HDiTunes.Ac3.Esp).(2015).By.Malaguita.avi","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3485"]}
+{"id":"GuessIt-0645","filename":"[Hanamaru&LoliHouse] The Dragon Dentist - 01 [WebRip 1920x1080 HEVC-yuv420p10 AAC].mkv","expected":{"title":"The Dragon Dentist","episodes":[1]},"locators":["guessit/test/episodes.yml#L3498"]}
+{"id":"GuessIt-0646","filename":"Show Name - Season 1 Episode 50.mkv","expected":{"title":"Show Name","season":1,"episodes":[50]},"locators":["guessit/test/episodes.yml#L3511"]}
+{"id":"GuessIt-0647","filename":"Vikings.Seizoen.4.1080p.Web.NLsubs.mkv","expected":{"title":"Vikings","season":4},"locators":["guessit/test/episodes.yml#L3517"]}
+{"id":"GuessIt-0648","filename":"Star.Wars.Rebels.S01E01.Spark.of.Rebellion.ALTERNATE.CUT.HDTV.x264-W4F.mp4","expected":{"title":"Star Wars Rebels","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3525"]}
+{"id":"GuessIt-0649","filename":"DCs.Legends.of.Tomorrow.S02E12.HDTV.XviD-FUM.mkv","expected":{"title":"DCs Legends of Tomorrow","season":2,"episodes":[12]},"locators":["guessit/test/episodes.yml#L3537"]}
+{"id":"GuessIt-0650","filename":"DC's Legends of Tomorrow 2016 - S02E02.mkv","expected":{"title":"DC's Legends of Tomorrow","season":2,"episodes":[2]},"locators":["guessit/test/episodes.yml#L3546"]}
+{"id":"GuessIt-0651","filename":"Broadchurch.S01.DIRFIX.720p.BluRay.x264-SHORTBREHD.mkv","expected":{"title":"Broadchurch","season":1},"locators":["guessit/test/episodes.yml#L3553"]}
+{"id":"GuessIt-0652","filename":"Simply Red - 2016-07-08 Montreux Jazz Festival 720p.mkv","expected":{"title":"Simply Red"},"locators":["guessit/test/episodes.yml#L3564"]}
+{"id":"GuessIt-0653","filename":"Ridiculousness.S07E14.iNTERNAL.HDTV.x264-YesTV.mkv","expected":{"title":"Ridiculousness","season":7,"episodes":[14]},"locators":["guessit/test/episodes.yml#L3571"]}
+{"id":"GuessIt-0654","filename":"Stephen.Colbert.2016.05.25.James.McAvoy.iNTERNAL.XviD-AFG.mkv","expected":{"title":"Stephen Colbert"},"locators":["guessit/test/episodes.yml#L3581"]}
+{"id":"GuessIt-0655","filename":"The.100.S01E13.iNTERNAL.READNFO.720p.HDTV.x264-2HD.mkv","expected":{"title":"The 100","season":1,"episodes":[13]},"locators":["guessit/test/episodes.yml#L3590"]}
+{"id":"GuessIt-0656","filename":"The.100.S01E13.READ.NFO.720p.HDTV.x264-2HD.mkv","expected":{"title":"The 100","season":1,"episodes":[13]},"locators":["guessit/test/episodes.yml#L3601"]}
+{"id":"GuessIt-0657","filename":"Dr.Ken.S01E21.SAMPLEFIX.720p.HDTV.x264-SVA.mkv","expected":{"title":"Dr Ken","season":1,"episodes":[21]},"locators":["guessit/test/episodes.yml#L3612"]}
+{"id":"GuessIt-0658","filename":"Rick and Morty Season 1 [UNCENSORED] [BDRip] [1080p] [HEVC].mkv","expected":{"title":"Rick and Morty","season":1},"locators":["guessit/test/episodes.yml#L3623"]}
+{"id":"GuessIt-0659","filename":"12.Monkeys.S01E01.LiMiTED.FRENCH.1080p.WEB-DL.H264-AUTHORiTY.mkv","expected":{"title":"12 Monkeys","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3633"]}
+{"id":"GuessIt-0660","filename":"Undateable.2014.S03E05.West.Feed.HDTV.x264-2HD.mkv","expected":{"title":"Undateable","season":3,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3645"]}
+{"id":"GuessIt-0661","filename":"Undateable.2014.S02E07-E08.Live.Episode.West.Coast.Feed.HDTV.x264-2HD.mkv","expected":{"title":"Undateable","season":2,"episodes":[7,8]},"locators":["guessit/test/episodes.yml#L3656"]}
+{"id":"GuessIt-0662","filename":"Undateable.S03E01-E02.LIVE.EAST.FEED.720p.HDTV.x264-KILLERS.mkv","expected":{"title":"Undateable","season":3,"episodes":[1,2]},"locators":["guessit/test/episodes.yml#L3667"]}
+{"id":"GuessIt-0663","filename":"Undateable.2014.S02E07.Live.Episode.East.Coast.Feed.HDTV.x264-2HD.mkv","expected":{"title":"Undateable","season":2,"episodes":[7]},"locators":["guessit/test/episodes.yml#L3678"]}
+{"id":"GuessIt-0664","filename":"Undateable.2014.S02E07.East.Coast.Feed.720p.WEB-DL.DD5.1.H.264-NTb.mkv","expected":{"title":"Undateable","season":2,"episodes":[7]},"locators":["guessit/test/episodes.yml#L3689"]}
+{"id":"GuessIt-0665","filename":"True Detective S02E04 720p HDTV x264-0SEC [GloDLS].mkv","expected":{"title":"True Detective","season":2,"episodes":[4]},"locators":["guessit/test/episodes.yml#L3703"]}
+{"id":"GuessIt-0666","filename":"Anthony.Bourdain.Parts.Unknown.S09E01.Los.Angeles.720p.HDTV.x264-MiNDTHEGAP.mkv","expected":{"title":"Anthony Bourdain Parts Unknown","season":9,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3714"]}
+{"id":"GuessIt-0667","filename":"feud.s01e05.and.the.winner.is.(the.oscars.of.1963).720p.amzn.webrip.dd5.1.x264-casstudio.mkv","expected":{"title":"feud","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3728"]}
+{"id":"GuessIt-0668","filename":"Adventure.Time.S08E16.Elements.Part.1.Skyhooks.720p.WEB-DL.AAC2.0.H.264-RTN.mkv","expected":{"title":"Adventure Time","season":8,"episodes":[16]},"locators":["guessit/test/episodes.yml#L3744"]}
+{"id":"GuessIt-0669","filename":"That '70s Show - S07E22 - 2000 Light Years from Home.mkv","expected":{"title":"That '70s Show","season":7,"episodes":[22]},"locators":["guessit/test/episodes.yml#L3758"]}
+{"id":"GuessIt-0670","filename":"Show.Name.S02E01.Super.Title.720p.WEB-DL.DD5.1.H.264-ABC.nzb.mkv","expected":{"title":"Show Name","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3766"]}
+{"id":"GuessIt-0671","filename":"mkv]-Group.mkv","expected":{"title":"Bleach","episodes":[312]},"locators":["guessit/test/episodes.yml#L3780"]}
+{"id":"GuessIt-0672","filename":"The.Expanse.S02E08.720p.WEBRip.x264.EAC3-KiNGS.mkv","expected":{"title":"The Expanse","season":2,"episodes":[8]},"locators":["guessit/test/episodes.yml#L3789"]}
+{"id":"GuessIt-0673","filename":"Series_name.2005.211.episode.title.avi","expected":{"title":"Series name","season":2,"episodes":[11]},"locators":["guessit/test/episodes.yml#L3802"]}
+{"id":"GuessIt-0674","filename":"the.flash.2014.208.hdtv-lol[ettv].mkv","expected":{"title":"the flash","season":2,"episodes":[8]},"locators":["guessit/test/episodes.yml#L3811"]}
+{"id":"GuessIt-0675","filename":"[Despair-Paradise].Kono.Subarashii.Sekai.ni.Shukufuku.wo!.2.-..09.vostfr.FHD.mkv","expected":{"title":"Kono Subarashii Sekai ni Shukufuku wo! 2","episodes":[9]},"locators":["guessit/test/episodes.yml#L3821"]}
+{"id":"GuessIt-0676","filename":"Whose.Line.is.it.Anyway.US.S13E01.720p.WEB.x264-TBS.mkv","expected":{"title":"Whose Line is it Anyway","season":13,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3829"]}
+{"id":"GuessIt-0677","filename":"Planet.Earth.II.S01.2160p.UHD.BluRay.HDR.DTS-HD.MA5.1.x265-ULTRAHDCLUB.mkv","expected":{"title":"Planet Earth II","season":1},"locators":["guessit/test/episodes.yml#L3841"]}
+{"id":"GuessIt-0678","filename":"Reizen.Waes.S03E05.China.PART1.FLEMISH.1080p.HDTV.MP2.H.264-NOGRP.mkv","expected":{"title":"Reizen Waes","season":3,"part":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3854"]}
+{"id":"GuessIt-0679","filename":"Marvel's.Agent.Carter.S02E05.The.Atomic.Job.1080p.WEB-DL.DD5.1.H.264-Coo7.mkv","expected":{"title":"Marvel's Agent Carter","season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3868"]}
+{"id":"GuessIt-0680","filename":"My.Name.Is.Earl.S01-S04.DVDRip.XviD-AR.mkv","expected":{"title":"My Name Is Earl"},"locators":["guessit/test/episodes.yml#L3876"]}
+{"id":"GuessIt-0681","filename":"American.Dad.S01E01.Pilot.DVDRip.x264-CS.mkv","expected":{"title":"American Dad","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3885"]}
+{"id":"GuessIt-0682","filename":"Black.Sails.S01E01.HDTV.XviD.HebSubs-DR.mkv","expected":{"title":"Black Sails","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3896"]}
+{"id":"GuessIt-0683","filename":"The.West.Wing.S04E06.Game.On.720p.WEB-DL.AAC2.0.H.264-MC.mkv","expected":{"title":"The West Wing","season":4,"episodes":[6]},"locators":["guessit/test/episodes.yml#L3906"]}
+{"id":"GuessIt-0684","filename":"12.Monkeys.S02E05.1080p.WEB-DL.DD5.1.H.264-NA.mkv","expected":{"title":"12 Monkeys","season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L3919"]}
+{"id":"GuessIt-0685","filename":"Fear.the.Walking.Dead.S03E07.1080p.AMZN.WEB-DL.DD+5.1.H.264-VLAD.mkv","expected":{"title":"Fear the Walking Dead","season":3,"episodes":[7]},"locators":["guessit/test/episodes.yml#L3931"]}
+{"id":"GuessIt-0686","filename":"American.Crime.S01E02.1080p.WEB-DL.DD5.1.H.264-NL.mkv","expected":{"title":"American Crime","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L3944"]}
+{"id":"GuessIt-0687","filename":"Better.Call.Saul.S02.720p.HDTV.x264-TL.mkv","expected":{"title":"Better Call Saul","season":2},"locators":["guessit/test/episodes.yml#L3956"]}
+{"id":"GuessIt-0688","filename":"60.Minutes.2008.12.14.HDTV.XviD-YT.mkv","expected":{"title":"60 Minutes"},"locators":["guessit/test/episodes.yml#L3965"]}
+{"id":"GuessIt-0689","filename":"Storm.Chasers.Season.1.mkv","expected":{"title":"Storm Chasers","season":1},"locators":["guessit/test/episodes.yml#L3974"]}
+{"id":"GuessIt-0690","filename":"Faking.It.2014.S03E08.720p.HDTV.x264-AVS.mkv","expected":{"title":"Faking It","season":3,"episodes":[8]},"locators":["guessit/test/episodes.yml#L3979"]}
+{"id":"GuessIt-0691","filename":"Marvels.Agents.of.S.H.I.E.L.D.S04E01.The.Ghost.1080p.WEB-DL.DD5.1.H.264-AG.mkv","expected":{"title":"Marvels Agents of S.H.I.E.L.D.","season":4,"episodes":[1]},"locators":["guessit/test/episodes.yml#L3990"]}
+{"id":"GuessIt-0692","filename":"[FASubs & TTF] Inuyasha - 099 [DVD] [B15AA1AC].mkv","expected":{"title":"Inuyasha","episodes":[99]},"locators":["guessit/test/episodes.yml#L4004"]}
+{"id":"GuessIt-0693","filename":"Show.Name.S01E03.PL.SUBBED.480p.WEBRiP.x264.mkv","expected":{"title":"Show Name","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L4013"]}
+{"id":"GuessIt-0694","filename":"Show.Name.s10e15(233).480p.BDRip-AVC.Ukr.hurtom.mkv","expected":{"title":"Show Name","season":10,"episodes":[15]},"locators":["guessit/test/episodes.yml#L4024"]}
+{"id":"GuessIt-0695","filename":"Goof.Troop.1x24.Waste.Makes.Haste.720p.HDTV.x264.CZ-SDTV.mkv","expected":{"title":"Goof Troop","season":1,"episodes":[24]},"locators":["guessit/test/episodes.yml#L4036"]}
+{"id":"GuessIt-0696","filename":"Marvels.Daredevil.S02E11.German.DL.DUBBED.2160p.WebUHD.x264-UHDTV.mkv","expected":{"title":"Marvels Daredevil","season":2,"episodes":[11]},"locators":["guessit/test/episodes.yml#L4048"]}
+{"id":"GuessIt-0697","filename":"BBC The Story of China 1 of 6 - Ancestors CC HDTV x264 AC3 2.0 720p mkv.mkv","expected":{"title":"BBC The Story of China","episodes":[1]},"locators":["guessit/test/episodes.yml#L4059"]}
+{"id":"GuessIt-0698","filename":"Duck.Dynasty.S09E04.Drone.Survivor.720p.AE.WEBRip.AAC2.0.H264-BTW[rartv].mkv","expected":{"title":"Duck Dynasty","season":9,"episodes":[4]},"locators":["guessit/test/episodes.yml#L4072"]}
+{"id":"GuessIt-0699","filename":"Mr.Selfridge.S04E03.720p.WEB-DL.AAC2.0.H264-MS[rartv].mkv","expected":{"title":"Mr Selfridge","season":4,"episodes":[3]},"locators":["guessit/test/episodes.yml#L4087"]}
+{"id":"GuessIt-0700","filename":"Second.Chance.S01E02.One.More.Notch.1080p.WEB-DL.DD5.1.H264-SC[rartv].mkv","expected":{"title":"Second Chance","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L4099"]}
+{"id":"GuessIt-0701","filename":"Total.Divas.S05E01.720p.HDTV.AAC2.0.H.264-SC-SDH.mkv","expected":{"title":"Total Divas","season":5,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4112"]}
+{"id":"GuessIt-0702","filename":"Marvel's Jessica Jones (2015) s01e09 - AKA Sin Bin.mkv","expected":{"title":"Marvel's Jessica Jones","season":1,"episodes":[9]},"locators":["guessit/test/episodes.yml#L4125"]}
+{"id":"GuessIt-0703","filename":"Hotel.Hell.S01E01.720p.DD5.1.448kbps-ALANiS.mkv","expected":{"title":"Hotel Hell","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4133"]}
+{"id":"GuessIt-0704","filename":"Greys.Anatomy.S07D1.NTSC.DVDR-ToF.mkv","expected":{"title":"Greys Anatomy","season":7},"locators":["guessit/test/episodes.yml#L4153"]}
+{"id":"GuessIt-0705","filename":"Greys.Anatomy.S07D1-3&5.NTSC.DVDR-ToF.mkv","expected":{"title":"Greys Anatomy","season":7},"locators":["guessit/test/episodes.yml#L4162"]}
+{"id":"GuessIt-0706","filename":"El.Principe.2014.S01D01.SPANiSH.COMPLETE.BLURAY-COJONUDO.mkv","expected":{"title":"El Principe","season":1},"locators":["guessit/test/episodes.yml#L4171"]}
+{"id":"GuessIt-0707","filename":"The Simpsons - Season 2 Complete [DVDRIP VP7 KEGGERMAN.mkv","expected":{"title":"The Simpsons","season":2},"locators":["guessit/test/episodes.yml#L4182"]}
+{"id":"GuessIt-0708","filename":"Barney & Friends_ Easy as ABC (Season 9_ Episode 15)_VP8_Vorbis_360p.webm","expected":{"title":"Barney & Friends Easy as ABC","season":9,"episodes":[15]},"locators":["guessit/test/episodes.yml#L4191"]}
+{"id":"GuessIt-0709","filename":"Victoria.S01.1080p.BluRay.HEVC.DTSMA.LPCM.PGS-OZM.mkv","expected":{"title":"Victoria","season":1},"locators":["guessit/test/episodes.yml#L4201"]}
+{"id":"GuessIt-0710","filename":"The.Prisoners.S01E03.1080p.DM.AAC2.0.x264-BTN.mkv","expected":{"title":"The Prisoners","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L4214"]}
+{"id":"GuessIt-0711","filename":"Panorama.S2013E25.Broken.by.Battle.1080p.DM.AAC2.0.x264-BTN.mkv","expected":{"title":"Panorama","season":2013,"episodes":[25]},"locators":["guessit/test/episodes.yml#L4226"]}
+{"id":"GuessIt-0712","filename":"Our.World.S2014E11.Chinas.Model.Army.720p.DM.AAC2.0.x264-BTN.mkv","expected":{"title":"Our World","season":2014,"episodes":[11]},"locators":["guessit/test/episodes.yml#L4239"]}
+{"id":"GuessIt-0713","filename":"Storyville.S2016E08.My.Nazi.Legacy.1080p.DM.x264-BTN.mkv","expected":{"title":"Storyville","season":2016,"episodes":[8]},"locators":["guessit/test/episodes.yml#L4252"]}
+{"id":"GuessIt-0714","filename":"Comedians.in.Cars.Getting.Coffee.S07E01.1080p.DM.FLAC2.0.x264-NTb.mkv","expected":{"title":"Comedians in Cars Getting Coffee","season":7,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4263"]}
+{"id":"GuessIt-0715","filename":"[SomeGroup-Fansub]_Show_Name_727_[VOSTFR][HD_1280x720].mkv","expected":{"title":"Show Name","episodes":[727]},"locators":["guessit/test/episodes.yml#L4275"]}
+{"id":"GuessIt-0716","filename":"[GROUP]Show_Name_726_[VOSTFR]_[V1]_[8bit]_[720p]_[2F7B3FA2].mkv","expected":{"title":"Show Name","episodes":[726]},"locators":["guessit/test/episodes.yml#L4284"]}
+{"id":"GuessIt-0717","filename":"Show Name 445 VOSTFR par Fansub-Resistance (1280＊720) - version MQ.mkv","expected":{"title":"Show Name","episodes":[445]},"locators":["guessit/test/episodes.yml#L4295"]}
+{"id":"GuessIt-0718","filename":"Anime Show Episode 159 v2 [VOSTFR][720p][AAC].mp4","expected":{"title":"Anime Show","episodes":[159]},"locators":["guessit/test/episodes.yml#L4302"]}
+{"id":"GuessIt-0719","filename":"[Group] Anime Super Episode 161 [VOSTFR][720p].mp4","expected":{"title":"Anime Super","episodes":[161]},"locators":["guessit/test/episodes.yml#L4312"]}
+{"id":"GuessIt-0720","filename":"Anime Show Episode 59 v2 [VOSTFR][720p][AAC].mp4","expected":{"title":"Anime Show","episodes":[59]},"locators":["guessit/test/episodes.yml#L4321"]}
+{"id":"GuessIt-0721","filename":"Show Name - 722 [HD_1280x720].mp4","expected":{"title":"Show Name","episodes":[722]},"locators":["guessit/test/episodes.yml#L4341"]}
+{"id":"GuessIt-0722","filename":"Show!.Name.2.-.10.(2016).[HorribleSubs][WEBRip]..[HD.720p].mkv","expected":{"title":"Show! Name 2","episodes":[10]},"locators":["guessit/test/episodes.yml#L4349"]}
+{"id":"GuessIt-0723","filename":"[GROUP]_An_Anime_Show_100_-_10_[1080p]_mkv.mkv","expected":{"title":"An Anime Show 100","episodes":[10]},"locators":["guessit/test/episodes.yml#L4359"]}
+{"id":"GuessIt-0724","filename":"[Group].Show.Name!.Super!!.-.05.[720p][AAC].mp4","expected":{"title":"Show Name! Super!!","episodes":[5]},"locators":["guessit/test/episodes.yml#L4368"]}
+{"id":"GuessIt-0725","filename":"[GROUP].Mobile.Suit.Gundam.Unicorn.RE.0096.-.14.[720p].mkv","expected":{"title":"Mobile Suit Gundam Unicorn RE 0096","episodes":[14]},"locators":["guessit/test/episodes.yml#L4377"]}
+{"id":"GuessIt-0726","filename":"Show.Name.-.Other Name.-.02.(1280x720.HEVC.AAC).mkv","expected":{"title":"Show Name","episodes":[2]},"locators":["guessit/test/episodes.yml#L4386"]}
+{"id":"GuessIt-0727","filename":"[GroupName].Show.Name.-.02.5.(Special).[BD.1080p].mkv","expected":{"title":"Show Name","episodes":[2]},"locators":["guessit/test/episodes.yml#L4395"]}
+{"id":"GuessIt-0728","filename":"[Group].Show.Name.2.The.Big.Show.-.11.[1080p].mkv","expected":{"title":"Show Name 2 The Big Show","episodes":[11]},"locators":["guessit/test/episodes.yml#L4404"]}
+{"id":"GuessIt-0729","filename":"[SuperGroup].Show.Name.-.Still.Name.-.11.[1080p].mkv","expected":{"title":"Show Name","episodes":[11]},"locators":["guessit/test/episodes.yml#L4410"]}
+{"id":"GuessIt-0730","filename":"[SuperGroup].Show.Name.-.462.mkv","expected":{"title":"Show Name","episodes":[462]},"locators":["guessit/test/episodes.yml#L4418"]}
+{"id":"GuessIt-0731","filename":"Show.Name.10.720p.mkv","expected":{"title":"Show Name","episodes":[10]},"locators":["guessit/test/episodes.yml#L4424"]}
+{"id":"GuessIt-0732","filename":"[Group].Show.Name.G2.-.19.[1080p].mkv","expected":{"title":"Show Name G2","episodes":[19]},"locators":["guessit/test/episodes.yml#L4430"]}
+{"id":"GuessIt-0733","filename":"[Group].Show.Name.S2.-.19.[1080p].mkv","expected":{"title":"Show Name S2","episodes":[19]},"locators":["guessit/test/episodes.yml#L4437"]}
+{"id":"GuessIt-0734","filename":"[Group].Show.Name.S2.-.19.[1080p].mkv","expected":{"title":"Show Name S2","episodes":[19]},"locators":["guessit/test/episodes.yml#L4438"]}
+{"id":"GuessIt-0735","filename":"[Group].Show.Name.S2.-.19.[1080p].mkv","expected":{"title":"Show Name S2","episodes":[19]},"locators":["guessit/test/episodes.yml#L4439"]}
+{"id":"GuessIt-0736","filename":"[ABC]_Show_Name_001.mkv","expected":{"title":"Show Name","episodes":[1]},"locators":["guessit/test/episodes.yml#L4447"]}
+{"id":"GuessIt-0737","filename":"003-005. Show Name - Ep Name.mkv","expected":{"title":"Show Name","episodes":[3,4,5]},"locators":["guessit/test/episodes.yml#L4454"]}
+{"id":"GuessIt-0738","filename":"003. Show Name - Ep Name.mkv","expected":{"title":"Show Name","episodes":[3]},"locators":["guessit/test/episodes.yml#L4461"]}
+{"id":"GuessIt-0739","filename":"165.Show Name.s08e014.mkv","expected":{"title":"165 Show Name","season":8,"episodes":[14]},"locators":["guessit/test/episodes.yml#L4468"]}
+{"id":"GuessIt-0740","filename":"Show Name - 16x03-05 - 313-315.mkv","expected":{"title":"Show Name","season":16,"episodes":[3,4,5]},"locators":["guessit/test/episodes.yml#L4474"]}
+{"id":"GuessIt-0741","filename":"Show.Name.16x03-05.313-315-GROUP.mkv","expected":{"title":"Show Name","season":16,"episodes":[3,4,5]},"locators":["guessit/test/episodes.yml#L4475"]}
+{"id":"GuessIt-0742","filename":"Show Name 16x03-05 313-315.mkv","expected":{"title":"Show Name","season":16,"episodes":[3,4,5]},"locators":["guessit/test/episodes.yml#L4476"]}
+{"id":"GuessIt-0743","filename":"Show Name - 313-315 - s16e03-05.mkv","expected":{"title":"Show Name","season":16,"episodes":[3,4,5]},"locators":["guessit/test/episodes.yml#L4477"]}
+{"id":"GuessIt-0744","filename":"Show.Name.313-315.s16e03-05.mkv","expected":{"title":"Show Name","season":16,"episodes":[3,4,5]},"locators":["guessit/test/episodes.yml#L4478"]}
+{"id":"GuessIt-0745","filename":"Show Name 313-315 s16e03-05.mkv","expected":{"title":"Show Name","season":16,"episodes":[3,4,5]},"locators":["guessit/test/episodes.yml#L4479"]}
+{"id":"GuessIt-0746","filename":"Show Name 13-16.mkv","expected":{"title":"Show Name","episodes":[13,14,15,16]},"locators":["guessit/test/episodes.yml#L4486"]}
+{"id":"GuessIt-0747","filename":"Show Name 804 vostfr HD.mkv","expected":{"title":"Show Name","episodes":[804]},"locators":["guessit/test/episodes.yml#L4491"]}
+{"id":"GuessIt-0748","filename":"[Doki] Re Zero kara Hajimeru Isekai Seikatsu - 01 1920x1080 Hi10P BD FLAC [7F64383D].mkv","expected":{"title":"Re Zero kara Hajimeru Isekai Seikatsu","episodes":[1]},"locators":["guessit/test/episodes.yml#L4499"]}
+{"id":"GuessIt-0749","filename":"Shark Tank (AU) - S02E01 - HDTV-720p.mkv","expected":{"title":"Shark Tank","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4513"]}
+{"id":"GuessIt-0750","filename":"[HorribleSubs] Garo - Vanishing Line - 01 [1080p].mkv","expected":{"title":"Garo","episodes":[1]},"locators":["guessit/test/episodes.yml#L4523"]}
+{"id":"GuessIt-0751","filename":"[HorribleSubs] Yowamushi Pedal - Glory Line - 01 [1080p].mkv","expected":{"title":"Yowamushi Pedal","episodes":[1]},"locators":["guessit/test/episodes.yml#L4532"]}
+{"id":"GuessIt-0752","filename":"2 Broke Girls - S01E01 - HDTV-720p Proper - x264 AC3 - IMMERSE - [2011-09-19].mkv","expected":{"title":"2 Broke Girls","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4541"]}
+{"id":"GuessIt-0753","filename":"Mind.Field.S02E06.The.Power.of.Suggestion.1440p.H264.WEBDL.Subtitles.mkv","expected":{"title":"Mind Field","season":2,"episodes":[6]},"locators":["guessit/test/episodes.yml#L4565"]}
+{"id":"GuessIt-0754","filename":"The Power of Suggestion - Mind Field S2 (Ep 6) (1440p_24fps_H264-384kbit_AAC 6Ch).mp4","expected":{"title":"The Power of Suggestion","season":2,"episodes":[6]},"locators":["guessit/test/episodes.yml#L4576"]}
+{"id":"GuessIt-0755","filename":"The Power of Suggestion - Mind Field S2 (Ep 6) (1440p_24fps_H264-384kbit_AAC 6Ch).mp4","expected":{"title":"The Power of Suggestion","season":2,"episodes":[6]},"locators":["guessit/test/episodes.yml#L4590"]}
+{"id":"GuessIt-0756","filename":"The Power of Suggestion - Mind Field S2 (Ep 6) (English).srt","expected":{"title":"Mind Field","season":2,"episodes":[6]},"locators":["guessit/test/episodes.yml#L4606"]}
+{"id":"GuessIt-0757","filename":"The Power of Suggestion - Mind Field S2 (Ep 6) (Korean).srt","expected":{"title":"Mind Field","season":2,"episodes":[6]},"locators":["guessit/test/episodes.yml#L4618"]}
+{"id":"GuessIt-0758","filename":"[HorribleSubs] Overlord II - 01 [1080p] 19.1mbits - 120fps.mkv","expected":{"title":"Overlord II","episodes":[1]},"locators":["guessit/test/episodes.yml#L4630"]}
+{"id":"GuessIt-0759","filename":"One Piece - 720.mkv","expected":{"title":"One Piece","season":7,"episodes":[20]},"locators":["guessit/test/episodes.yml#L4640"]}
+{"id":"GuessIt-0760","filename":"foobar.213.avi","expected":{"title":"foobar","episodes":[213]},"locators":["guessit/test/episodes.yml#L4646"]}
+{"id":"GuessIt-0761","filename":"FooBar - 360 368p-Grp.mkv","expected":{"title":"FooBar","episodes":[360]},"locators":["guessit/test/episodes.yml#L4653"]}
+{"id":"GuessIt-0762","filename":"wwiis.most.daring.raids.s01e04.storming.mussolinis.island.1080p.web.h.264-edhd-sample.mkv","expected":{"title":"wwiis most daring raids","season":1,"episodes":[4]},"locators":["guessit/test/episodes.yml#L4661"]}
+{"id":"GuessIt-0763","filename":"wwiis.most.daring.raids.s01e04.storming.mussolinis.island.1080p.web.h.264-edhd-sample.mkv","expected":{"title":"wwiis most daring raids","season":1,"episodes":[4]},"locators":["guessit/test/episodes.yml#L4674"]}
+{"id":"GuessIt-0764","filename":"dcs.legends.of.tomorrow.s02e01.1080p.bluray.x264-rovers.proof.mkv","expected":{"title":"dcs legends of tomorrow","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4687"]}
+{"id":"GuessIt-0765","filename":"dcs.legends.of.tomorrow.s02e01.720p.bluray.x264-demand.sample.mkv","expected":{"title":"dcs legends of tomorrow","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4698"]}
+{"id":"GuessIt-0766","filename":"e01.1080p.bluray.x264-wavey-obfuscated.mkv","expected":{"title":"wavey","season":6,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4710"]}
+{"id":"GuessIt-0767","filename":"c48db7d2aeb040e8a920a9fd6effcbf4.mkv","expected":{"title":"Hells Kitchen","season":17,"episodes":[8]},"locators":["guessit/test/episodes.yml#L4721"]}
+{"id":"GuessIt-0768","filename":"afaae96ae7a140e0981ced2a79221751.mkv","expected":{"title":"Blue Bloods","season":8,"episodes":[9]},"locators":["guessit/test/episodes.yml#L4734"]}
+{"id":"GuessIt-0769","filename":"c329b27187d44a94b4a25b21502db552.mkv","expected":{"title":"MacGyver","season":2,"episodes":[9]},"locators":["guessit/test/episodes.yml#L4745"]}
+{"id":"GuessIt-0770","filename":"42e7e8a48eb7454aaebebcf49705ce41.mkv","expected":{"title":"The Late Late Show with James Corden"},"locators":["guessit/test/episodes.yml#L4762"]}
+{"id":"GuessIt-0771","filename":"Educating Greater Manchester S01E07 720p HDTV x264-PLUTONiUM-AsRequested.mkv","expected":{"title":"Educating Greater Manchester","season":1,"episodes":[7]},"locators":["guessit/test/episodes.yml#L4778"]}
+{"id":"GuessIt-0772","filename":"Im A Celebrity Get Me Out Of Here S17E14 HDTV x264-PLUTONiUM-xpost.mkv","expected":{"title":"Im A Celebrity Get Me Out Of Here","season":17,"episodes":[14]},"locators":["guessit/test/episodes.yml#L4789"]}
+{"id":"GuessIt-0773","filename":"Tales S01E08 All I Need Method Man Featuring Mary J Blige 720p BET WEBRip AAC2 0 x264-RTN-xpost.mkv","expected":{"title":"Tales","season":1,"episodes":[8]},"locators":["guessit/test/episodes.yml#L4799"]}
+{"id":"GuessIt-0774","filename":"This is Us S01E11 Herzensangelegenheiten German DL WS DVDRip x264-CDP-xpost.mkv","expected":{"title":"This is Us","season":1,"episodes":[11]},"locators":["guessit/test/episodes.yml#L4813"]}
+{"id":"GuessIt-0775","filename":"The Girlfriend Experience S02E10 1080p WEB H264-STRiFE-postbot.mkv","expected":{"title":"The Girlfriend Experience","season":2,"episodes":[10]},"locators":["guessit/test/episodes.yml#L4831"]}
+{"id":"GuessIt-0776","filename":"90550c1adaf44c47b60d24f59603bb98.mkv","expected":{"title":"The Girlfriend Experience","season":2,"episodes":[10]},"locators":["guessit/test/episodes.yml#L4842"]}
+{"id":"GuessIt-0777","filename":"eb518eaf33f641a1a8c6e0973a67aec2.mkv","expected":{"title":"24","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L4855"]}
+{"id":"GuessIt-0778","filename":"47fbcb2393aa4b5cbbb340d3173ca1a9.mkv","expected":{"title":"Educating Greater Manchester","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L4870"]}
+{"id":"GuessIt-0779","filename":"Stranger.Things.S02E05.Chapter.Five.Dig.Dug.720p.NF.WEBRip.DD5.1.x264-PSYPHER-AsRequested-Obfuscated.mkv","expected":{"title":"Stranger Things","season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L4883"]}
+{"id":"GuessIt-0780","filename":"Show.Name.-.Season.1.3.4-.Mp4.1080p.mkv","expected":{"title":"Show Name"},"locators":["guessit/test/episodes.yml#L4898"]}
+{"id":"GuessIt-0781","filename":"Bones.S03.720p.HDTV.x264-SCENE.mkv","expected":{"title":"Bones","season":3},"locators":["guessit/test/episodes.yml#L4905"]}
+{"id":"GuessIt-0782","filename":"shes.gotta.have.it.s01e08.720p.web.x264-strife.mkv","expected":{"title":"shes gotta have it","season":1,"episodes":[8]},"locators":["guessit/test/episodes.yml#L4914"]}
+{"id":"GuessIt-0783","filename":"DuckTales.2017.S01E10.The.Missing.Links.of.Moorshire.PDTV.H.264.MP2-KIDKAT.mkv","expected":{"title":"DuckTales","season":1,"episodes":[10]},"locators":["guessit/test/episodes.yml#L4924"]}
+{"id":"GuessIt-0784","filename":"Por Trece Razones 2x01 [des202].mkv","expected":{"title":"Por Trece Razones","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4936"]}
+{"id":"GuessIt-0785","filename":"CuerpoDeElite720p_113_desca202.mkv","expected":{"title":"Cuerpo de Elite","season":1,"episodes":[13]},"locators":["guessit/test/episodes.yml#L4949"]}
+{"id":"GuessIt-0786","filename":"Show.Name.S01E01.St.Patricks.Day.1080p.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4961"]}
+{"id":"GuessIt-0787","filename":"Show.Name.S01E01.St.Patricks.Day.1080p-grp.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L4970"]}
+{"id":"GuessIt-0788","filename":"Titans.2018.S01E09.Hank.And.Dawn.720p.DCU.WEB-DL.AAC2.0.H264-NTb.mkv","expected":{"title":"Titans","season":1,"episodes":[9]},"locators":["guessit/test/episodes.yml#L4980"]}
+{"id":"GuessIt-0789","filename":"S.W.A.T.2017.S01E21.Treibjagd.German.Dubbed.DL.AmazonHD.x264-TVS.mkv","expected":{"title":"S.W.A.T.","season":1,"episodes":[21]},"locators":["guessit/test/episodes.yml#L4995"]}
+{"id":"GuessIt-0790","filename":"S.W.A.T.2017.S01E16.READNFO.720p.HDTV.x264-KILLERS.mkv","expected":{"title":"S.W.A.T.","season":1,"episodes":[16]},"locators":["guessit/test/episodes.yml#L5010"]}
+{"id":"GuessIt-0791","filename":"Ep. 02 - Soul Hunter.mkv","expected":{"title":"Babylon 5","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L5022"]}
+{"id":"GuessIt-0792","filename":"This.is.Us.S01E01.HDTV.x264-KILLERS.mkv","expected":{"title":"This is Us","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5029"]}
+{"id":"GuessIt-0793","filename":"The Office  (US)  (2005) - S02E12 - The Injury  (1080p AMZN WEB-DL x265 LION).mkv","expected":{"title":"The Office","season":2,"episodes":[12]},"locators":["guessit/test/episodes.yml#L5039"]}
+{"id":"GuessIt-0794","filename":"Thumping.Spike.2.E01.DF.WEBRip.720p-DRAMATV.mp4","expected":{"title":"Thumping Spike 2","episodes":[1]},"locators":["guessit/test/episodes.yml#L5059"]}
+{"id":"GuessIt-0795","filename":"About.Time.E01.1080p.VIKI.WEB-DL-BLUEBERRY.mp4","expected":{"title":"About Time","episodes":[1]},"locators":["guessit/test/episodes.yml#L5071"]}
+{"id":"GuessIt-0796","filename":"Eyes.Of.Dawn.1991.E01.480p.MBCVOD.AAC.x264-NOGPR.mp4","expected":{"title":"Eyes Of Dawn","season":1991,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5082"]}
+{"id":"GuessIt-0797","filename":"Seitokai Yakuindomo - 14 OAD [BDRip 1920x1080 x264 FLAC].mkv","expected":{"title":"Seitokai Yakuindomo","episodes":[14]},"locators":["guessit/test/episodes.yml#L5096"]}
+{"id":"GuessIt-0798","filename":"[EveTaku] Kyouso Giga ONA v2 [540p][128BAC43].mkv","expected":{"title":"Kyouso Giga"},"locators":["guessit/test/episodes.yml#L5108"]}
+{"id":"GuessIt-0799","filename":"[Erai-raws] Fumetsu no Anata e - 03 [720p][Multiple Subtitle].mkv","expected":{"title":"Fumetsu no Anata e","episodes":[3]},"locators":["guessit/test/episodes.yml#L5118"]}
+{"id":"GuessIt-0800","filename":"Mom.S06E08.Jell-O.Shots.and.the.Truth.About.Santa.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb.mkv","expected":{"title":"Mom","season":6,"episodes":[8]},"locators":["guessit/test/episodes.yml#L5127"]}
+{"id":"GuessIt-0801","filename":"Archer.2009.S12E05.Shots.720p.HULU.WEB-DL.DDP5.1.H.264-NOGRP.mkv","expected":{"title":"Archer","season":12,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5142"]}
+{"id":"GuessIt-0802","filename":"Apotheosis_1920x1080.mp4","expected":{"title":"Caprica","season":1},"locators":["guessit/test/episodes.yml#L5157"]}
+{"id":"GuessIt-0803","filename":"4400.S01E01.1080p.WEB.H264-NOGRP.mkv","expected":{"title":"4400","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5166"]}
+{"id":"GuessIt-0804","filename":"Show.Name.Season.2025.1080p.WEB-DL.x264-GRP.mkv","expected":{"title":"Show Name Season"},"locators":["guessit/test/episodes.yml#L5179"]}
+{"id":"GuessIt-0805","filename":"Show.Name.S2013E14.1080p.HDTV.x264-GRP.mkv","expected":{"title":"Show Name","season":2013,"episodes":[14]},"locators":["guessit/test/episodes.yml#L5192"]}
+{"id":"GuessIt-0806","filename":"[SSA] Uma Musume Pretty Derby - 01.mkv","expected":{"title":"Uma Musume Pretty Derby","episodes":[1]},"locators":["guessit/test/episodes.yml#L5205"]}
+{"id":"GuessIt-0807","filename":"Show 第195話.mkv","expected":{"title":"Show","episodes":[195]},"locators":["guessit/test/episodes.yml#L5213"]}
+{"id":"GuessIt-0808","filename":"アニメ シーズン2 第3話.mkv","expected":{"title":"アニメ","season":2,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5219"]}
+{"id":"GuessIt-0809","filename":"Title 2期.mkv","expected":{"title":"Title","season":2},"locators":["guessit/test/episodes.yml#L5226"]}
+{"id":"GuessIt-0810","filename":"01.mp4","expected":{"title":"庆余年","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5232"]}
+{"id":"GuessIt-0811","filename":"01.mp4","expected":{"title":"庆余年","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5238"]}
+{"id":"GuessIt-0812","filename":"庆余年 第二季 第3集.mp4","expected":{"title":"庆余年","season":2,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5244"]}
+{"id":"GuessIt-0813","filename":"庆余年第十一季 第二十三集.mkv","expected":{"title":"庆余年","season":11,"episodes":[23]},"locators":["guessit/test/episodes.yml#L5251"]}
+{"id":"GuessIt-0814","filename":"La casa del dragón 2×7.mkv","expected":{"title":"La casa del dragón","season":2,"episodes":[7]},"locators":["guessit/test/episodes.yml#L5258"]}
+{"id":"GuessIt-0815","filename":"Show 1×02.mkv","expected":{"title":"Show","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L5264"]}
+{"id":"GuessIt-0816","filename":"[ASW] Show - S2 - 01 [1080p].mkv","expected":{"title":"Show","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5271"]}
+{"id":"GuessIt-0817","filename":"grown-ish.s03e01.web.x264-tbs[eztv].mkv","expected":{"title":"grown-ish","season":3,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5282"]}
+{"id":"GuessIt-0818","filename":"grown-ish.s03e01.web.x264-tbs[ettv].mkv","expected":{"title":"grown-ish","season":3,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5289"]}
+{"id":"GuessIt-0819","filename":"Adam-12.S01E02.mkv","expected":{"title":"Adam-12","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L5296"]}
+{"id":"GuessIt-0820","filename":"Adam-12 S01E02 Log 141 The Color TV Bandit.mkv","expected":{"title":"Adam-12","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L5305"]}
+{"id":"GuessIt-0821","filename":"FoV-Show.Name.S01E01.720p.HDTV.x264.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5316"]}
+{"id":"GuessIt-0822","filename":"The.English.S01E01.1080p.mkv","expected":{"title":"The English","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5325"]}
+{"id":"GuessIt-0823","filename":"Extras.2005.S01E01.mkv","expected":{"title":"Extras","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5332"]}
+{"id":"GuessIt-0824","filename":"[ASW] Oshi no Ko - 01 [1080p].mkv","expected":{"title":"Oshi no Ko","episodes":[1]},"locators":["guessit/test/episodes.yml#L5339"]}
+{"id":"GuessIt-0825","filename":"[ASW] Fumetsu no Anata e - S01E03 [1080p HEVC x265 10Bit][AAC] (To Your Eternity).mkv","expected":{"title":"Fumetsu no Anata e","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5347"]}
+{"id":"GuessIt-0826","filename":"[SubsPlus+] Helck - S01E01 (WEB 1080p HIDIVE).mkv","expected":{"title":"Helck","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5355"]}
+{"id":"GuessIt-0827","filename":"[SubsPlus+] Spy Classroom - S02E01 (WEB 1080p ADN) (Spy Kyoushitsu).mkv","expected":{"title":"Spy Classroom","season":2,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5361"]}
+{"id":"GuessIt-0828","filename":"The.Office.US.1x03.mkv","expected":{"title":"The Office","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5368"]}
+{"id":"GuessIt-0829","filename":"Shameless.in.Us.S01E01.mkv","expected":{"title":"Shameless in Us","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5377"]}
+{"id":"GuessIt-0830","filename":"Shameless.in.[Us].S01E01.mkv","expected":{"season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5384"]}
+{"id":"GuessIt-0831","filename":"The.Last.of.Us.S01E01.1080p.mkv","expected":{"title":"The Last of Us","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5392"]}
+{"id":"GuessIt-0832","filename":"Chapter.19.The.Convert.720p.mkv","expected":{"title":"Chapter","episodes":[19]},"locators":["guessit/test/episodes.yml#L5401"]}
+{"id":"GuessIt-0833","filename":"Game.of.Thrones.S01E09.Baelor.The.Real.1080p.BluRay.mkv","expected":{"season":1,"episodes":[9]},"locators":["guessit/test/episodes.yml#L5411"]}
+{"id":"GuessIt-0834","filename":"Better.Call.Saul.S04E10.Winner.The.Internal.1080p.WEB.mkv","expected":{"season":4,"episodes":[10]},"locators":["guessit/test/episodes.yml#L5417"]}
+{"id":"GuessIt-0835","filename":"Total.Forgiveness.S00E01.REPACK.Grant.OBrien.Its.All.Love.Full.Stand.up.Set.1080p.DRPO.WEBRip.x265.AAC.2.0-NOXXUS.mkv","expected":{"title":"Total Forgiveness","season":0,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5425"]}
+{"id":"GuessIt-0836","filename":"Total.Forgiveness.S00E01.INTERNAL.Grant.OBrien.1080p.x265-NOXXUS.mkv","expected":{"title":"Total Forgiveness","season":0,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5434"]}
+{"id":"GuessIt-0837","filename":"Show.S01E01.Cam.mkv","expected":{"title":"Show","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5444"]}
+{"id":"GuessIt-0838","filename":"Show.S01E01.Cam.720p.x264.mkv","expected":{"title":"Show","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5452"]}
+{"id":"GuessIt-0839","filename":"How the Universe Works (2010) - S44E03 - Monster Black Hole.mkv","expected":{"title":"How the Universe Works","season":44,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5461"]}
+{"id":"GuessIt-0840","filename":"Westworld.S01E01.sample.mkv","expected":{"title":"Westworld","season":2,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5471"]}
+{"id":"GuessIt-0841","filename":"sample-westworld.s01e01.mkv","expected":{"title":"Westworld","season":2,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5480"]}
+{"id":"GuessIt-0842","filename":"Show.S01E05.sample.mkv","expected":{"title":"Show","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5490"]}
+{"id":"GuessIt-0843","filename":"Show.S01E05.sample.mkv","expected":{"title":"Show","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5495"]}
+{"id":"GuessIt-0844","filename":"Show S05.mkv","expected":{"title":"Show","season":3,"episodes":[8]},"locators":["guessit/test/episodes.yml#L5501"]}
+{"id":"GuessIt-0845","filename":"Show.S01E09.mkv","expected":{"title":"Show","season":1,"episodes":[9]},"locators":["guessit/test/episodes.yml#L5508"]}
+{"id":"GuessIt-0846","filename":"Show.S01.E14.mkv","expected":{"title":"Show","season":1,"episodes":[14]},"locators":["guessit/test/episodes.yml#L5515"]}
+{"id":"GuessIt-0847","filename":"Show.S03E16.sample.mkv","expected":{"title":"Show","season":1,"episodes":[2]},"locators":["guessit/test/episodes.yml#L5524"]}
+{"id":"GuessIt-0848","filename":"Show.S01E01.proof.jpg.mkv","expected":{"title":"Show","season":2,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5532"]}
+{"id":"GuessIt-0849","filename":"Show.S01E05.720p.WEB-DL.mkv","expected":{"title":"Show","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5542"]}
+{"id":"GuessIt-0850","filename":"Show.S01E05.mkv","expected":{"title":"Show","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5550"]}
+{"id":"GuessIt-0851","filename":"Show.S01E05.mkv","expected":{"title":"Show","season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5555"]}
+{"id":"GuessIt-0852","filename":"Friends - 07 - The One.mkv","expected":{"title":"Friends","season":3,"episodes":[7]},"locators":["guessit/test/episodes.yml#L5563"]}
+{"id":"GuessIt-0853","filename":"The Wire - Episode Name.mkv","expected":{"title":"The Wire","season":3},"locators":["guessit/test/episodes.yml#L5569"]}
+{"id":"GuessIt-0854","filename":"01 - Absolutely Lovely! Their Name Is The Children.mkv","expected":{"title":"zettai karen children","episodes":[1]},"locators":["guessit/test/episodes.yml#L5574"]}
+{"id":"GuessIt-0855","filename":"Kemono.Michi.Rise.Up.E03.1080p.WEB.x264.1-URANiME-Obfuscated.mkv","expected":{"title":"Kemono Michi Rise Up","episodes":[3]},"locators":["guessit/test/episodes.yml#L5583"]}
+{"id":"GuessIt-0856","filename":"A.Place.in.the.Sun.S2025E01.Thu.2.Jan.2025.Mar.Menor.Spain.1080p.ALL4.WEB-DL.AAC2.0.H.264-TBN.mkv","expected":{"title":"A Place in the Sun","season":2025,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5595"]}
+{"id":"GuessIt-0857","filename":"Teen Wolf - 04ª Temporada 720p.mkv","expected":{"title":"Teen Wolf","season":4},"locators":["guessit/test/episodes.yml#L5614"]}
+{"id":"GuessIt-0858","filename":"Vikings 3 Temporada 720p.mkv","expected":{"title":"Vikings","season":3},"locators":["guessit/test/episodes.yml#L5618"]}
+{"id":"GuessIt-0859","filename":"Merli - 1a. Temporada.mkv","expected":{"season":1},"locators":["guessit/test/episodes.yml#L5622"]}
+{"id":"GuessIt-0860","filename":"My Little Pony - T02E22.mp4","expected":{"season":2,"episodes":[22]},"locators":["guessit/test/episodes.yml#L5625"]}
+{"id":"GuessIt-0861","filename":"30 M0N3D4S ESP T01XE08.mkv","expected":{"season":1,"episodes":[8]},"locators":["guessit/test/episodes.yml#L5629"]}
+{"id":"GuessIt-0862","filename":"The.White.Lotus.2.Sezon.7.Bolum.2021.1080p.WEB-DL.mkv","expected":{"title":"The White Lotus","season":2,"episodes":[7]},"locators":["guessit/test/episodes.yml#L5633"]}
+{"id":"GuessIt-0863","filename":"Sherlock Temporada 1 Capitulo 3.mkv","expected":{"season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5638"]}
+{"id":"GuessIt-0864","filename":"La Casa di Carta Stagione 2 Episodio 5.mkv","expected":{"season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5642"]}
+{"id":"GuessIt-0865","filename":"Vikings Сезон 3 Эпизод 21 1080p.mkv","expected":{"season":3,"episodes":[21]},"locators":["guessit/test/episodes.yml#L5646"]}
+{"id":"GuessIt-0866","filename":"Интерны 2 сезон 24 серия.mkv","expected":{"season":2},"locators":["guessit/test/episodes.yml#L5650"]}
+{"id":"GuessIt-0867","filename":"Проклytie 5-й сезон 09-я серия.mkv","expected":{"season":5,"episodes":[9]},"locators":["guessit/test/episodes.yml#L5653"]}
+{"id":"GuessIt-0868","filename":"Kaamelott Saison 2 Épisode 5 FRENCH 1080p.mkv","expected":{"title":"Kaamelott","season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5657"]}
+{"id":"GuessIt-0869","filename":"Die.Simpsons.Staffel.2.Folge.5.German.1080p.mkv","expected":{"title":"Die Simpsons","season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5666"]}
+{"id":"GuessIt-0870","filename":"Die Simpsons 2. Staffel Folge 5.mkv","expected":{"season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5671"]}
+{"id":"GuessIt-0871","filename":"Pokemon Seizoen 22 aflevering 5 720p.mkv","expected":{"season":22,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5675"]}
+{"id":"GuessIt-0872","filename":"Serial Sezon 1 Odcinek 5 PL 720p.mkv","expected":{"season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5679"]}
+{"id":"GuessIt-0873","filename":"Sorozat 2. évad 5. rész.mkv","expected":{"season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5683"]}
+{"id":"GuessIt-0874","filename":"Serie Säsong 2 Avsnitt 5 SWEDISH 1080p.mkv","expected":{"season":2,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5687"]}
+{"id":"GuessIt-0875","filename":"Cosmos 2019 Сезон 1 Серия 5 1080p.mkv","expected":{"season":1,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5693"]}
+{"id":"GuessIt-0876","filename":"Serial 5-го сезон 9 серия.mkv","expected":{"season":5,"episodes":[9]},"locators":["guessit/test/episodes.yml#L5699"]}
+{"id":"GuessIt-0877","filename":"Studio 60 Сезон 5 1080p.mkv","expected":{"season":5},"locators":["guessit/test/episodes.yml#L5706"]}
+{"id":"GuessIt-0878","filename":"Apollo 18 Temporada 2.mkv","expected":{"season":2},"locators":["guessit/test/episodes.yml#L5709"]}
+{"id":"GuessIt-0879","filename":"超能警探.Memorist.S01E01.2160p.WEB-DL.H265.AAC-FLTTH.mkv","expected":{"title":"Memorist","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5714"]}
+{"id":"GuessIt-0880","filename":"Show Name 1 x 03 HDTV.avi","expected":{"title":"Show Name","season":1,"episodes":[3]},"locators":["guessit/test/episodes.yml#L5726"]}
+{"id":"GuessIt-0881","filename":"Show.Name.S01.1080.x264-GRP.mkv","expected":{"title":"Show Name","season":1},"locators":["guessit/test/episodes.yml#L5732"]}
+{"id":"GuessIt-0882","filename":"[Group] One Piece - 1080 [1080p][x264].mkv","expected":{"title":"One Piece","episodes":[1080]},"locators":["guessit/test/episodes.yml#L5741"]}
+{"id":"GuessIt-0883","filename":"[Group] Show Name - 1080 [x264].mkv","expected":{"title":"Show Name","episodes":[1080]},"locators":["guessit/test/episodes.yml#L5748"]}
+{"id":"GuessIt-0884","filename":"Show.Name.101.x264-GRP.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5755"]}
+{"id":"GuessIt-0885","filename":"Show.Name.101.h264-GRP.mkv","expected":{"title":"Show Name","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5763"]}
+{"id":"GuessIt-0886","filename":"Anime - 03 x264 GRP.mkv","expected":{"title":"Anime","episodes":[3]},"locators":["guessit/test/episodes.yml#L5770"]}
+{"id":"GuessIt-0887","filename":"Au.bout.c'est.la.mer.-.8x01.-.Le.fleuve.Yukon.mp4","expected":{"title":"Au bout c'est la mer","season":8,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5777"]}
+{"id":"GuessIt-0888","filename":"Au bout c'est la mer - 8x01 - Le fleuve Yukon.mp4","expected":{"title":"Au bout c'est la mer","season":8,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5784"]}
+{"id":"GuessIt-0889","filename":"Au.HDTV.8x01.Le.fleuve.mkv","expected":{"title":"Le fleuve","season":8,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5792"]}
+{"id":"GuessIt-0890","filename":"Uk.Top.Gear.S01E01.mkv","expected":{"title":"Uk Top Gear","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5801"]}
+{"id":"GuessIt-0891","filename":"Kaiju.No.8.S01E04.Fortitude.9.8.1080p.BluRay.AAC2.0.x264-VALKYRiE.mkv","expected":{"title":"Kaiju No 8","season":1,"episodes":[4]},"locators":["guessit/test/episodes.yml#L5809"]}
+{"id":"GuessIt-0892","filename":"Mr.Robot.S01E01.eps1.0_hellofriend.mov.1080p.BluRay.DD5.1.x264-SA89.mkv","expected":{"title":"Mr Robot","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5818"]}
+{"id":"GuessIt-0893","filename":"The.Office.US.2005-2013.Complete.Series.720p.mkv","expected":{"title":"The Office"},"locators":["guessit/test/episodes.yml#L5826"]}
+{"id":"GuessIt-0894","filename":"Show 2011-2017 S01E01.mkv","expected":{"title":"Show","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5834"]}
+{"id":"GuessIt-0895","filename":"Show.S01-S07.2011-2017.1080p.mkv","expected":{"title":"Show"},"locators":["guessit/test/episodes.yml#L5841"]}
+{"id":"GuessIt-0896","filename":"Friends (1994-2004) Complete Series 1080p.mkv","expected":{"title":"Friends"},"locators":["guessit/test/episodes.yml#L5848"]}
+{"id":"GuessIt-0897","filename":"Breaking Bad [2008-2013] S01-S05 1080p.mkv","expected":{"title":"Breaking Bad"},"locators":["guessit/test/episodes.yml#L5855"]}
+{"id":"GuessIt-0898","filename":"Show S01E01.mkv","expected":{"title":"Show","season":1,"episodes":[1]},"locators":["guessit/test/episodes.yml#L5862"]}
+{"id":"GuessIt-0899","filename":"Solar.Opposites.S06E05.The.Family.Memories.Vhs.Mix.Tape.1080p.WEBRip.10bit.EAC3.5.1.x265-iVy.mkv","expected":{"title":"Solar Opposites","season":6,"episodes":[5]},"locators":["guessit/test/episodes.yml#L5870"]}

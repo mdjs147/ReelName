@@ -1,0 +1,407 @@
+{"id":"ParseTorrentTitle-0001","filename":"The Walking Dead S05E03 720p HDTV x264-ASAP[ettv].mkv","expected":{"title":"The Walking Dead","season":5,"episodes":[3]},"locators":["tests/files/input.json#1"]}
+{"id":"ParseTorrentTitle-0002","filename":"Hercules (2014) 1080p BrRip H264 - YIFY.mkv","expected":{"title":"Hercules"},"locators":["tests/files/input.json#2"]}
+{"id":"ParseTorrentTitle-0003","filename":"Dawn.of.the.Planet.of.the.Apes.2014.HDRip.XViD-EVO.mkv","expected":{"title":"Dawn of the Planet of the Apes"},"locators":["tests/files/input.json#3"]}
+{"id":"ParseTorrentTitle-0004","filename":"The Big Bang Theory S08E06 HDTV XviD-LOL [eztv].mkv","expected":{"title":"The Big Bang Theory","season":8,"episodes":[6]},"locators":["tests/files/input.json#4"]}
+{"id":"ParseTorrentTitle-0005","filename":"22 Jump Street (2014) 720p BrRip x264 - YIFY.mkv","expected":{"title":"22 Jump Street"},"locators":["tests/files/input.json#5"]}
+{"id":"ParseTorrentTitle-0006","filename":"Hercules.2014.EXTENDED.1080p.WEB-DL.DD5.1.H264-RARBG.mkv","expected":{"title":"Hercules"},"locators":["tests/files/input.json#6"]}
+{"id":"ParseTorrentTitle-0007","filename":"Hercules.2014.Extended.Cut.HDRip.XViD-juggs[ETRG].mkv","expected":{"title":"Hercules"},"locators":["tests/files/input.json#7"]}
+{"id":"ParseTorrentTitle-0008","filename":"Hercules (2014) WEBDL DVDRip XviD-MAX.mkv","expected":{"title":"Hercules"},"locators":["tests/files/input.json#8"]}
+{"id":"ParseTorrentTitle-0009","filename":"WWE Hell in a Cell 2014 PPV WEB-DL x264-WD -={SPARROW}=-.mkv","expected":{"title":"WWE Hell in a Cell"},"locators":["tests/files/input.json#9"]}
+{"id":"ParseTorrentTitle-0010","filename":"UFC.179.PPV.HDTV.x264-Ebi[rartv].mkv","expected":{"title":"UFC 179"},"locators":["tests/files/input.json#10"]}
+{"id":"ParseTorrentTitle-0011","filename":"Marvels Agents of S H I E L D S02E05 HDTV x264-KILLERS [eztv].mkv","expected":{"title":"Marvel's Agents of S.H.I.E.L.D.","season":2,"episodes":[5]},"locators":["tests/files/input.json#11"]}
+{"id":"ParseTorrentTitle-0012","filename":"X-Men.Days.of.Future.Past.2014.1080p.WEB-DL.DD5.1.H264-RARBG.mkv","expected":{"title":"X-Men Days of Future Past"},"locators":["tests/files/input.json#12"]}
+{"id":"ParseTorrentTitle-0013","filename":"Guardians Of The Galaxy 2014 R6 720p HDCAM x264-JYK.mkv","expected":{"title":"Guardians Of The Galaxy"},"locators":["tests/files/input.json#13"]}
+{"id":"ParseTorrentTitle-0014","filename":"Marvel's.Agents.of.S.H.I.E.L.D.S02E01.Shadows.1080p.WEB-DL.DD5.1.mkv","expected":{"title":"Marvel's Agents of S.H.I.E.L.D.","season":2,"episodes":[1]},"locators":["tests/files/input.json#14"]}
+{"id":"ParseTorrentTitle-0015","filename":"Marvels Agents of S.H.I.E.L.D. S02E06 HDTV x264-KILLERS[ettv].mkv","expected":{"title":"Marvels Agents of S.H.I.E.L.D.","season":2,"episodes":[6]},"locators":["tests/files/input.json#15"]}
+{"id":"ParseTorrentTitle-0016","filename":"Guardians of the Galaxy (CamRip ／ 2014).mkv","expected":{"title":"Guardians of the Galaxy"},"locators":["tests/files/input.json#16"]}
+{"id":"ParseTorrentTitle-0017","filename":"The.Walking.Dead.S05E03.1080p.WEB-DL.DD5.1.H.264-Cyphanix[rartv].mkv","expected":{"title":"The Walking Dead","season":5,"episodes":[3]},"locators":["tests/files/input.json#17"]}
+{"id":"ParseTorrentTitle-0018","filename":"Brave.2012.R5.DVDRip.XViD.LiNE-UNiQUE.mkv","expected":{"title":"Brave"},"locators":["tests/files/input.json#18"]}
+{"id":"ParseTorrentTitle-0019","filename":"Lets.Be.Cops.2014.BRRip.XViD-juggs[ETRG].mkv","expected":{"title":"Lets Be Cops"},"locators":["tests/files/input.json#19"]}
+{"id":"ParseTorrentTitle-0020","filename":"These.Final.Hours.2013.WBBRip XViD.mkv","expected":{"title":"These Final Hours"},"locators":["tests/files/input.json#20"]}
+{"id":"ParseTorrentTitle-0021","filename":"Downton Abbey 5x06 HDTV x264-FoV [eztv].mkv","expected":{"title":"Downton Abbey","season":5,"episodes":[6]},"locators":["tests/files/input.json#21"]}
+{"id":"ParseTorrentTitle-0022","filename":"Annabelle.2014.HC.HDRip.XViD.AC3-juggs[ETRG].mkv","expected":{"title":"Annabelle"},"locators":["tests/files/input.json#22"]}
+{"id":"ParseTorrentTitle-0023","filename":"Lucy.2014.HC.HDRip.XViD-juggs[ETRG].mkv","expected":{"title":"Lucy"},"locators":["tests/files/input.json#23"]}
+{"id":"ParseTorrentTitle-0024","filename":"The Flash 2014 S01E04 HDTV x264-FUM[ettv].mkv","expected":{"title":"The Flash","season":1,"episodes":[4]},"locators":["tests/files/input.json#24"]}
+{"id":"ParseTorrentTitle-0025","filename":"South Park S18E05 HDTV x264-KILLERS [eztv].mkv","expected":{"title":"South Park","season":18,"episodes":[5]},"locators":["tests/files/input.json#25"]}
+{"id":"ParseTorrentTitle-0026","filename":"The Flash 2014 S01E03 HDTV x264-LOL[ettv].mkv","expected":{"title":"The Flash","season":1,"episodes":[3]},"locators":["tests/files/input.json#26"]}
+{"id":"ParseTorrentTitle-0027","filename":"The Flash 2014 S01E01 HDTV x264-LOL[ettv].mkv","expected":{"title":"The Flash","season":1,"episodes":[1]},"locators":["tests/files/input.json#27"]}
+{"id":"ParseTorrentTitle-0028","filename":"Lucy 2014 Dual-Audio WEBRip 1400Mb.mkv","expected":{"title":"Lucy"},"locators":["tests/files/input.json#28"]}
+{"id":"ParseTorrentTitle-0029","filename":"Teenage Mutant Ninja Turtles (HdRip ／ 2014).mkv","expected":{"title":"Teenage Mutant Ninja Turtles"},"locators":["tests/files/input.json#29"]}
+{"id":"ParseTorrentTitle-0030","filename":"Teenage Mutant Ninja Turtles (unknown_release_type ／ 2014).mkv","expected":{"title":"Teenage Mutant Ninja Turtles"},"locators":["tests/files/input.json#30"]}
+{"id":"ParseTorrentTitle-0031","filename":"The Simpsons S26E05 HDTV x264 PROPER-LOL [eztv].mkv","expected":{"title":"The Simpsons","season":26,"episodes":[5]},"locators":["tests/files/input.json#31"]}
+{"id":"ParseTorrentTitle-0032","filename":"2047 - Sights of Death (2014) 720p BrRip x264 - YIFY.mkv","expected":{"title":"2047 - Sights of Death"},"locators":["tests/files/input.json#32"]}
+{"id":"ParseTorrentTitle-0033","filename":"Two and a Half Men S12E01 HDTV x264 REPACK-LOL [eztv].mkv","expected":{"title":"Two and a Half Men","season":12,"episodes":[1]},"locators":["tests/files/input.json#33"]}
+{"id":"ParseTorrentTitle-0034","filename":"Dinosaur 13 2014 WEBrip XviD AC3 MiLLENiUM.mkv","expected":{"title":"Dinosaur 13"},"locators":["tests/files/input.json#34"]}
+{"id":"ParseTorrentTitle-0035","filename":"Teenage.Mutant.Ninja.Turtles.2014.HDRip.XviD.MP3-RARBG.mkv","expected":{"title":"Teenage Mutant Ninja Turtles"},"locators":["tests/files/input.json#35"]}
+{"id":"ParseTorrentTitle-0036","filename":"Dawn.Of.The.Planet.of.The.Apes.2014.1080p.WEB-DL.DD51.H264-RARBG.mkv","expected":{"title":"Dawn Of The Planet of The Apes"},"locators":["tests/files/input.json#36"]}
+{"id":"ParseTorrentTitle-0037","filename":"Teenage.Mutant.Ninja.Turtles.2014.720p.HDRip.x264.AC3.5.1-RARBG.mkv","expected":{"title":"Teenage Mutant Ninja Turtles"},"locators":["tests/files/input.json#37"]}
+{"id":"ParseTorrentTitle-0038","filename":"Gotham.S01E05.Viper.WEB-DL.x264.AAC.mkv","expected":{"title":"Gotham","season":1,"episodes":[5]},"locators":["tests/files/input.json#38"]}
+{"id":"ParseTorrentTitle-0039","filename":"Into.The.Storm.2014.1080p.WEB-DL.AAC2.0.H264-RARBG.mkv","expected":{"title":"Into The Storm"},"locators":["tests/files/input.json#39"]}
+{"id":"ParseTorrentTitle-0040","filename":"Lucy 2014 Dual-Audio 720p WEBRip.mkv","expected":{"title":"Lucy"},"locators":["tests/files/input.json#40"]}
+{"id":"ParseTorrentTitle-0041","filename":"Into The Storm 2014 1080p BRRip x264 DTS-JYK.mkv","expected":{"title":"Into The Storm"},"locators":["tests/files/input.json#41"]}
+{"id":"ParseTorrentTitle-0042","filename":"Sin.City.A.Dame.to.Kill.For.2014.1080p.BluRay.x264-SPARKS.mkv","expected":{"title":"Sin City A Dame to Kill For"},"locators":["tests/files/input.json#42"]}
+{"id":"ParseTorrentTitle-0043","filename":"WWE Monday Night Raw 3rd Nov 2014 HDTV x264-Sir Paul.mkv","expected":{"title":"WWE Monday Night Raw 3rd Nov"},"locators":["tests/files/input.json#43"]}
+{"id":"ParseTorrentTitle-0044","filename":"Jack.And.The.Cuckoo-Clock.Heart.2013.BRRip XViD.mkv","expected":{"title":"Jack And The Cuckoo-Clock Heart"},"locators":["tests/files/input.json#44"]}
+{"id":"ParseTorrentTitle-0045","filename":"WWE Hell in a Cell 2014 HDTV x264 SNHD.mkv","expected":{"title":"WWE Hell in a Cell"},"locators":["tests/files/input.json#45"]}
+{"id":"ParseTorrentTitle-0046","filename":"Dracula.Untold.2014.TS.XViD.AC3.MrSeeN-SiMPLE.mkv","expected":{"title":"Dracula Untold"},"locators":["tests/files/input.json#46"]}
+{"id":"ParseTorrentTitle-0047","filename":"The Missing 1x01 Pilot HDTV x264-FoV [eztv].mkv","expected":{"title":"The Missing","season":1,"episodes":[1]},"locators":["tests/files/input.json#47"]}
+{"id":"ParseTorrentTitle-0048","filename":"Doctor.Who.2005.8x11.Dark.Water.720p.HDTV.x264-FoV[rartv].mkv","expected":{"title":"Doctor Who","season":8,"episodes":[11]},"locators":["tests/files/input.json#48"]}
+{"id":"ParseTorrentTitle-0049","filename":"Gotham.S01E07.Penguins.Umbrella.WEB-DL.x264.AAC.mkv","expected":{"title":"Gotham","season":1,"episodes":[7]},"locators":["tests/files/input.json#49"]}
+{"id":"ParseTorrentTitle-0050","filename":"One Shot [2014] DVDRip XViD-ViCKY.mkv","expected":{"title":"One Shot"},"locators":["tests/files/input.json#50"]}
+{"id":"ParseTorrentTitle-0051","filename":"The Shaukeens 2014 Hindi (1CD) DvDScr x264 AAC...Hon3y.mkv","expected":{"title":"The Shaukeens"},"locators":["tests/files/input.json#51"]}
+{"id":"ParseTorrentTitle-0052","filename":"The Shaukeens (2014) 1CD DvDScr Rip x264 [DDR].mkv","expected":{"title":"The Shaukeens"},"locators":["tests/files/input.json#52"]}
+{"id":"ParseTorrentTitle-0053","filename":"Annabelle.2014.1080p.PROPER.HC.WEBRip.x264.AAC.2.0-RARBG.mkv","expected":{"title":"Annabelle"},"locators":["tests/files/input.json#53"]}
+{"id":"ParseTorrentTitle-0054","filename":"Interstellar (2014) CAM ENG x264 AAC-CPG.mkv","expected":{"title":"Interstellar"},"locators":["tests/files/input.json#54"]}
+{"id":"ParseTorrentTitle-0055","filename":"Guardians of the Galaxy (2014) Dual Audio DVDRip AVI.mkv","expected":{"title":"Guardians of the Galaxy"},"locators":["tests/files/input.json#55"]}
+{"id":"ParseTorrentTitle-0056","filename":"Eliza Graves (2014) Dual Audio WEB-DL 720p MKV x264.mkv","expected":{"title":"Eliza Graves"},"locators":["tests/files/input.json#56"]}
+{"id":"ParseTorrentTitle-0057","filename":"WWE Monday Night Raw 2014 11 10 WS PDTV x264-RKOFAN1990 -={SPARR.mkv","expected":{"title":"WWE Monday Night Raw"},"locators":["tests/files/input.json#57"]}
+{"id":"ParseTorrentTitle-0058","filename":"Sons.of.Anarchy.S01E03.mkv","expected":{"title":"Sons of Anarchy","season":1,"episodes":[3]},"locators":["tests/files/input.json#58"]}
+{"id":"ParseTorrentTitle-0059","filename":"doctor_who_2005.8x12.death_in_heaven.720p_hdtv_x264-fov.mkv","expected":{"title":"doctor who","season":8,"episodes":[12]},"locators":["tests/files/input.json#59"]}
+{"id":"ParseTorrentTitle-0060","filename":"breaking.bad.s01e01.720p.bluray.x264-reward.mkv","expected":{"title":"breaking bad","season":1,"episodes":[1]},"locators":["tests/files/input.json#60"]}
+{"id":"ParseTorrentTitle-0061","filename":"Game of Thrones - 4x03 - Breaker of Chains.mkv","expected":{"title":"Game of Thrones","season":4,"episodes":[3]},"locators":["tests/files/input.json#61"]}
+{"id":"ParseTorrentTitle-0062","filename":"[720pMkv.Com]_sons.of.anarchy.s05e10.480p.BluRay.x264-GAnGSteR.mkv","expected":{"title":"sons of anarchy","season":5,"episodes":[10]},"locators":["tests/files/input.json#62"]}
+{"id":"ParseTorrentTitle-0063","filename":"[ www.Speed.cd ] -Sons.of.Anarchy.S07E07.720p.HDTV.X264-DIMENSION.mkv","expected":{"title":"Sons of Anarchy","season":7,"episodes":[7]},"locators":["tests/files/input.json#63"]}
+{"id":"ParseTorrentTitle-0064","filename":"Community.s02e20.rus.eng.720p.Kybik.v.Kybe.mkv","expected":{"title":"Community","season":2,"episodes":[20]},"locators":["tests/files/input.json#64"]}
+{"id":"ParseTorrentTitle-0065","filename":"The.Jungle.Book.2016.3D.1080p.BRRip.SBS.x264.AAC-ETRG.mkv","expected":{"title":"The Jungle Book"},"locators":["tests/files/input.json#65"]}
+{"id":"ParseTorrentTitle-0066","filename":"Ant-Man.2015.3D.1080p.BRRip.Half-SBS.x264.AAC-m2g.mkv","expected":{"title":"Ant-Man"},"locators":["tests/files/input.json#66"]}
+{"id":"ParseTorrentTitle-0067","filename":"Ice.Age.Collision.Course.2016.READNFO.720p.HDRIP.X264.AC3.TiTAN.mkv","expected":{"title":"Ice Age Collision Course"},"locators":["tests/files/input.json#67"]}
+{"id":"ParseTorrentTitle-0068","filename":"Red.Sonja.Queen.Of.Plagues.2016.BDRip.x264-W4F[PRiME].mkv","expected":{"title":"Red Sonja Queen Of Plagues"},"locators":["tests/files/input.json#68"]}
+{"id":"ParseTorrentTitle-0069","filename":"The Purge： Election Year (2016) HC - 720p HDRiP - 900MB - ShAaNi.mkv","expected":{"title":"The Purge: Election Year"},"locators":["tests/files/input.json#69"]}
+{"id":"ParseTorrentTitle-0070","filename":"War Dogs (2016) HDTS 600MB - NBY.mkv","expected":{"title":"War Dogs"},"locators":["tests/files/input.json#70"]}
+{"id":"ParseTorrentTitle-0071","filename":"The Hateful Eight (2015) 720p BluRay - x265 HEVC - 999MB - ShAaN.mkv","expected":{"title":"The Hateful Eight"},"locators":["tests/files/input.json#71"]}
+{"id":"ParseTorrentTitle-0072","filename":"The.Boss.2016.UNRATED.720p.BRRip.x264.AAC-ETRG.mkv","expected":{"title":"The Boss"},"locators":["tests/files/input.json#72"]}
+{"id":"ParseTorrentTitle-0073","filename":"Return.To.Snowy.River.1988.iNTERNAL.DVDRip.x264-W4F[PRiME].mkv","expected":{"title":"Return To Snowy River"},"locators":["tests/files/input.json#73"]}
+{"id":"ParseTorrentTitle-0074","filename":"Akira (2016) - UpScaled - 720p - DesiSCR-Rip - Hindi - x264 - AC3 - 5.1 - Mafiaking - M2Tv.mkv","expected":{"title":"Akira"},"locators":["tests/files/input.json#74"]}
+{"id":"ParseTorrentTitle-0075","filename":"Ben Hur 2016 TELESYNC x264 AC3 MAXPRO.mkv","expected":{"title":"Ben Hur"},"locators":["tests/files/input.json#75"]}
+{"id":"ParseTorrentTitle-0076","filename":"The.Secret.Life.of.Pets.2016.HDRiP.AAC-LC.x264-LEGi0N.mkv","expected":{"title":"The Secret Life of Pets"},"locators":["tests/files/input.json#76"]}
+{"id":"ParseTorrentTitle-0077","filename":"The.X-Files.S01.Retail.DKsubs.720p.BluRay.x264-RAPiDCOWS.mkv","expected":{"title":"The X-Files","season":1},"locators":["tests/files/input.json#77"]}
+{"id":"ParseTorrentTitle-0078","filename":"The.X-Files.S01-S03.DKsubs.1080p.BluRay.HEVC.x265.mkv","expected":{"title":"The X-Files"},"locators":["tests/files/input.json#78"]}
+{"id":"ParseTorrentTitle-0079","filename":"The.X-Files.Complete.S01-S09.1080p.BluRay.x264-GECKOS.mkv","expected":{"title":"The X-Files"},"locators":["tests/files/input.json#79"]}
+{"id":"ParseTorrentTitle-0080","filename":"The.Flash.2014.S03.720p.HDTV.x264-Scene.mkv","expected":{"title":"The Flash","season":3},"locators":["tests/files/input.json#80"]}
+{"id":"ParseTorrentTitle-0081","filename":"Boku.Unmei.no.Hito.desu.Ep07.Chi_Jap.HDTVrip.1280X720-ZhuixinFan.mp4","expected":{"title":"Boku Unmei no Hito desu","episodes":[7]},"locators":["tests/files/input.json#81"]}
+{"id":"ParseTorrentTitle-0082","filename":"Blind.2017.NORDiC.720p.BluRay.x264.DTS5.1-TWA.mkv","expected":{"title":"Blind"},"locators":["tests/files/input.json#82"]}
+{"id":"ParseTorrentTitle-0083","filename":"Family.Guy.S17.Complete.Season.17.x264.720p.mkv","expected":{"title":"Family Guy","season":17},"locators":["tests/files/input.json#83"]}
+{"id":"ParseTorrentTitle-0084","filename":"South Park Season 23 Complete 720p AMZN WEB-DL x264 [i_c].mkv","expected":{"title":"South Park","season":23},"locators":["tests/files/input.json#84"]}
+{"id":"ParseTorrentTitle-0085","filename":"Borgen-Season 1-[2010].x264.DVDrip.mkv","expected":{"title":"Borgen","season":1},"locators":["tests/files/input.json#85"]}
+{"id":"ParseTorrentTitle-0086","filename":"Bumbibjornarna.COMPLETE.S02.SWEDiSH.DVDRip.XviD-Rezar1337.mkv","expected":{"title":"Bumbibjornarna","season":2},"locators":["tests/files/input.json#86"]}
+{"id":"ParseTorrentTitle-0087","filename":"The Martian 2015 540p HDRip KORSUB x264 AAC2 0-FGT.mkv","expected":{"title":"The Martian"},"locators":["tests/files/input.json#87"]}
+{"id":"ParseTorrentTitle-0088","filename":"Borgen S1E9 - Divide and Rule ('Del og hersk').mp4","expected":{"title":"Borgen","season":1,"episodes":[9]},"locators":["tests/files/input.json#88"]}
+{"id":"ParseTorrentTitle-0089","filename":"The.Legend.of.1900.1998.1080p.BluRay.H264.AAC-RARBG.mkv","expected":{"title":"The Legend of 1900"},"locators":["tests/files/input.json#89"]}
+{"id":"ParseTorrentTitle-0090","filename":"2001.A.Space.Odyssey.1968.iNTERNAL.1080p.BluRay.x264-MANNEKEPiS.mkv","expected":{"title":"2001 A Space Odyssey"},"locators":["tests/files/input.json#90"]}
+{"id":"ParseTorrentTitle-0091","filename":"Impractical.Jokers.The.Movie.2020.1080p.WEBRip.x264.AAC5.1.mkv","expected":{"title":"Impractical Jokers The Movie"},"locators":["tests/files/input.json#91"]}
+{"id":"ParseTorrentTitle-0092","filename":"1983 - Season 1 - Polish - 1080p AAC5.1 - NF WEB-DL - X264-Rapta.mkv","expected":{"title":"1983","season":1},"locators":["tests/files/input.json#92"]}
+{"id":"ParseTorrentTitle-0093","filename":"The Bridge (Bron Broen) S01 Season 1 BRRip x264 AAC E-Subs [GWC].mkv","expected":{"title":"The Bridge","season":1},"locators":["tests/files/input.json#93"]}
+{"id":"ParseTorrentTitle-0094","filename":"The.Meg.2018.1080p.HDRip.x264.[ExYu-Subs].mkv","expected":{"title":"The Meg"},"locators":["tests/files/input.json#94"]}
+{"id":"ParseTorrentTitle-0095","filename":"Dragon Ball Super： Broly (2018) CAM-Rip English Subs x264 - KatmovieHD.Pw.mkv","expected":{"title":"Dragon Ball Super: Broly"},"locators":["tests/files/input.json#95"]}
+{"id":"ParseTorrentTitle-0096","filename":"Joker(2019) English HC 720p HDRip x264 [ Hindi - Eng Multi Subs] Shadow (HDWebmovies).mkv","expected":{"title":"Joker"},"locators":["tests/files/input.json#96"]}
+{"id":"ParseTorrentTitle-0097","filename":"IP Man And Four Kings 2019 HDRip 1080p x264 AAC Mandarin HC CHS-ENG SUBS Mp4Ba.mkv","expected":{"title":"IP Man And Four Kings"},"locators":["tests/files/input.json#97"]}
+{"id":"ParseTorrentTitle-0098","filename":"American Dad! S01 - S13 Complete.mkv","expected":{"title":"American Dad!"},"locators":["tests/files/input.json#98"]}
+{"id":"ParseTorrentTitle-0099","filename":"The Simpsons - Season 1 Complete [DVDrip ITA ENG] TNT Village.mkv","expected":{"title":"The Simpsons","season":1},"locators":["tests/files/input.json#99"]}
+{"id":"ParseTorrentTitle-0100","filename":"The Simpsons - Complete Seasons S01 to S28 (1080p, 720p, DVDRip).mkv","expected":{"title":"The Simpsons"},"locators":["tests/files/input.json#100"]}
+{"id":"ParseTorrentTitle-0101","filename":"Stephen.Colbert.2020.04.02.Alicia.Keys.HDTV.x264-SORNY[TGx].mkv","expected":{"title":"Stephen Colbert"},"locators":["tests/files/input.json#101"]}
+{"id":"ParseTorrentTitle-0102","filename":"Jimmy.Not.Funny.2017.08.01.Jerry.Benner.720p.HDTV.x264-SORNY[eztv].mkv","expected":{"title":"Jimmy Not Funny"},"locators":["tests/files/input.json#102"]}
+{"id":"ParseTorrentTitle-0103","filename":"Tom.Clancys.Jack.Ryan.S02.COMPLETE.720p.AMZN.WEBRip.x264-GalaxyTV[TGx].mkv","expected":{"title":"Tom Clancys Jack Ryan","season":2},"locators":["tests/files/input.json#103"]}
+{"id":"ParseTorrentTitle-0104","filename":"Sacred Games 2018 S01 Complete Season 1 Hindi 720p NetFlix x264 DDP 5.1 ESub - xRG.mkv","expected":{"title":"Sacred Games","season":1},"locators":["tests/files/input.json#104"]}
+{"id":"ParseTorrentTitle-0105","filename":"Homeland.Season.1-4.Complete.720p.HDTV.X264-MRSK.mkv","expected":{"title":"Homeland"},"locators":["tests/files/input.json#105"]}
+{"id":"ParseTorrentTitle-0106","filename":"Home Before Dark (2020) S01 (1080p ATVP Webrip x265 10bit EAC3 5.1 - ArcX)[TAoE].mkv","expected":{"title":"Home Before Dark","season":1},"locators":["tests/files/input.json#106"]}
+{"id":"ParseTorrentTitle-0107","filename":"Our.Girl.S05E03.HDTV.x264-RiVER[TGx].mkv","expected":{"title":"Our Girl","season":5,"episodes":[3]},"locators":["tests/files/input.json#107"]}
+{"id":"ParseTorrentTitle-0108","filename":"Roswell.New.Mexico.S02E04.480p.x264-ZMNT.mkv","expected":{"title":"Roswell New Mexico","season":2,"episodes":[4]},"locators":["tests/files/input.json#108"]}
+{"id":"ParseTorrentTitle-0109","filename":"Coyote.Peterson-Brave.the.Wild.S01E00.Coyotes.Journal.Coyote.And.His.Faithful.Crew.iNTERNAL.WEB.x264-ROBOTS[TGx].mkv","expected":{"title":"Coyote Peterson-Brave the Wild","season":1,"episodes":[0]},"locators":["tests/files/input.json#109"]}
+{"id":"ParseTorrentTitle-0110","filename":"The.Blacklist.S07e05-06.ITA.ENG.1080p.AMZN.WEB-DLMux.DD5.1.H264-MeM.mkv","expected":{"title":"The Blacklist","season":7,"episodes":[5,6]},"locators":["tests/files/input.json#110"]}
+{"id":"ParseTorrentTitle-0111","filename":"Are You Being Served (1972) Season 1-10 S01-S10 + Extras (576p AMZN WEB-DL x265 HEVC 10bit EAC3 2.0 MONOLITH) [QxR].mkv","expected":{"title":"Are You Being Served"},"locators":["tests/files/input.json#111"]}
+{"id":"ParseTorrentTitle-0112","filename":"Empire.2015.S06E16.WEB.H264-iNSiDiOUS[TGx].mkv","expected":{"title":"Empire","season":6,"episodes":[16]},"locators":["tests/files/input.json#112"]}
+{"id":"ParseTorrentTitle-0113","filename":"Mixed-ish.S01E20.XviD-AFG[TGx].mkv","expected":{"title":"Mixed-ish","season":1,"episodes":[20]},"locators":["tests/files/input.json#113"]}
+{"id":"ParseTorrentTitle-0114","filename":"Marvels Iron Fist S02 Complete 720p WEB-DL x264 [4.3GB] [MP4] [Season 2].mkv","expected":{"title":"Marvels Iron Fist","season":2},"locators":["tests/files/input.json#114"]}
+{"id":"ParseTorrentTitle-0115","filename":"Dag.Vreemde.Man.2016.1080p.BluRay.x264-BARGAiN[EtHD].mkv","expected":{"title":"Dag Vreemde Man"},"locators":["tests/files/input.json#115"]}
+{"id":"ParseTorrentTitle-0116","filename":"Boi.2016.1080p.BluRay.x264-BARGAiN[EtHD].mkv","expected":{"title":"Boi"},"locators":["tests/files/input.json#116"]}
+{"id":"ParseTorrentTitle-0117","filename":"Label.Me.2019.720p.AMZN.WEBRip.800MB.x264-GalaxyRG.mkv","expected":{"title":"Label Me"},"locators":["tests/files/input.json#117"]}
+{"id":"ParseTorrentTitle-0118","filename":"A.Touch.Of.Cloth.S03E01-E02.720p.WEB.h264-FaiLED[TGx].mkv","expected":{"title":"A Touch Of Cloth","season":3,"episodes":[1,2]},"locators":["tests/files/input.json#118"]}
+{"id":"ParseTorrentTitle-0119","filename":"The Hand Bag (2020) HDRip x264 - SHADOW[TGx].mkv","expected":{"title":"The Hand Bag"},"locators":["tests/files/input.json#119"]}
+{"id":"ParseTorrentTitle-0120","filename":"Z Nation (2014)S01-01-13 (2014) Full Season.XviD - Italian English.Ac3.Sub.ita.eng.MIRCrew.mkv","expected":{"title":"Z Nation","season":1},"locators":["tests/files/input.json#120"]}
+{"id":"ParseTorrentTitle-0121","filename":"1917 (2019) [BluRay Rip 1080p ITA-ENG AC3 SUBS] [[email protected]].mkv","expected":{"title":"1917"},"locators":["tests/files/input.json#121"]}
+{"id":"ParseTorrentTitle-0122","filename":"Johnny.English.2003.1080p.BluRay.x264-[YTS.AG].mkv","expected":{"title":"Johnny English"},"locators":["tests/files/input.json#122"]}
+{"id":"ParseTorrentTitle-0123","filename":"Johnny.English.Reborn.2011.1080p.BRRip.x264  [MovieOW].mkv","expected":{"title":"Johnny English Reborn"},"locators":["tests/files/input.json#123"]}
+{"id":"ParseTorrentTitle-0124","filename":"Johnny.English.Strikes.Again.2018.1080p.BluRay.x264-[YTS.AM].mkv","expected":{"title":"Johnny English Strikes Again"},"locators":["tests/files/input.json#124"]}
+{"id":"ParseTorrentTitle-0125","filename":"The French Connection (1971) Remastered 1080p BluRay x265 HEVC EAC3-SARTRE.mkv","expected":{"title":"The French Connection"},"locators":["tests/files/input.json#125"]}
+{"id":"ParseTorrentTitle-0126","filename":"The Thin Blue Line 1995 S01-S02 Complete DVDRip H264 BONE.mkv","expected":{"title":"The Thin Blue Line"},"locators":["tests/files/input.json#126"]}
+{"id":"ParseTorrentTitle-0127","filename":"Heavy.Rescue.401.S02E10.480p.x264-mSD[TGx].mkv","expected":{"title":"Heavy Rescue 401","season":2,"episodes":[10]},"locators":["tests/files/input.json#127"]}
+{"id":"ParseTorrentTitle-0128","filename":"Coronation Street 2020 1080p (Deep61)[TGx].mkv","expected":{"title":"Coronation Street"},"locators":["tests/files/input.json#128"]}
+{"id":"ParseTorrentTitle-0129","filename":"Deadliest.Catch.S00E66.No.Safe.Passage.720p.AMZN.WEB-DL.DDP2.0.H.264-NTb[TGx].mkv","expected":{"title":"Deadliest Catch","season":0,"episodes":[66]},"locators":["tests/files/input.json#129"]}
+{"id":"ParseTorrentTitle-0130","filename":"New.Girl.S07.Season.7.Complete.1080p.NF.WEB.x264-maximersk [mrsktv].mkv","expected":{"title":"New Girl","season":7},"locators":["tests/files/input.json#130"]}
+{"id":"ParseTorrentTitle-0131","filename":"Accused.Guilty.or.Innocent.S01E07.Murdered.His.Mother.or.Falsely.Accused.Pt2.HDTV.x264-CRiMSON[TGx].mkv","expected":{"title":"Accused Guilty or Innocent","season":1,"episodes":[7]},"locators":["tests/files/input.json#131"]}
+{"id":"ParseTorrentTitle-0132","filename":"The Peacemaker (1997)Mp-4-X264-Dvd-Rip-480p-AAC-DSD.mkv","expected":{"title":"The Peacemaker"},"locators":["tests/files/input.json#132"]}
+{"id":"ParseTorrentTitle-0133","filename":"The Big Bus - Il fantabus (1976).720p.H264.ita.eng.Ac3.sub.ita.eng-MIRCrew.mkv","expected":{"title":"The Big Bus - Il fantabus"},"locators":["tests/files/input.json#133"]}
+{"id":"ParseTorrentTitle-0134","filename":"The Hunt (2020) BluRay 1080p.H264 Ita Eng AC3 5.1 Sub Ita Eng MIRCrew.mkv","expected":{"title":"The Hunt"},"locators":["tests/files/input.json#134"]}
+{"id":"ParseTorrentTitle-0135","filename":"Near.Death.2004.1080p.BluRay.H264.AAC-RARBG.mkv","expected":{"title":"Near Death"},"locators":["tests/files/input.json#135"]}
+{"id":"ParseTorrentTitle-0136","filename":"The.Red.Pony.1949.1080p.BluRay.H264.AAC-RARBG.mkv","expected":{"title":"The Red Pony"},"locators":["tests/files/input.json#136"]}
+{"id":"ParseTorrentTitle-0137","filename":"We Were Soldiers 2002 720p BluRay HEVC H265 BONE.mkv","expected":{"title":"We Were Soldiers"},"locators":["tests/files/input.json#137"]}
+{"id":"ParseTorrentTitle-0138","filename":"Diabolique (1996).720p.H264.ita.eng.Ac3-5.1.sub.ita.eng-MIRCrew.mkv","expected":{"title":"Diabolique"},"locators":["tests/files/input.json#138"]}
+{"id":"ParseTorrentTitle-0139","filename":"Road.House.2.Last.Call.2006.Unrated.1080p.HDTV.H264.AC3.DD2.0.Will1869.mkv","expected":{"title":"Road House 2 Last Call"},"locators":["tests/files/input.json#139"]}
+{"id":"ParseTorrentTitle-0140","filename":"We.Summon.The.Darkness.2020.1080p.Bluray.Atmos.TrueHD.7.1.x264-EVO[TGx].mkv","expected":{"title":"We Summon The Darkness"},"locators":["tests/files/input.json#140"]}
+{"id":"ParseTorrentTitle-0141","filename":"37°2 le matin - Betty Blue (1986) Director's Cut.720p.H264.ita.fre.sub.Eng-MIRCrew.mkv","expected":{"title":"37°2 le matin - Betty Blue"},"locators":["tests/files/input.json#141"]}
+{"id":"ParseTorrentTitle-0142","filename":"Non-Fiction.2018.1080p.BluRay.x264-USURY.mkv","expected":{"title":"Non-Fiction"},"locators":["tests/files/input.json#142"]}
+{"id":"ParseTorrentTitle-0143","filename":"Spring.Night.Summer.Night.1967.BDRip.x264-GHOULS[TGx].mkv","expected":{"title":"Spring Night Summer Night"},"locators":["tests/files/input.json#143"]}
+{"id":"ParseTorrentTitle-0144","filename":"Insecure.S04.COMPLETE.720p.AMZN.WEBRip.x264-GalaxyTV.mkv","expected":{"title":"Insecure","season":4},"locators":["tests/files/input.json#144"]}
+{"id":"ParseTorrentTitle-0145","filename":"Let.It.Fall.Los.Angeles.1982-1992.2017.DOCU.iNTERNAL.HDTV.x264-W4F[rartv].mkv","expected":{"title":"Let It Fall Los Angeles 1982-1992"},"locators":["tests/files/input.json#145"]}
+{"id":"ParseTorrentTitle-0146","filename":"Dr.Phil.2019.04.19.720p.HDTV.x264-W4F[rartv].mkv","expected":{"title":"Dr Phil"},"locators":["tests/files/input.json#146"]}
+{"id":"ParseTorrentTitle-0147","filename":"Starhunter.ReduX.S02.1080p.AMZN.WEBRip.DDP5.1.x264-GLUE[rartv].mkv","expected":{"title":"Starhunter ReduX","season":2},"locators":["tests/files/input.json#147"]}
+{"id":"ParseTorrentTitle-0148","filename":"Jimmy.Fallon.2020.06.16.Gwyneth.Paltrow.720p.WEB.h264-TRUMP[TGx].mkv","expected":{"title":"Jimmy Fallon"},"locators":["tests/files/input.json#148"]}
+{"id":"ParseTorrentTitle-0149","filename":"Kami no Tou - S01E12-Judas[TGx].mkv","expected":{"title":"Kami no Tou","season":1,"episodes":[12]},"locators":["tests/files/input.json#149"]}
+{"id":"ParseTorrentTitle-0150","filename":"EastEnders.2020.06.16.WEB.h264-WEBTUBE[TGx].mkv","expected":{"title":"EastEnders"},"locators":["tests/files/input.json#150"]}
+{"id":"ParseTorrentTitle-0151","filename":"Lost.Gold.of.World.War.II.S02E07.WEB.h264-TRUMP[TGx].mkv","expected":{"title":"Lost Gold of World War II","season":2,"episodes":[7]},"locators":["tests/files/input.json#151"]}
+{"id":"ParseTorrentTitle-0152","filename":"Plunderer - 23 (360p)-HorribleSubs[TGx].mkv","expected":{"title":"Plunderer","episodes":[23]},"locators":["tests/files/input.json#152"]}
+{"id":"ParseTorrentTitle-0153","filename":"[Golumpa] Blood Blockade Battlefront & Beyond - 08 (Kekkai Sensen & Beyond) [FuniDub 1080p x264 AAC] [78481C9C].mkv (1.4 GB).mkv","expected":{"title":"Blood Blockade Battlefront & Beyond","episodes":[8]},"locators":["tests/files/input.json#153"]}
+{"id":"ParseTorrentTitle-0154","filename":"Tower of God - 12 (480p)-HorribleSubs[TGx].mkv","expected":{"title":"Tower of God","episodes":[12]},"locators":["tests/files/input.json#154"]}
+{"id":"ParseTorrentTitle-0155","filename":"Kami no Tou - 12 (720p)(Multiple Subtitle)-Erai-raws[TGx].mkv","expected":{"title":"Kami no Tou","episodes":[12]},"locators":["tests/files/input.json#155"]}
+{"id":"ParseTorrentTitle-0156","filename":"Plunderer - 23 (1080p)(HEVC x265 10bit)(Eng-Subs)-Judas[TGx].mkv","expected":{"title":"Plunderer","episodes":[23]},"locators":["tests/files/input.json#156"]}
+{"id":"ParseTorrentTitle-0157","filename":"Tamayomi - 12 (360p)-HorribleSubs[TGx].mkv","expected":{"title":"Tamayomi","episodes":[12]},"locators":["tests/files/input.json#157"]}
+{"id":"ParseTorrentTitle-0158","filename":"Ahiru no Sora - 36 (480p)-HorribleSubs[TGx].mkv","expected":{"title":"Ahiru no Sora","episodes":[36]},"locators":["tests/files/input.json#158"]}
+{"id":"ParseTorrentTitle-0159","filename":"Shadowverse - 11 (720p)(Multiple Subtitle)-Erai-raws[TGx].mkv","expected":{"title":"Shadowverse","episodes":[11]},"locators":["tests/files/input.json#159"]}
+{"id":"ParseTorrentTitle-0160","filename":"A3! Season Spring & Summer - 11 (360p)-HorribleSubs[TGx].mkv","expected":{"title":"A3! Season Spring & Summer","episodes":[11]},"locators":["tests/files/input.json#160"]}
+{"id":"ParseTorrentTitle-0161","filename":"Kitsutsuki Tanteidokoro - 10 (720p)(Multiple Subtitle)-Erai-raws[TGx].mkv","expected":{"title":"Kitsutsuki Tanteidokoro","episodes":[10]},"locators":["tests/files/input.json#161"]}
+{"id":"ParseTorrentTitle-0162","filename":"Princess Connect! Re-Dive - 11 (720p)(Multiple Subtitle)-Erai-raws[TGx].mkv","expected":{"title":"Princess Connect! Re-Dive","episodes":[11]},"locators":["tests/files/input.json#162"]}
+{"id":"ParseTorrentTitle-0163","filename":"Fruits Basket S2 (2019) - 11 (720p)-HorribleSubs[TGx].mkv","expected":{"title":"Fruits Basket","season":2,"episodes":[11]},"locators":["tests/files/input.json#163"]}
+{"id":"ParseTorrentTitle-0164","filename":"Kadakh (2020) Hindi 720p SonyLiv WEB-DL ⭐1.1 GB⭐ AAC DD- 2.0 ESub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"Kadakh"},"locators":["tests/files/input.json#164"]}
+{"id":"ParseTorrentTitle-0165","filename":"Satyagraha (2013) (1080p BluRay x265 10bit HEVC AAC 5.1 RONIN).mkv","expected":{"title":"Satyagraha"},"locators":["tests/files/input.json#165"]}
+{"id":"ParseTorrentTitle-0166","filename":"Satyagraha (2013) (1080p BluRay x265 10bit HEVC AAC 5.1 RONIN).mkv","expected":{"title":"Satyagraha"},"locators":["tests/files/input.json#172"]}
+{"id":"ParseTorrentTitle-0167","filename":"Shuddh Desi Romance 2013 Hindi 720p BluRay x264 AAC 5.1 MSubs - LOKiHD - Telly.mkv","expected":{"title":"Shuddh Desi Romance"},"locators":["tests/files/input.json#166"]}
+{"id":"ParseTorrentTitle-0168","filename":"Face 2 Face (2019) Kannada HDRip - 720p - x264 - DD5.1 - 1.1GB - ESub - TamilMV.mkv","expected":{"title":"Face 2 Face"},"locators":["tests/files/input.json#167"]}
+{"id":"ParseTorrentTitle-0169","filename":"Chaman Bahar (2020) Hindi 720p NF WEBRip ⭐800 MB⭐ DD- 5.1 ESub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"Chaman Bahar"},"locators":["tests/files/input.json#168"]}
+{"id":"ParseTorrentTitle-0170","filename":"Piprabidya (2013) Bengali 720p Hoichoi WEB-DL ⭐650 MB⭐ AAC DD- 2.0 ESub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"Piprabidya"},"locators":["tests/files/input.json#169"]}
+{"id":"ParseTorrentTitle-0171","filename":"Penguin (2020) Tamil 720p AMZN WEBRip ⭐1.1 GB⭐ AAC DD- 5.1 ESub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"Penguin"},"locators":["tests/files/input.json#170"]}
+{"id":"ParseTorrentTitle-0172","filename":"Kadakh 2020 Hindi 1080p WEBRip x264 AC3 ESubs - LOKiHD - Telly.mkv","expected":{"title":"Kadakh"},"locators":["tests/files/input.json#171"]}
+{"id":"ParseTorrentTitle-0173","filename":"Kavacham (2018) Proper HDRip - x264 - [Tamil + Telugu + Hindi] - 750MB - ESub - TamilMV.mkv","expected":{"title":"Kavacham"},"locators":["tests/files/input.json#173"]}
+{"id":"ParseTorrentTitle-0174","filename":"M.S. Dhoni： The Untold Story (2016) BR-Rip - x264 - [Telugu + Tamil] - 450MB - ESub - TamilMV.mkv","expected":{"title":"M.S. Dhoni: The Untold Story"},"locators":["tests/files/input.json#174"]}
+{"id":"ParseTorrentTitle-0175","filename":"M.S. Dhoni： The Untold Story (2016) BluRay - 720p - (DD5.1) [Telugu + Tamil + Hindi] - 1.6GB - ESub - TamilMV.mkv","expected":{"title":"M.S. Dhoni: The Untold Story"},"locators":["tests/files/input.json#175"]}
+{"id":"ParseTorrentTitle-0176","filename":"Detective Byomkesh Bakshy 2015 Hindi 720p BluRay x264 DTS 5.1 MSubs - LOKiHD - Telly.mkv","expected":{"title":"Detective Byomkesh Bakshy"},"locators":["tests/files/input.json#176"]}
+{"id":"ParseTorrentTitle-0177","filename":"Kasganj 2019 WebRip 720p Hindi x264 AAC ESub - mkvCinemas [Telly].mkv","expected":{"title":"Kasganj"},"locators":["tests/files/input.json#177"]}
+{"id":"ParseTorrentTitle-0178","filename":"Kasganj 2019 Hindi 1080p Zee5 WebDL AVC AAC 2.0 ESub - Telly.mkv","expected":{"title":"Kasganj"},"locators":["tests/files/input.json#178"]}
+{"id":"ParseTorrentTitle-0179","filename":"Penguin (2020) [Tam+Tel+Mal - 720p - WEB HDRip - x264 - DD 5.1 - MSub - 2GB] - MAZE.mkv","expected":{"title":"Penguin"},"locators":["tests/files/input.json#179"]}
+{"id":"ParseTorrentTitle-0180","filename":"Kakushigoto - 12 END (720p)-Erai-raws[TGx].mkv","expected":{"title":"Kakushigoto","episodes":[12]},"locators":["tests/files/input.json#180"]}
+{"id":"ParseTorrentTitle-0181","filename":"Shaman King (Season 1) (1080p)(HEVC x265 10bit)(Eng-Subs)-Judas[TGx].mkv","expected":{"title":"Shaman King","season":1},"locators":["tests/files/input.json#181"]}
+{"id":"ParseTorrentTitle-0182","filename":"A.Whisker.Away.2020.JAPANESE.1080p.NF.WEBRip.DDP5.1.x264-NTG[TGx].mkv","expected":{"title":"A Whisker Away"},"locators":["tests/files/input.json#182"]}
+{"id":"ParseTorrentTitle-0183","filename":"liz.and.the.blue.bird.2018.japanese.1080p.bluray.dd5.1.hevc.x265.rmteam.mkv","expected":{"title":"liz and the blue bird"},"locators":["tests/files/input.json#183"]}
+{"id":"ParseTorrentTitle-0184","filename":"The.Flash.2014.S06E13.Il.mio.amico.Grodd.Repack.ITA.ENG.1080p.AMZN.WEB-DLMux.H.264-MeM.mkv","expected":{"title":"The Flash","season":6,"episodes":[13]},"locators":["tests/files/input.json#184"]}
+{"id":"ParseTorrentTitle-0185","filename":"Harley.Quinn.S02E12.Lovers.Quarrel.1080p.DCU.WEB-DL.DDP5.1.H264-NTb[TGx].mkv","expected":{"title":"Harley Quinn","season":2,"episodes":[12]},"locators":["tests/files/input.json#185"]}
+{"id":"ParseTorrentTitle-0186","filename":"The.Killer.Truth.S01E05.Homicide.at.Home.HDTV.x264-CRiMSON[TGx].mkv","expected":{"title":"The Killer Truth","season":1,"episodes":[5]},"locators":["tests/files/input.json#186"]}
+{"id":"ParseTorrentTitle-0187","filename":"The Flintstones (1960) S06 (1080p HMAX Webrip x265 10bit AC3 2.0 - Goki)[TAoE].mkv","expected":{"title":"The Flintstones","season":6},"locators":["tests/files/input.json#187"]}
+{"id":"ParseTorrentTitle-0188","filename":"Jamies.Super.Food.S02E04.WEB.H264-DENTiST[TGx].mkv","expected":{"title":"Jamies Super Food","season":2,"episodes":[4]},"locators":["tests/files/input.json#188"]}
+{"id":"ParseTorrentTitle-0189","filename":"Blindspot.S05E06.Fire.and.Brimstone.1080p.AMZN.WEB-DL.DDP5.1.H.264-NTb[TGx].mkv","expected":{"title":"Blindspot","season":5,"episodes":[6]},"locators":["tests/files/input.json#189"]}
+{"id":"ParseTorrentTitle-0190","filename":"In.the.Dark.2019.S02E10.The.Last.Dance.720p.AMZN.WEB-DL.DDP5.1.H.264-NTb[TGx].mkv","expected":{"title":"In the Dark","season":2,"episodes":[10]},"locators":["tests/files/input.json#190"]}
+{"id":"ParseTorrentTitle-0191","filename":"Babies.S02.COMPLETE.720p.NF.WEBRip.x264-GalaxyTV.mkv","expected":{"title":"Babies","season":2},"locators":["tests/files/input.json#191"]}
+{"id":"ParseTorrentTitle-0192","filename":"WWE.Monday.Night.RAW.2020-06-16.German.720p.HDTV.x264-SPORTY[TGx].mkv","expected":{"title":"WWE Monday Night RAW"},"locators":["tests/files/input.json#192"]}
+{"id":"ParseTorrentTitle-0193","filename":"The.Rachel.Maddow.Show.2020.06.18.540p.WEBDL-Anon.mkv","expected":{"title":"The Rachel Maddow Show"},"locators":["tests/files/input.json#193"]}
+{"id":"ParseTorrentTitle-0194","filename":"The.Last.Word.with.Lawrence.O'Donnell.2020.06.18.540p.WEBDL-Anon.mkv","expected":{"title":"The Last Word with Lawrence O'Donnell"},"locators":["tests/files/input.json#194"]}
+{"id":"ParseTorrentTitle-0195","filename":"Design.at.Your.Door.S01E03.Major.Bonus.Room.WEB.h264-ROBOTS[TGx].mkv","expected":{"title":"Design at Your Door","season":1,"episodes":[3]},"locators":["tests/files/input.json#195"]}
+{"id":"ParseTorrentTitle-0196","filename":"The.Rachel.Maddow.Show.2020.06.18.720p.MNBC.WEB-DL.AAC2.0.H.264-BTW[TGx].mkv","expected":{"title":"The Rachel Maddow Show"},"locators":["tests/files/input.json#196"]}
+{"id":"ParseTorrentTitle-0197","filename":"Lalbazaar S01 E01-10 WebRip 720p Hindi x264 AAC - mkvCinemas [Telly].mkv","expected":{"title":"Lalbazaar","season":1,"episodes":[1,2,3,4,5,6,7,8,9,10]},"locators":["tests/files/input.json#197"]}
+{"id":"ParseTorrentTitle-0198","filename":"Scandalous.The.Untold.Story.of.the.National.Enquirer.2020.720p.HMAX.WEBRip.800MB.x264-GalaxyRG.mkv","expected":{"title":"Scandalous The Untold Story of the National Enquirer"},"locators":["tests/files/input.json#198"]}
+{"id":"ParseTorrentTitle-0199","filename":"Turtle Odyssey (2019) 1080p 5.1 - 2.0 x264 Phun Psyz.mkv","expected":{"title":"Turtle Odyssey"},"locators":["tests/files/input.json#199"]}
+{"id":"ParseTorrentTitle-0200","filename":"Still A Mystery S01 WEBRip x264-CAFFEiNE.mkv","expected":{"title":"Still A Mystery","season":1},"locators":["tests/files/input.json#200"]}
+{"id":"ParseTorrentTitle-0201","filename":"When Bjork Met Attenborough (2013) (1080p BluRay x265 HEVC 10bit AC3 2.0 Silence) [QxR].mkv","expected":{"title":"When Bjork Met Attenborough"},"locators":["tests/files/input.json#201"]}
+{"id":"ParseTorrentTitle-0202","filename":"And.We.Go.Green.2019.720p.HULU.WEBRip.800MB.x264-GalaxyRG.mkv","expected":{"title":"And We Go Green"},"locators":["tests/files/input.json#202"]}
+{"id":"ParseTorrentTitle-0203","filename":"Ella Fitzgerald - Just One of Those Things MP4 + subs BigJ0554.mkv","expected":{"title":"Ella Fitzgerald - Just One of Those Things"},"locators":["tests/files/input.json#203"]}
+{"id":"ParseTorrentTitle-0204","filename":"Inventing.Tomorrow.2018.DOCU.HDTV.x264-W4F[TGx].mkv","expected":{"title":"Inventing Tomorrow"},"locators":["tests/files/input.json#204"]}
+{"id":"ParseTorrentTitle-0205","filename":"Eating.Up.Easter.2018.DOCU.HDTV.x264-W4F[TGx].mkv","expected":{"title":"Eating Up Easter"},"locators":["tests/files/input.json#205"]}
+{"id":"ParseTorrentTitle-0206","filename":"Trackers.S01E03.PROPER.720p.WEB.H264-GHOSTS[TGx].mkv","expected":{"title":"Trackers","season":1,"episodes":[3]},"locators":["tests/files/input.json#206"]}
+{"id":"ParseTorrentTitle-0207","filename":"BBC.When.Pop.Went.Epic.1080p.HDTV.x265.AAC.MVGroup.org.mkv","expected":{"title":"When Pop Went Epic"},"locators":["tests/files/input.json#207"]}
+{"id":"ParseTorrentTitle-0208","filename":"Big.Brother.AU.S12E06.720p.WEBRip.x264-Nemo.mkv","expected":{"title":"Big Brother AU","season":12,"episodes":[6]},"locators":["tests/files/input.json#208"]}
+{"id":"ParseTorrentTitle-0209","filename":"Frontline.S38E20.Opioids.Inc.WEB.h264-LiGATE[TGx].mkv","expected":{"title":"Frontline","season":38,"episodes":[20]},"locators":["tests/files/input.json#209"]}
+{"id":"ParseTorrentTitle-0210","filename":"Marvels.Agents.of.S.H.I.E.L.D.S07E03.Comunisti.alieni.dal.futuro.ITA.ENG.1080p.AMZN.WEB-DLMux.DD5.1.H.264-MeM.mkv","expected":{"title":"Marvel's Agents of S.H.I.E.L.D.","season":7,"episodes":[3]},"locators":["tests/files/input.json#210"]}
+{"id":"ParseTorrentTitle-0211","filename":"Your Honor 2020 S01 Hindi 720p WEBRip x264 AAC ESubs - LOKiHD - Telly.mkv","expected":{"title":"Your Honor","season":1},"locators":["tests/files/input.json#211"]}
+{"id":"ParseTorrentTitle-0212","filename":"The Beat with Ari Melber 2020 06 19 720p WEBRip x264-PC.mp4","expected":{"title":"The Beat with Ari Melber"},"locators":["tests/files/input.json#212"]}
+{"id":"ParseTorrentTitle-0213","filename":"Thirteen S01 MultiSub 720p x264-StB.mkv","expected":{"title":"Thirteen","season":1},"locators":["tests/files/input.json#213"]}
+{"id":"ParseTorrentTitle-0214","filename":"Paan Singh Tomar 2012 Hindi 720p NF WEBRip x264 AAC 5.1 ESubs - LOKiHD - Telly.mkv","expected":{"title":"Paan Singh Tomar"},"locators":["tests/files/input.json#214"]}
+{"id":"ParseTorrentTitle-0215","filename":"MASH.S01E20.The.Army-Navy.Game.1080p.HULU.WEB-DL.AAC2.0.H.264-AJP69[eztv].mkv","expected":{"title":"MASH","season":1,"episodes":[20]},"locators":["tests/files/input.json#215"]}
+{"id":"ParseTorrentTitle-0216","filename":"Trishas.Southern.Kitchen.S16E12.Family.Favorites.with.Allie.iNTERNAL.WEB.h264-ROBOTS[eztv].mkv","expected":{"title":"Trishas Southern Kitchen","season":16,"episodes":[12]},"locators":["tests/files/input.json#216"]}
+{"id":"ParseTorrentTitle-0217","filename":"Split.Image.1982.Xvid.Eng.ETRG.mkv","expected":{"title":"Split Image"},"locators":["tests/files/input.json#217"]}
+{"id":"ParseTorrentTitle-0218","filename":"Kaguya-sama wa Kokurasetai S2 - 11 (720p)-HorribleSubs[TGx].mkv","expected":{"title":"Kaguya-sama wa Kokurasetai","season":2,"episodes":[11]},"locators":["tests/files/input.json#218"]}
+{"id":"ParseTorrentTitle-0219","filename":"Five.1951.DVDRip.XViD.B&W.Eng.1Ch.Audio.ETRG.mkv","expected":{"title":"Five"},"locators":["tests/files/input.json#219"]}
+{"id":"ParseTorrentTitle-0220","filename":"NOS4A2.S02E01.720p.WEB.H264-OATH[TGx].mkv","expected":{"title":"NOS4A2","season":2,"episodes":[1]},"locators":["tests/files/input.json#220"]}
+{"id":"ParseTorrentTitle-0221","filename":"Diners.Drive-Ins.and.Dives.S31E12.Sicilian.and.Seafood.WEBRip.x264-LiGATE[TGx].mkv","expected":{"title":"Diners Drive-Ins and Dives","season":31,"episodes":[12]},"locators":["tests/files/input.json#221"]}
+{"id":"ParseTorrentTitle-0222","filename":"[Erai-raws] Arte - 12 END [720p].mkv","expected":{"title":"Arte","episodes":[12]},"locators":["tests/files/input.json#222"]}
+{"id":"ParseTorrentTitle-0223","filename":"Kaguya-sama wa Kokurasetai! Tensai-tachi no Renai Zunousen 2 - 11 (720p)-Erai-raws[TGx].mkv","expected":{"title":"Kaguya-sama wa Kokurasetai! Tensai-tachi no Renai Zunousen","season":2,"episodes":[11]},"locators":["tests/files/input.json#223"]}
+{"id":"ParseTorrentTitle-0224","filename":"Prawaas 2020.1080p.AMZN.WEB-DL.DD+5.1.H264.Dus.IcTv.mkv","expected":{"title":"Prawaas"},"locators":["tests/files/input.json#224"]}
+{"id":"ParseTorrentTitle-0225","filename":"[Erai-raws] Yesterday o Utatte - 12 END [720p][Multiple Subtitle].mkv","expected":{"title":"Yesterday o Utatte","episodes":[12]},"locators":["tests/files/input.json#225"]}
+{"id":"ParseTorrentTitle-0226","filename":"[Erai-raws] Honzuki no Gekokujou - Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen 2nd Season - 12 END [1080p][Multiple Subtitle].mkv","expected":{"title":"Honzuki no Gekokujou - Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen","season":2,"episodes":[12]},"locators":["tests/files/input.json#226"]}
+{"id":"ParseTorrentTitle-0227","filename":"Babyteeth (2019) [1080p]  [WebRip] [YTS].mkv","expected":{"title":"Babyteeth"},"locators":["tests/files/input.json#227"]}
+{"id":"ParseTorrentTitle-0228","filename":"Weekend at Bernie's II (1993) [1080p]  [BluRay] [YTS].mkv","expected":{"title":"Weekend at Bernie's II"},"locators":["tests/files/input.json#228"]}
+{"id":"ParseTorrentTitle-0229","filename":"Naked.and.Afraid.XL.S06E00.Clothed.and.Opinionated.Part.2.720p.WEB.h264-ROBOTS[eztv].mkv","expected":{"title":"Naked and Afraid XL","season":6,"episodes":[0]},"locators":["tests/files/input.json#229"]}
+{"id":"ParseTorrentTitle-0230","filename":"The Fresh Prince of Bel-Air (1990) S01 REPACK (1080p NF Webrip x265 10bit AC3 2.0 - DNU) [TAoE].mkv","expected":{"title":"The Fresh Prince of Bel-Air","season":1},"locators":["tests/files/input.json#230"]}
+{"id":"ParseTorrentTitle-0231","filename":"Tsugumomo S2 - 12 (720p)-HorribleSubs[TGx].mkv","expected":{"title":"Tsugumomo","season":2,"episodes":[12]},"locators":["tests/files/input.json#231"]}
+{"id":"ParseTorrentTitle-0232","filename":"Black Hollywood： 'They've Gotta Have Us' S01 complete (BBC, 2018) (1280x720p HD, 50fps, soft Eng subs).mkv","expected":{"title":"Black Hollywood: 'They've Gotta Have Us'","season":1},"locators":["tests/files/input.json#232"]}
+{"id":"ParseTorrentTitle-0233","filename":"Police.Ten.7.S27E13.HDTV.x264-FiHTV[TGx].mkv","expected":{"title":"Police Ten 7","season":27,"episodes":[13]},"locators":["tests/files/input.json#233"]}
+{"id":"ParseTorrentTitle-0234","filename":"2nd.Chance.Charlie.S01E02.HDTV.x264-FiHTV[TGx].mkv","expected":{"title":"2nd Chance Charlie","season":1,"episodes":[2]},"locators":["tests/files/input.json#234"]}
+{"id":"ParseTorrentTitle-0235","filename":"BBC.Billy.and.Us.1080p.HDTV.x265.AAC.MVGroup.org.mkv","expected":{"title":"Billy and Us"},"locators":["tests/files/input.json#235"]}
+{"id":"ParseTorrentTitle-0236","filename":"Mystery Diners S08 Season 8 Complete x265 720P.mkv","expected":{"title":"Mystery Diners","season":8},"locators":["tests/files/input.json#236"]}
+{"id":"ParseTorrentTitle-0237","filename":"Amar (2017) HDRip 720p Hindi + Spanish 800MB[MB].mkv","expected":{"title":"Amar"},"locators":["tests/files/input.json#237"]}
+{"id":"ParseTorrentTitle-0238","filename":"Oolu (2019)[Malayalam 720p HDTV  UNTOUCHED - x264 1.4GB[MB].mkv","expected":{"title":"Oolu"},"locators":["tests/files/input.json#238"]}
+{"id":"ParseTorrentTitle-0239","filename":"Vacancy (2007) 720p Bluray Dual Audio [Hindi + English] ⭐800 MB⭐ DD - 2.0 MSub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"Vacancy"},"locators":["tests/files/input.json#239"]}
+{"id":"ParseTorrentTitle-0240","filename":"Darkness Falls (2020) HDRip 720p [Hindi-Dub] Dual-Audio x264 - 1XCinema.mkv","expected":{"title":"Darkness Falls"},"locators":["tests/files/input.json#240"]}
+{"id":"ParseTorrentTitle-0241","filename":"Wasp Network (2020) ITA-ENG Ac3 5.1 WEBRip 1080p H264 [ArMor].mkv","expected":{"title":"Wasp Network"},"locators":["tests/files/input.json#241"]}
+{"id":"ParseTorrentTitle-0242","filename":"Darlin (2019) ITA-ENG Bluray 1080p  - L@Z59 - iDN CreW.mkv","expected":{"title":"Darlin"},"locators":["tests/files/input.json#242"]}
+{"id":"ParseTorrentTitle-0243","filename":"Wild Target (2010)Mp-4-X264-Dvd-Rip-480p-AAC-DSD.mkv","expected":{"title":"Wild Target"},"locators":["tests/files/input.json#243"]}
+{"id":"ParseTorrentTitle-0244","filename":"Infection-What We Become (2015) ITA-DAN Ac3 5.1 BDRip 1080p H264 [ArMor].mkv","expected":{"title":"Infection-What We Become"},"locators":["tests/files/input.json#244"]}
+{"id":"ParseTorrentTitle-0245","filename":"Perversion (2020) full HIndi 720p Flizmovies WEB-DL x264.mkv","expected":{"title":"Perversion"},"locators":["tests/files/input.json#245"]}
+{"id":"ParseTorrentTitle-0246","filename":"Casino (1995) (1080p BluRay x265 HEVC 10bit HDR AAC 7.1 afm72) [QxR].mkv","expected":{"title":"Casino"},"locators":["tests/files/input.json#246"]}
+{"id":"ParseTorrentTitle-0247","filename":"[zooqle.com] Parks and Recreation S02 Season 2 720p 5.1Ch Web-DL ReEnc-DeeJayAhmed.mkv","expected":{"title":"Parks and Recreation","season":2},"locators":["tests/files/input.json#247"]}
+{"id":"ParseTorrentTitle-0248","filename":"The Amazing Spider-Man 2 2014 720p BluRay Hindi English x264 AAC 5.1 MSubs - LOKiHD - Telly.mkv","expected":{"title":"The Amazing Spider-Man 2"},"locators":["tests/files/input.json#248"]}
+{"id":"ParseTorrentTitle-0249","filename":"Jay And Silent Bob Strike Back (2001) (1080p BDRip x265 10bit EAC3 5.1 - xtrem3x)[TAoE].mkv","expected":{"title":"Jay And Silent Bob Strike Back"},"locators":["tests/files/input.json#249"]}
+{"id":"ParseTorrentTitle-0250","filename":"Mother [Madre] (2016) BluRay - 720p - [Tamil + Hindi + Spanish] - 950MB - ESub - TamilMV.mkv","expected":{"title":"Mother [Madre]"},"locators":["tests/files/input.json#250"]}
+{"id":"ParseTorrentTitle-0251","filename":"Ridoy Jure 2020 Bangla Movie HDRip 800MB ORG.mkv","expected":{"title":"Ridoy Jure"},"locators":["tests/files/input.json#251"]}
+{"id":"ParseTorrentTitle-0252","filename":"The Deep Blue Sea - Drama 2011 Eng Rus Multi-Subs 720p [H264-mp4].mkv","expected":{"title":"The Deep Blue Sea"},"locators":["tests/files/input.json#252"]}
+{"id":"ParseTorrentTitle-0253","filename":"Clerks II (2006) (1080p BDRip x265 10bit TrueHD 5.1 - xtrem3x)[TAoE].mkv","expected":{"title":"Clerks II"},"locators":["tests/files/input.json#253"]}
+{"id":"ParseTorrentTitle-0254","filename":"Rustlers on Horseback  (Western 1950)  Allan Lane.mkv","expected":{"title":"Rustlers on Horseback"},"locators":["tests/files/input.json#254"]}
+{"id":"ParseTorrentTitle-0255","filename":"Athlete.A.2020.1080p.WEB.H264-HUZZAH[TGx].mkv","expected":{"title":"Athlete A"},"locators":["tests/files/input.json#255"]}
+{"id":"ParseTorrentTitle-0256","filename":"SHAHENSHA 2020 BANGLA MOVIE SHAKIB KHAN HDRIP.mkv","expected":{"title":"SHAHENSHA"},"locators":["tests/files/input.json#256"]}
+{"id":"ParseTorrentTitle-0257","filename":"Rasbhari (2020) Hindi AMZN WEB-DL DD2.0 x264 AAC Esub - CineVood.mkv","expected":{"title":"Rasbhari"},"locators":["tests/files/input.json#257"]}
+{"id":"ParseTorrentTitle-0258","filename":"A Walk in the Woods (2015)Mp-4-X264-Dvd-Rip-480p-AAC-DSD.mkv","expected":{"title":"A Walk in the Woods"},"locators":["tests/files/input.json#258"]}
+{"id":"ParseTorrentTitle-0259","filename":"Treasure Planet 2002 1080p FLAC MKV (oan).mkv","expected":{"title":"Treasure Planet"},"locators":["tests/files/input.json#259"]}
+{"id":"ParseTorrentTitle-0260","filename":"L.A. Story (1991) [4K AI upscale H265 AAC 5.1 stereo EN JP] - CalicoSkies.mkv","expected":{"title":"L.A. Story"},"locators":["tests/files/input.json#260"]}
+{"id":"ParseTorrentTitle-0261","filename":"Monk.S08E14.1080p.HEVC.x265-MeGusta[eztv].mkv","expected":{"title":"Monk","season":8,"episodes":[14]},"locators":["tests/files/input.json#261"]}
+{"id":"ParseTorrentTitle-0262","filename":"24.Hours.In.A.And.E.S21E02.1080p.HEVC.x265-MeGusta[eztv].mkv","expected":{"title":"24 Hours In A And E","season":21,"episodes":[2]},"locators":["tests/files/input.json#262"]}
+{"id":"ParseTorrentTitle-0263","filename":"Stephen.Colbert.2020.06.23.John.Bolton.720p.HDTV.x264-SORNY[eztv].mkv","expected":{"title":"Stephen Colbert"},"locators":["tests/files/input.json#263"]}
+{"id":"ParseTorrentTitle-0264","filename":"American.Masters.S33E15.Toni.Morrison.The.Pieces.I.Am.720p.WEB.h264-LiGATE[eztv].mkv","expected":{"title":"American Masters","season":33,"episodes":[15]},"locators":["tests/files/input.json#264"]}
+{"id":"ParseTorrentTitle-0265","filename":"The 11th Hour with Brian Williams 2020 06 23 1080p WEBRip x265 HEVC-LM.mkv","expected":{"title":"The 11th Hour with Brian Williams"},"locators":["tests/files/input.json#265"]}
+{"id":"ParseTorrentTitle-0266","filename":"Black Lagoon (Seasons 1-2 + OVAs) (BD 1080p)(HEVC x265 10bit)(Dual-Audio)(Eng-Subs)-Judas[TGx].mkv","expected":{"title":"Black Lagoon"},"locators":["tests/files/input.json#266"]}
+{"id":"ParseTorrentTitle-0267","filename":"One Piece - 927 (1080p)(HEVC x265 10bit)(Multi-Subs)-Judas[TGx].mkv","expected":{"title":"One Piece","episodes":[927]},"locators":["tests/files/input.json#267"]}
+{"id":"ParseTorrentTitle-0268","filename":"Shokugeki No Soma - S05E01-Judas[TGx].mkv","expected":{"title":"Shokugeki No Soma","season":5,"episodes":[1]},"locators":["tests/files/input.json#268"]}
+{"id":"ParseTorrentTitle-0269","filename":"Dil Chahta Hai 2001 Hindi 1080p BluRay x264 DTS-HDMA 5.1 - Hon3yHD.mkv","expected":{"title":"Dil Chahta Hai"},"locators":["tests/files/input.json#269"]}
+{"id":"ParseTorrentTitle-0270","filename":"NOS4A2 (2019) Multi Audio [Hindi - Tamil - Bengali] 720p Untouched AMZN WEB-DL x264 AAC Esub - CineVood.mkv","expected":{"title":"NOS4A2"},"locators":["tests/files/input.json#270"]}
+{"id":"ParseTorrentTitle-0271","filename":"Haikyuu!! (Season 4 Part 1) (1080p)(HEVC x265 10bit)(Multi-Subs)-Judas[TGx].mkv","expected":{"title":"Haikyuu!!","season":4,"episodes":[1]},"locators":["tests/files/input.json#271"]}
+{"id":"ParseTorrentTitle-0272","filename":"Moothon： The Elder One (2019) Malayalam UNTOUCHED 720p WEB-DL - 2.5 GB - (DD- 2.0) ESub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"Moothon: The Elder One"},"locators":["tests/files/input.json#272"]}
+{"id":"ParseTorrentTitle-0273","filename":"Doppia Pelle - Le Daim (2019) BluRay 1080p.H264 Ita Fre AC3 5.1 Sub Ita Eng MIRCrew.mkv","expected":{"title":"Doppia Pelle - Le Daim"},"locators":["tests/files/input.json#273"]}
+{"id":"ParseTorrentTitle-0274","filename":"The Twilight Saga： Breaking Down - Parte 2 (2012) - 720p H264 Ita Eng DTS HD Masters 5.1 Sub Ita Eng by SnakeSPL MIRCrew.mkv","expected":{"title":"The Twilight Saga: Breaking Down - Parte 2"},"locators":["tests/files/input.json#274"]}
+{"id":"ParseTorrentTitle-0275","filename":"The Painted Bird (2019) Interslavic 720p Bluray ⭐1.3 GB⭐ DD- 2.0 ESub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"The Painted Bird"},"locators":["tests/files/input.json#275"]}
+{"id":"ParseTorrentTitle-0276","filename":"Proximity.2020.1080p.Bluray.DTS-HD.MA.5.1.X264-EVO[TGx].mkv","expected":{"title":"Proximity"},"locators":["tests/files/input.json#276"]}
+{"id":"ParseTorrentTitle-0277","filename":"Soviet Cinema - Provintsialki 1990 SATRip XviD x263-NOGROUP.mkv","expected":{"title":"Soviet Cinema - Provintsialki"},"locators":["tests/files/input.json#277"]}
+{"id":"ParseTorrentTitle-0278","filename":"Just Mercy - Il diritto di opporsi (2019) AC3 5.1 ITA.ENG 1080p H265 sub NUita.eng Sp33dy94 MIRCrew.mkv","expected":{"title":"Just Mercy - Il diritto di opporsi"},"locators":["tests/files/input.json#278"]}
+{"id":"ParseTorrentTitle-0279","filename":"Mae.West.Dirty.Blonde.2019.DOCU.720p.HDTV.800MB.x264-GalaxyRG.mkv","expected":{"title":"Mae West Dirty Blonde"},"locators":["tests/files/input.json#279"]}
+{"id":"ParseTorrentTitle-0280","filename":"[06] Documentry -BBC - The Ottomans： Europe's Muslim Emperors (2013) eng.ara sub [Etcohod].mkv","expected":{"title":"The Ottomans: Europe's Muslim Emperors"},"locators":["tests/files/input.json#280"]}
+{"id":"ParseTorrentTitle-0281","filename":"War.2019.LIMITED.720p.BluRay.x264-Chakra[TGx].mkv","expected":{"title":"War"},"locators":["tests/files/input.json#281"]}
+{"id":"ParseTorrentTitle-0282","filename":"X-Men.2000.REMASTERED.BRRip.XviD.B4ND1T69.mkv","expected":{"title":"X-Men"},"locators":["tests/files/input.json#282"]}
+{"id":"ParseTorrentTitle-0283","filename":"X2.X-Men.United.2003.REMASTERED.BRRip.XviD.B4ND1T69.mkv","expected":{"title":"X2 X-Men United"},"locators":["tests/files/input.json#283"]}
+{"id":"ParseTorrentTitle-0284","filename":"#Yaaram (2019) Hindi 720p DC WEBRip ⭐1.5 GB⭐ (DD- 2.0) HC ESub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"#Yaaram"},"locators":["tests/files/input.json#284"]}
+{"id":"ParseTorrentTitle-0285","filename":"Nessuno sa chi io sono qui-Nadie sabe que estoy aqui (2020) ITA-SPA Ac3 5.1 WEBRip 1080p H264 [ArMor].mkv","expected":{"title":"Nessuno sa chi io sono qui-Nadie sabe que estoy aqui"},"locators":["tests/files/input.json#285"]}
+{"id":"ParseTorrentTitle-0286","filename":"L.ultima corve (1973) ITA-ENG Ac3 2.0 BDRip 1080p H264 [ArMor].mkv","expected":{"title":"L.ultima corve"},"locators":["tests/files/input.json#286"]}
+{"id":"ParseTorrentTitle-0287","filename":"La signora di Shanghai-The lady from Shanghai (1947) ITA-ENG Ac3 2.0 BDRip 1080p H264 [ArMor].mkv","expected":{"title":"La signora di Shanghai-The lady from Shanghai"},"locators":["tests/files/input.json#287"]}
+{"id":"ParseTorrentTitle-0288","filename":"The Four (2012) BluRay - 720p - [Telugu + Tamil + Hindi + Chi] - 1.1GB - ESub - TamilMV.mkv","expected":{"title":"The Four"},"locators":["tests/files/input.json#288"]}
+{"id":"ParseTorrentTitle-0289","filename":"Samrat & Co. (2014) Hindi 720p AMZN WEBRip ⭐1.2 GB⭐ 2CH ESub x264 - Shadow (BonsaiHD).mkv","expected":{"title":"Samrat & Co."},"locators":["tests/files/input.json#289"]}
+{"id":"ParseTorrentTitle-0290","filename":"Tulips in Spring 2016 Hallmark 720p HDRip X264 Solar.mkv","expected":{"title":"Tulips in Spring"},"locators":["tests/files/input.json#290"]}
+{"id":"ParseTorrentTitle-0291","filename":"Adu (2020) 720p NF WEB-DL Dual Audio [English + spanish] ⭐950 MB⭐  DD- 5.1 x265 - Shadow (BonsaiHD).mkv","expected":{"title":"Adu"},"locators":["tests/files/input.json#291"]}
+{"id":"ParseTorrentTitle-0292","filename":"When Sparks Fly 2014 Hallmark 720P HDTV X264 Solar.mkv","expected":{"title":"When Sparks Fly"},"locators":["tests/files/input.json#292"]}
+{"id":"ParseTorrentTitle-0293","filename":"The Fxxk-It List (2020) [English+Hindi - 720p - WEB HDRip - x264 - DD 5.1 - MSub - 2GB] - MAZE.mkv","expected":{"title":"The Fxxk-It List"},"locators":["tests/files/input.json#293"]}
+{"id":"ParseTorrentTitle-0294","filename":"The Twilight Saga Breaking Dawn - Part 2 (2012) (1080p BDRip x265 10bit DTS-HD MA 7.1 - r0b0t) [TAoE].mkv","expected":{"title":"The Twilight Saga Breaking Dawn - Part 2"},"locators":["tests/files/input.json#294"]}
+{"id":"ParseTorrentTitle-0295","filename":"Scooby-Doo Goes Hollywood (1980) (1080p Dvdrip AI upscale x265 10bit AAC 1.0 - Frys) [TAoE].mkv","expected":{"title":"Scooby-Doo Goes Hollywood"},"locators":["tests/files/input.json#295"]}
+{"id":"ParseTorrentTitle-0296","filename":"Sarkar 3 2017 Hindi 1080p WEBRip x264 AC3 ESubs - LOKiHD - Telly.mkv","expected":{"title":"Sarkar 3"},"locators":["tests/files/input.json#296"]}
+{"id":"ParseTorrentTitle-0297","filename":"Jagga Jagravan Joga 2020.1080p.AMZN.WEB.DL.DD.2.0.AVC.Dus.IcTv.mkv","expected":{"title":"Jagga Jagravan Joga"},"locators":["tests/files/input.json#297"]}
+{"id":"ParseTorrentTitle-0298","filename":"Sea.Monsters..Series.2.Part.11.Oceans.Most.Powerful.1080p.HDTV.x264.AAC.MVGroup.org.mp4","expected":{"title":"Sea Monsters","season":2,"episodes":[11]},"locators":["tests/files/input.json#298"]}
+{"id":"ParseTorrentTitle-0299","filename":"Dukhtar 2014 Urdu 1080p BluRay x264 DD 5.1 ESubs - LOKiHD - Telly.mkv","expected":{"title":"Dukhtar"},"locators":["tests/files/input.json#299"]}
+{"id":"ParseTorrentTitle-0300","filename":"Main Teri Tu Mera 2016 Punjabi 720p WEBRip ESubs - LMH123.mkv","expected":{"title":"Main Teri Tu Mera"},"locators":["tests/files/input.json#300"]}
+{"id":"ParseTorrentTitle-0301","filename":"RangiTaranga (2015) 720p Kannada movie HDRip.mkv","expected":{"title":"RangiTaranga"},"locators":["tests/files/input.json#301"]}
+{"id":"ParseTorrentTitle-0302","filename":"McFarland.USA.2015.1080p.BluRay.x265-RARBG.mkv","expected":{"title":"McFarland USA"},"locators":["tests/files/input.json#302"]}
+{"id":"ParseTorrentTitle-0303","filename":"Jasper.Mall.2020.1080p.BluRay.REMUX.AVC.DTS-HD.MA.5.1-FGT.mkv","expected":{"title":"Jasper Mall"},"locators":["tests/files/input.json#303"]}
+{"id":"ParseTorrentTitle-0304","filename":"Lupin.III.The.First.2019.JAPANESE.1080p.BluRay.x265-VXT.mkv","expected":{"title":"Lupin III The First"},"locators":["tests/files/input.json#304"]}
+{"id":"ParseTorrentTitle-0305","filename":"The.Rule.for.a.Vagabond.1965.JAPANESE.ENSUBBED.1080p.WEBRip.x265-VXT.mkv","expected":{"title":"The Rule for a Vagabond"},"locators":["tests/files/input.json#305"]}
+{"id":"ParseTorrentTitle-0306","filename":"Cousins.2019.PORTUGUESE.1080p.BluRay.H264.AAC-VXT.mkv","expected":{"title":"Cousins"},"locators":["tests/files/input.json#306"]}
+{"id":"ParseTorrentTitle-0307","filename":"Easy Rider  (Drama 1969)  Peter Fonda  720p  BrRip.mkv","expected":{"title":"Easy Rider"},"locators":["tests/files/input.json#307"]}
+{"id":"ParseTorrentTitle-0308","filename":"PENALTY (2019) Hindi HDRip - 720p - x264 - DD+5.1 - 1.3GB - ESub - TamilMV.mkv","expected":{"title":"PENALTY"},"locators":["tests/files/input.json#308"]}
+{"id":"ParseTorrentTitle-0309","filename":"Wasp Network (2019) HDRip 720p [Hindi-Dub] Dual-Audio x264.mkv","expected":{"title":"Wasp Network"},"locators":["tests/files/input.json#309"]}
+{"id":"ParseTorrentTitle-0310","filename":"The.Gentlemen.2019.576p.DQLDR.BRRIP.mkv","expected":{"title":"The Gentlemen"},"locators":["tests/files/input.json#310"]}
+{"id":"ParseTorrentTitle-0311","filename":"Nicos.Menu.Mission.S01E01.WEB.h264-WEBTUBE[TGx].mkv","expected":{"title":"Nicos Menu Mission","season":1,"episodes":[1]},"locators":["tests/files/input.json#311"]}
+{"id":"ParseTorrentTitle-0312","filename":"If.Loving.You.Is.Wrong.S05E11.I.Need.A.Hero.480p.x264-mSD[eztv].mkv","expected":{"title":"If Loving You Is Wrong","season":5,"episodes":[11]},"locators":["tests/files/input.json#312"]}
+{"id":"ParseTorrentTitle-0313","filename":"Digimon Adventure (2020) - S01E05-Judas[TGx].mkv","expected":{"title":"Digimon Adventure","season":1,"episodes":[5]},"locators":["tests/files/input.json#313"]}
+{"id":"ParseTorrentTitle-0314","filename":"Kavali (2020) 720p Hindi Dubbed WEBHD 450MB - MovCr.mkv","expected":{"title":"Kavali"},"locators":["tests/files/input.json#314"]}
+{"id":"ParseTorrentTitle-0315","filename":"Gangs.Of.London.S01E01.Episodio.01.ITA.ENG.1080p.AHDTVMux.x264-Morpheus.mkv","expected":{"title":"Gangs Of London","season":1,"episodes":[1]},"locators":["tests/files/input.json#315"]}
+{"id":"ParseTorrentTitle-0316","filename":"Fear.the.Walking.Dead.S05E09.Canale.4.ITA.ENG.1080p.Bluray.x264-MeM.mkv","expected":{"title":"Fear the Walking Dead","season":5,"episodes":[9]},"locators":["tests/files/input.json#316"]}
+{"id":"ParseTorrentTitle-0317","filename":"2nd.Chance.Charlie.S01E05.720p.HDTV.x264-FiHTV[eztv].mkv","expected":{"title":"2nd Chance Charlie","season":1,"episodes":[5]},"locators":["tests/files/input.json#317"]}
+{"id":"ParseTorrentTitle-0318","filename":"Police.Ten.7.S27E15.HDTV.x264-FiHTV[eztv].mkv","expected":{"title":"Police Ten 7","season":27,"episodes":[15]},"locators":["tests/files/input.json#318"]}
+{"id":"ParseTorrentTitle-0319","filename":"Nude - International Cut (2018) 720p WEB Rip Dual Audios [ HIN, MARATHI ].mkv","expected":{"title":"Nude"},"locators":["tests/files/input.json#319"]}
+{"id":"ParseTorrentTitle-0320","filename":"X-men The Last Stand (2006) (1080p BluRay x265 HEVC 10bit AAC 6.1 Vyndros).mkv","expected":{"title":"X-men The Last Stand"},"locators":["tests/files/input.json#320"]}
+{"id":"ParseTorrentTitle-0321","filename":"The Kissing Bandit (Comedy West. 1948) Frank Sinatra 720p HD.mkv","expected":{"title":"The Kissing Bandit"},"locators":["tests/files/input.json#321"]}
+{"id":"ParseTorrentTitle-0322","filename":"The King of Comedy 1982 DVD9 PAL-iCMAL.mkv","expected":{"title":"The King of Comedy"},"locators":["tests/files/input.json#322"]}
+{"id":"ParseTorrentTitle-0323","filename":"The Mouse on the Moon [1963 - UK] comedy.mkv","expected":{"title":"The Mouse on the Moon"},"locators":["tests/files/input.json#323"]}
+{"id":"ParseTorrentTitle-0324","filename":"Romantic.Comedy.2019.1080p.AMZN.WEBRip.DDP2.0.x264-TEPES[TGx].mkv","expected":{"title":"Romantic Comedy"},"locators":["tests/files/input.json#324"]}
+{"id":"ParseTorrentTitle-0325","filename":"Sugarfoot (Action Western 1951) Randolph Scott.mkv","expected":{"title":"Sugarfoot"},"locators":["tests/files/input.json#325"]}
+{"id":"ParseTorrentTitle-0326","filename":"Valeries.Home.Cooking.S11E10.Lights.Camera.Eat.iNTERNAL.720p.WEB.h264-ROBOTS[eztv].mkv","expected":{"title":"Valeries Home Cooking","season":11,"episodes":[10]},"locators":["tests/files/input.json#326"]}
+{"id":"ParseTorrentTitle-0327","filename":"American.Monster.S05E06.My.Body.720p.ID.WEB-DL.AAC2.0.x264-BOOP[eztv].mkv","expected":{"title":"American Monster","season":5,"episodes":[6]},"locators":["tests/files/input.json#327"]}
+{"id":"ParseTorrentTitle-0328","filename":"Professor Marston and the Wonder Women (2017) - H264 Ita Eng Deu Esp Ac3 5.1 Multisub - DVDRip - by SnakeSPL MIRCrew.mkv","expected":{"title":"Professor Marston and the Wonder Women"},"locators":["tests/files/input.json#328"]}
+{"id":"ParseTorrentTitle-0329","filename":"Extraterrestrial.2011.BluRay.1080i.DTS-HD.MA.5.1.AVC.REMUX-FraMeSToR.mkv","expected":{"title":"Extraterrestrial"},"locators":["tests/files/input.json#329"]}
+{"id":"ParseTorrentTitle-0330","filename":"Magnum.P.I.2018.S03E04.720p.HDTV.x264-SYNCOPY.mkv","expected":{"title":"Magnum P.I.","season":3,"episodes":[4]},"locators":["tests/files/input.json#330"]}
+{"id":"ParseTorrentTitle-0331","filename":"Friends.S09E23E24.720p.BluRay.DD5.1.x264-NTb.mkv","expected":{"title":"Friends","season":9,"episodes":[23,24]},"locators":["tests/files/input.json#331"]}
+{"id":"ParseTorrentTitle-0332","filename":"Shrek.2.2004.1080p.BluRay.x264.YIFY.srt","expected":{"title":"Shrek 2"},"locators":["tests/files/input.json#332"]}
+{"id":"ParseTorrentTitle-0333","filename":"Accepted.2006.720p.HDDVD.DD5.1.x264-EbP.mkv","expected":{"title":"Accepted"},"locators":["tests/files/input.json#333"]}
+{"id":"ParseTorrentTitle-0334","filename":"Its.Always.Sunny.In.Philadelphia.S12.1080p.Amazon.WEB-DL.DD+2.0.H.264-CtrlHD.mkv","expected":{"title":"Its Always Sunny In Philadelphia","season":12},"locators":["tests/files/input.json#334"]}
+{"id":"ParseTorrentTitle-0335","filename":"Animals.S01.1080p.HBO.WEBRip.DD5.1.H.264-monkee.mkv","expected":{"title":"Animals","season":1},"locators":["tests/files/input.json#335"]}
+{"id":"ParseTorrentTitle-0336","filename":"SpongeBob.SquarePants.S02.iT.WEB-DL.AAC2.0.H.264-NOGRP.mkv","expected":{"title":"SpongeBob SquarePants","season":2},"locators":["tests/files/input.json#336"]}
+{"id":"ParseTorrentTitle-0337","filename":"The.Shivering.Truth.S01.1080p.AS.WEB-DL.AAC2.0.H.264-BTN.mkv","expected":{"title":"The Shivering Truth","season":1},"locators":["tests/files/input.json#337"]}
+{"id":"ParseTorrentTitle-0338","filename":"Letterkenny.S05.720p.CRAV.WEB-DL.AAC2.0.H.264-BTW.mkv","expected":{"title":"Letterkenny","season":5},"locators":["tests/files/input.json#338"]}
+{"id":"ParseTorrentTitle-0339","filename":"Workaholics.S07.1080p.CC.WEBRip.AAC2.0.x264-BTW.mkv","expected":{"title":"Workaholics","season":7},"locators":["tests/files/input.json#339"]}
+{"id":"ParseTorrentTitle-0340","filename":"HarmonQuest.S01.1080p.SESO.WEBRip.AAC2.0.x264-BTW.mkv","expected":{"title":"HarmonQuest","season":1},"locators":["tests/files/input.json#340"]}
+{"id":"ParseTorrentTitle-0341","filename":"Bee.and.Puppycat.S01.1080p.VRV.WEB-DL.x264-Bernd_Lauert.mkv","expected":{"title":"Bee and Puppycat","season":1},"locators":["tests/files/input.json#341"]}
+{"id":"ParseTorrentTitle-0342","filename":"A.P.Bio.S03.1080p.PCOK.WEB-DL.DDP5.0.x264-NTb.mkv","expected":{"title":"A P Bio","season":3},"locators":["tests/files/input.json#342"]}
+{"id":"ParseTorrentTitle-0343","filename":"Star.Trek.Discovery.S01E01.The.Vulcan.Hello.540p.CBS.WEB-DL.AAC2.0.x264-AJP69.mkv","expected":{"title":"Star Trek Discovery","season":1,"episodes":[1]},"locators":["tests/files/input.json#343"]}
+{"id":"ParseTorrentTitle-0344","filename":"IMAX.Blue.Planet.1990.1080p.BluRay.REMUX.VC-1.TrueHD.5.1-EPSiLON.mkv","expected":{"title":"IMAX Blue Planet"},"locators":["tests/files/input.json#344"]}
+{"id":"ParseTorrentTitle-0345","filename":"John.Wick.Chapter.2.2017.720p.BluRay.DD-EX.x264-TayTO.mkv","expected":{"title":"John Wick Chapter 2"},"locators":["tests/files/input.json#345"]}
+{"id":"ParseTorrentTitle-0346","filename":"Archer.S02.1080p.BluRay.DTSMA.AVC.Remux.mkv","expected":{"title":"Archer","season":2},"locators":["tests/files/input.json#346"]}
+{"id":"ParseTorrentTitle-0347","filename":"Peaky.Blinders.S01.720p.BluRay.FLAC2.0.x264-DON.mkv","expected":{"title":"Peaky Blinders","season":1},"locators":["tests/files/input.json#347"]}
+{"id":"ParseTorrentTitle-0348","filename":"Ghost.Stories.S01.DVDRip.OGG.x264-Exiled-Destiny.mkv","expected":{"title":"Ghost Stories","season":1},"locators":["tests/files/input.json#348"]}
+{"id":"ParseTorrentTitle-0349","filename":"Rick.Steins.Road.To.Mexico.S01E01.720p.iP.WEB-DL.AAC2.0.H.264-RTN.mkv","expected":{"title":"Rick Steins Road To Mexico","season":1,"episodes":[1]},"locators":["tests/files/input.json#349"]}
+{"id":"ParseTorrentTitle-0350","filename":"Road.to.the.NHL.Winter.Classic.S07E01.Rangers.vs.Sabres.Part1.1080p.REPACK.NBC.WEB-DL.AAC2.0.H.264-BTW.mkv","expected":{"title":"Road to the NHL Winter Classic","season":7,"episodes":[1]},"locators":["tests/files/input.json#350"]}
+{"id":"ParseTorrentTitle-0351","filename":"Robert.Kirkmans.Secret.History.of.Comics.S01E01.The.Mighty.Misfits.Who.Made.Marvel.1080p.AMC.WEB-DL.AAC2.0.H.264-BOOP.mkv","expected":{"title":"Robert Kirkmans Secret History of Comics","season":1,"episodes":[1]},"locators":["tests/files/input.json#351"]}
+{"id":"ParseTorrentTitle-0352","filename":"Ready.Jet.Go.S01E12.Chore.Day.720p.PBS.WEBRip.AAC2.0.x264-SynHD.mkv","expected":{"title":"Ready Jet Go","season":1,"episodes":[12]},"locators":["tests/files/input.json#352"]}
+{"id":"ParseTorrentTitle-0353","filename":"Philip.K.Dicks.Electric.Dreams.S01E01.The.Hood.Maker.STAN.WEB-DL.AAC2.0.H.264-BTW.mkv","expected":{"title":"Philip K Dicks Electric Dreams","season":1,"episodes":[1]},"locators":["tests/files/input.json#353"]}
+{"id":"ParseTorrentTitle-0354","filename":"Octonauts.S04E15.The.Great.Swamp.Search.720p.DSNY.WEBRip.AAC2.0.x264-RTN.mkv","expected":{"title":"Octonauts","season":4,"episodes":[15]},"locators":["tests/files/input.json#354"]}
+{"id":"ParseTorrentTitle-0355","filename":"Nowhere.Fast.S01E01.RTE.WEB-DL.AAC2.0.H.264-RTN.mkv","expected":{"title":"Nowhere Fast","season":1,"episodes":[1]},"locators":["tests/files/input.json#355"]}
+{"id":"ParseTorrentTitle-0356","filename":"New.Game.S02.CR.WEB-DL.AAC2.0.x264-HorribleSubs.mkv","expected":{"title":"New Game","season":2},"locators":["tests/files/input.json#356"]}
+{"id":"ParseTorrentTitle-0357","filename":"Mystery.of.the.Lost.Islands.S01E01.Shark.Island.1080p.ANPL.WEB-DL.AAC2.0.x264-BOOP.mkv","expected":{"title":"Mystery of the Lost Islands","season":1,"episodes":[1]},"locators":["tests/files/input.json#357"]}
+{"id":"ParseTorrentTitle-0358","filename":"Mr.Mercedes.S01E01.Pilot.DTV.WEB-DL.DD2.0.x264-BTW.mkv","expected":{"title":"Mr Mercedes","season":1,"episodes":[1]},"locators":["tests/files/input.json#358"]}
+{"id":"ParseTorrentTitle-0359","filename":"Most.Expensivest.S01E01.Treat.Yo.Self.1080p.VICE.WEB-DL.AAC2.0.x264-BOOP.mkv","expected":{"title":"Most Expensivest","season":1,"episodes":[1]},"locators":["tests/files/input.json#359"]}
+{"id":"ParseTorrentTitle-0360","filename":"[Anonymous] Non Non Biyori [BD 1080p 10bit H.264 FLAC].mkv","expected":{"title":"Non Non Biyori"},"locators":["tests/files/input.json#360"]}
+{"id":"ParseTorrentTitle-0361","filename":"[Arjix] Darling in the Franxx [BD-Remux].mkv","expected":{"title":"Darling in the Franxx"},"locators":["tests/files/input.json#361"]}
+{"id":"ParseTorrentTitle-0362","filename":"[BDremux] One Piece Movies Collection.mkv","expected":{"title":"One Piece Movies Collection"},"locators":["tests/files/input.json#362"]}
+{"id":"ParseTorrentTitle-0363","filename":"[JySzE] Naruto [v2] [R2J] [VFR] [Dual Audio] [Complete] [Extras] [x264].mkv","expected":{"title":"Naruto"},"locators":["tests/files/input.json#363"]}
+{"id":"ParseTorrentTitle-0364","filename":"Attack.on.Titan.S01.S02.S03.1080p.Blu-Ray.Remux.Dual-Audio.TrueHD.mkv","expected":{"title":"Attack on Titan"},"locators":["tests/files/input.json#364"]}
+{"id":"ParseTorrentTitle-0365","filename":"Black Clover S01 USBD REMUX.mkv","expected":{"title":"Black Clover","season":1},"locators":["tests/files/input.json#365"]}
+{"id":"ParseTorrentTitle-0366","filename":"Hero Mask S1 + S2 + Extras [npz][US BD REMUX, 1080p].mkv","expected":{"title":"Hero Mask"},"locators":["tests/files/input.json#366"]}
+{"id":"ParseTorrentTitle-0367","filename":"[CBT] Nisekoi S1+S2 [BDrip 1920x1080 x264 FLAC].mkv","expected":{"title":"Nisekoi"},"locators":["tests/files/input.json#367"]}
+{"id":"ParseTorrentTitle-0368","filename":"[YURI] Kimi no Suizou o Tabetai [BD1080p HEVC FLAC][Dual Audio]  v4.mkv","expected":{"title":"Kimi no Suizou o Tabetai"},"locators":["tests/files/input.json#368"]}
+{"id":"ParseTorrentTitle-0369","filename":"[FFF-Remux][Batch] Accel World 1-24 Dual-Audio 1080p FLAC.mkv","expected":{"title":"Accel World","season":1,"episodes":[24]},"locators":["tests/files/input.json#369"]}
+{"id":"ParseTorrentTitle-0370","filename":"The Djinn 2021 1080p BRRip DD5 1 X 264-EVO.mkv","expected":{"title":"The Djinn"},"locators":["tests/files/input.json#370"]}
+{"id":"ParseTorrentTitle-0371","filename":"Hive [2021 - Albania] drama.mkv","expected":{"title":"Hive"},"locators":["tests/files/input.json#371"]}
+{"id":"ParseTorrentTitle-0372","filename":"Souad [2021 - Egypt] drama.mkv","expected":{"title":"Souad"},"locators":["tests/files/input.json#372"]}
+{"id":"ParseTorrentTitle-0373","filename":"Swinki [2009 - Poland] drama.mkv","expected":{"title":"Swinki"},"locators":["tests/files/input.json#373"]}
+{"id":"ParseTorrentTitle-0374","filename":"Dead Heat on a Merry Go Round [1966 - USA] thriller.mkv","expected":{"title":"Dead Heat on a Merry Go Round"},"locators":["tests/files/input.json#374"]}
+{"id":"ParseTorrentTitle-0375","filename":"Justified - Season 1 to 6 - Mp4 x264 AC3 1080p.mkv","expected":{"title":"Justified"},"locators":["tests/files/input.json#375"]}
+{"id":"ParseTorrentTitle-0376","filename":"Movie 43 (2013) 720p BluRay x264 -[MoviesFD].mkv","expected":{"title":"Movie 43"},"locators":["tests/files/input.json#376"]}
+{"id":"ParseTorrentTitle-0377","filename":"Mommy (2014) French 720p BluRay x264 -[MoviesFD].mkv","expected":{"title":"Mommy"},"locators":["tests/files/input.json#377"]}
+{"id":"ParseTorrentTitle-0378","filename":"Rendez Vous.2015.DUBBED.1080p.WEBRip.x265-R4RBG[TGx].mkv","expected":{"title":"Rendez Vous."},"locators":["tests/files/input.json#378"]}
+{"id":"ParseTorrentTitle-0379","filename":"The Best Offer.mkv","expected":{"title":"The Best Offer"},"locators":["tests/files/input.json#379"]}
+{"id":"ParseTorrentTitle-0380","filename":"What.If...2010.1080p.WEB-DL.DDP2.0.H264.mkv","expected":{"title":"What If..."},"locators":["tests/files/input.json#380"]}
+{"id":"ParseTorrentTitle-0381","filename":"Eu.gosto.do.Homem-Aranha.....y.dai.1080p.AAC2.0.H264.mkv","expected":{"title":"Eu gosto do Homem-Aranha... y dai"},"locators":["tests/files/input.json#381"]}
+{"id":"ParseTorrentTitle-0382","filename":"tick.tick...BOOM.mp4","expected":{"title":"tick tick...BOOM"},"locators":["tests/files/input.json#382"]}
+{"id":"ParseTorrentTitle-0383","filename":"Sons of Anarchy Season 3 Complete 1280 x 720 x264 Phun Psyz.mkv","expected":{"title":"Sons of Anarchy","season":3},"locators":["tests/files/input.json#383"]}
+{"id":"ParseTorrentTitle-0384","filename":"Lollapalooza.2022.Cat.Dealers.1080p.WEB-DL.AAC2.0.x264.mkv","expected":{"title":"Lollapalooza"},"locators":["tests/files/input.json#384"]}
+{"id":"ParseTorrentTitle-0385","filename":"Crazy4TV.com - Dark Matter Season 1 S01 720p BluRay x265 HEVC Crazy4ad.mkv","expected":{"title":"Dark Matter","season":1},"locators":["tests/files/input.json#385"]}
+{"id":"ParseTorrentTitle-0386","filename":"www.Torrenting.com - Presque.2021.FRENCH.1080p.WEB.H264-SEiGHT.mkv","expected":{"title":"Presque"},"locators":["tests/files/input.json#386"]}
+{"id":"ParseTorrentTitle-0387","filename":"www.1TamilBlasters.sbs - Lucky Man (2023) [Tamil - 720p HQ HDRip - HEVC - x265 - [DDP5.1 (192Kbps) + AAC] - 900MB - ESub].mkv","expected":{"title":"Lucky Man"},"locators":["tests/files/input.json#387"]}
+{"id":"ParseTorrentTitle-0388","filename":"www.1TamilBlasters.art - Sultan of Delhi (2023) S01EP(01-09) [HQ HDRip - x264 - [Tam + Mal + Tel + Kan] - AAC - 1.2GB - ESub].mkv","expected":{"title":"Sultan of Delhi","season":1,"episodes":[1,2,3,4,5,6,7,8,9]},"locators":["tests/files/input.json#388"]}
+{"id":"ParseTorrentTitle-0389","filename":"Mission.Impossible.1996.Custom.Audio.1080p.PL-Spedboy.mkv","expected":{"title":"Mission Impossible"},"locators":["tests/files/input.json#389"]}
+{"id":"ParseTorrentTitle-0390","filename":"Black.Rain.1989.MULTi.1080p.BluRay.REMUX.MPEG-2.DTS-ES.6.1-LTS.mkv","expected":{"title":"Black Rain"},"locators":["tests/files/input.json#390"]}
+{"id":"ParseTorrentTitle-0391","filename":"Bolt.2008.MULTI.BluRay.3D.1080p.AVC.DTS-HD.MA.DD.EX.5.1-SnOoP-UPR.iso","expected":{"title":"Bolt"},"locators":["tests/files/input.json#391"]}
+{"id":"ParseTorrentTitle-0392","filename":"Casino.1995.MULTi.REMUX.2160p.UHD.Blu-ray.HDR.HEVC.DTS-X7.1-DENDA.mkv","expected":{"title":"Casino"},"locators":["tests/files/input.json#392"]}
+{"id":"ParseTorrentTitle-0393","filename":"Seinfeld.S04E23E24.The.Pilot.FiNAL.MULTi.1080p.NF.WEB-DL.HE-AAC2.0.H264-Ralf.mkv","expected":{"title":"Seinfeld","season":4,"episodes":[23,24]},"locators":["tests/files/input.json#393"]}
+{"id":"ParseTorrentTitle-0394","filename":"Escape.Room.Tournament.of.Champions.2021.PL.EXTENDED.1080p.BRRip.HE-AACv2.AV1.mkv","expected":{"title":"Escape Room Tournament of Champions"},"locators":["tests/files/input.json#394"]}
+{"id":"ParseTorrentTitle-0395","filename":"Steven Universe.mkv","expected":{"title":"Steven Universe"},"locators":["tests/files/input.json#395"]}
+{"id":"ParseTorrentTitle-0396","filename":"The Amazing World of Gumball.mkv","expected":{"title":"The Amazing World of Gumball"},"locators":["tests/files/input.json#396"]}
+{"id":"ParseTorrentTitle-0397","filename":"Avatar The Last Airbender - The Complete Series 1080p [HEVC AAC] - SEPH1.mkv","expected":{"title":"Avatar The Last Airbender"},"locators":["tests/files/input.json#397"]}
+{"id":"ParseTorrentTitle-0398","filename":"The Inbetweeners Complete Collection.mkv","expected":{"title":"The Inbetweeners"},"locators":["tests/files/input.json#398"]}
+{"id":"ParseTorrentTitle-0399","filename":"The Sopranos - The Complete Series (Season 1, 2, 3, 4, 5 & 6) + Extras.mkv","expected":{"title":"The Sopranos"},"locators":["tests/files/input.json#399"]}
+{"id":"ParseTorrentTitle-0400","filename":"The.Walking.Dead.S06E07.SUBFRENCH.HDTV.x264-AMB3R.mkv","expected":{"title":"The Walking Dead","season":6,"episodes":[7]},"locators":["tests/files/input.json#400"]}
+{"id":"ParseTorrentTitle-0401","filename":"The Good German (2006).VOSTFR.720p.WEBDL.h264.aac.mkv","expected":{"title":"The Good German"},"locators":["tests/files/input.json#401"]}
+{"id":"ParseTorrentTitle-0402","filename":"www.Torrenting.com   -    Anatomy Of A Fall (2023).mkv","expected":{"title":"Anatomy Of A Fall"},"locators":["tests/files/input.json#402"]}
+{"id":"ParseTorrentTitle-0403","filename":"Eu.gosto.do.Homem-Aranha.e.dai.1080p.AAC2.0.H264.mkv","expected":{"title":"Eu gosto do Homem-Aranha e dai"},"locators":["tests/files/input.json#403"]}
+{"id":"ParseTorrentTitle-0404","filename":"www.1TamilBlasters.lat - Thuritham (2023) [Tamil - 2K QHD AVC UNTOUCHED - x264 - AAC - 3.4GB - ESub].mkv","expected":{"title":"Thuritham"},"locators":["tests/files/input.json#404"]}
+{"id":"ParseTorrentTitle-0405","filename":"www.1TamilMV.world - Raja Vikramarka (2024) Tamil HQ HDRip - 400MB - x264 - AAC - ESub.mkv","expected":{"title":"Raja Vikramarka"},"locators":["tests/files/input.json#405"]}
+{"id":"ParseTorrentTitle-0406","filename":"www.1TamilMV.world - Kotha Rangula Prapancham (2024) Telugu HQ PreDVD - 700MB - x264 - HQ Clean Aud.mkv","expected":{"title":"Kotha Rangula Prapancham"},"locators":["tests/files/input.json#406"]}
+{"id":"ParseTorrentTitle-0407","filename":"The.Lord.of.the.Rings.Extended.Edition.2001.1080p.BluRay.x264.DTS-WiKi.mkv","expected":{"title":"The Lord of the Rings"},"locators":["tests/files/input.json#407"]}

@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>MediaNameTrainer.Standalone</AssemblyName>
+    <RootNamespace>MediaNameTrainer.Standalone</RootNamespace>
+    <!-- Keep the assembly identity used by existing clients. The product and package versions advance. -->
+    <AssemblyVersion>87.0.0.0</AssemblyVersion>
+    <Version>1.2.1</Version>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <DebugType>none</DebugType>
+    <IsPackable>false</IsPackable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="MediaNameParser.cs" />
+  </ItemGroup>
+</Project>

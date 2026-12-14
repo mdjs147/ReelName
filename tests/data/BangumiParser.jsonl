@@ -1,0 +1,12 @@
+{"id":"BangumiParser-0001","filename":"【我推的孩子】","expected":{"title":"【我推的孩子】"},"locators":["tests/test_full_width_brackets.py#L16"]}
+{"id":"BangumiParser-0002","filename":"【我推的孩子】 第一季","expected":{"title":"【我推的孩子】 第一季"},"locators":["tests/test_full_width_brackets.py#L17"]}
+{"id":"BangumiParser-0003","filename":"[字幕组] 【我推的孩子】 [01-11][1080p]","expected":{"title":"【我推的孩子】"},"locators":["tests/test_full_width_brackets.py#L18"]}
+{"id":"BangumiParser-0004","filename":"[LoliHouse] 【我推的孩子】 第二季 [WebRip 1080p HEVC-10bit AACx2]","expected":{"title":"【我推的孩子】 第二季"},"locators":["tests/test_full_width_brackets.py#L20"]}
+{"id":"BangumiParser-0005","filename":"【间谍过家家】 SPY×FAMILY","expected":{"title":"【间谍过家家】 SPY×FAMILY"},"locators":["tests/test_full_width_brackets.py#L22"]}
+{"id":"BangumiParser-0006","filename":"[北宇治字幕组] 【电锯人】 [01-12][WebRip 1080p]","expected":{"title":"【电锯人】"},"locators":["tests/test_full_width_brackets.py#L24"]}
+{"id":"BangumiParser-0007","filename":"[字幕组] 进击的巨人 [01-12][1080p]","expected":{"title":"进击的巨人"},"locators":["tests/test_full_width_brackets.py#L36"]}
+{"id":"BangumiParser-0008","filename":"[LoliHouse] 坂本日常 SAKAMOTO DAYS [WebRip 1080p HEVC-10bit]","expected":{"title":"坂本日常 SAKAMOTO DAYS"},"locators":["tests/test_full_width_brackets.py#L38"]}
+{"id":"BangumiParser-0009","filename":"关于我转生变成史莱姆这档事 第三季","expected":{"title":"关于我转生变成史莱姆这档事 第三季"},"locators":["tests/test_full_width_brackets.py#L40"]}
+{"id":"BangumiParser-0010","filename":"【我推的孩子】 01.mkv","expected":{"title":"【我推的孩子】"},"locators":["tests/test_full_width_brackets.py#L52"]}
+{"id":"BangumiParser-0011","filename":"[LoliHouse] 【间谍过家家】 第二季 - 01 [WebRip 1080p].mkv","expected":{"title":"【间谍过家家】 第二季"},"locators":["tests/test_full_width_brackets.py#L53"]}
+{"id":"BangumiParser-0012","filename":"【电锯人】 Chainsaw Man - 12 [1080p].mkv","expected":{"title":"【电锯人】 Chainsaw Man"},"locators":["tests/test_full_width_brackets.py#L55"]}

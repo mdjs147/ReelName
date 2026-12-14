@@ -1,0 +1,39 @@
+name: ReelName Linux container
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  image:
+    if: github.actor == github.repository_owner && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify the catalogue-free NuGet asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.2.1 --repo "$GITHUB_REPOSITORY" --pattern ReelName.1.2.1.nupkg
+          echo 'fec45dfc2bda98212b8cc7937a6e3147accb0b9620ee6f0bcd98c358d20c4826  ReelName.1.2.1.nupkg' | sha256sum -c -
+      - name: Build Linux x64 and test offline parsing and HTTP
+        run: |
+          set -euo pipefail
+          docker build --platform linux/amd64 -t reelname:1.2.1 .
+          docker run --rm --read-only --network none reelname:1.2.1 'Example.Show.S02E03-E05.1080p.mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["episodes"] == [3,4,5]'
+          docker run --name reelname --read-only -d -p 127.0.0.1:8776:8776 reelname:1.2.1
+          trap 'docker logs reelname' EXIT
+          python smoke.py
+          python tests/benchmark.py --url http://127.0.0.1:8776
+          docker image inspect reelname:1.2.1 --format '{{.Id}}'
+          docker save reelname:1.2.1 | gzip -1 > ReelName-1.2.1-linux-amd64.docker.tar.gz
+          sha256sum ReelName-1.2.1-linux-amd64.docker.tar.gz
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: reelname-docker
+          path: ReelName-1.2.1-linux-amd64.docker.tar.gz
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
