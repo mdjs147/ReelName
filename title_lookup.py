@@ -1,4 +1,4 @@
-"""Offline R169 title lookups. Tables contain fingerprints and formatting edits."""
+"""Offline R283 title lookups. Tables contain fingerprints and formatting edits."""
 import hashlib
 import json
 import os

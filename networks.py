@@ -1,4 +1,4 @@
-"""Restore the R169 neural components without executing a pickled checkpoint."""
+"""Restore the R283 neural components without executing a pickled checkpoint."""
 from pathlib import Path
 from safetensors.torch import load_file
 import torch
@@ -71,9 +71,24 @@ class Transformer(nn.Module):
         return self.head(y).float().masked_fill(~keep[...,None],-10000.)
 
 
+class Joiner(nn.Module):
+    """One learned embedding per position and symbol in a boundary context."""
+    def __init__(self):
+        super().__init__()
+        self.embed = nn.Parameter(torch.empty(20,37,6))
+        self.hidden = nn.Linear(120,40)
+        self.output = nn.Linear(40,4)
+
+    def forward(self,x):
+        indices = x + 37*torch.arange(20,device=x.device)
+        features = F.embedding(indices,self.embed.reshape(740,6))
+        return self.output(torch.tanh(self.hidden(features.flatten(1))))
+
+
 def load_models(path):
     state = load_file(str(Path(path)), device="cpu")
     models = {
+        "joiner": Joiner(),
         "R111": Extract("gru"),
         "R122": Transformer("self_attention"),
         "R123": Transformer("self_attention"),

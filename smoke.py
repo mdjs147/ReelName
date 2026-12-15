@@ -8,7 +8,7 @@ base = "http://127.0.0.1:8776"
 for n in range(90):
     try:
         with urlopen(base + "/health", timeout=4) as res:
-            assert json.load(res) == {"ready": True, "version": "1.2.2", "model": "R169"}
+            assert json.load(res) == {"ready": True, "version": "1.3.0", "model": "R283"}
         break
     except OSError:
         time.sleep(1)

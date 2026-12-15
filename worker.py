@@ -1,4 +1,4 @@
-"""Offline worker. Only the verified, local R169 runtime is imported."""
+"""Offline worker. Only the verified, local R283 runtime is imported."""
 from hashlib import sha256
 import json
 import os
@@ -10,16 +10,20 @@ ROOT = Path(__file__).resolve().parent
 
 def load():
     release = json.loads((ROOT / "model/release.json").read_bytes())
-    if (release["training_version"], release["release_version"]) != ("R169", "1.2.2"):
-        raise ValueError("Expected ReelName 1.2.2 (R169)")
+    if (release["training_version"], release["release_version"]) != ("R283", "1.3.0"):
+        raise ValueError("Expected ReelName 1.3.0 (R283)")
     manifest = json.loads((ROOT / "model/manifest.json").read_bytes())
     for key, expected in manifest["files"].items():
         path = (ROOT / key).resolve()
         if not path.is_relative_to(ROOT) or sha256(path.read_bytes()).hexdigest() != expected:
             raise ValueError("ReelName component failed verification: " + key)
     os.environ["OPENBLAS_NUM_THREADS"] = "1"
-    from stage153.runtime import Parser
-    return Parser("R169", device="cpu")
+    from title_lookup import ENABLED
+    if not ENABLED:
+        from stage153.runtime import Parser
+        return Parser("R169", device="cpu")
+    from stage283.runtime import Parser
+    return Parser(device="cpu")
 
 
 def reply(value):

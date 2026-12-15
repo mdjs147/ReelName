@@ -1,41 +1,46 @@
-name: ReelName Linux container
+name: Verify ReelName 1.3.0 release
 on:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   image:
-    if: github.actor == github.repository_owner && github.ref == 'refs/heads/main'
+    if: github.actor == github.repository_owner && github.ref == 'refs/heads/main' && github.repository == 'mdjs147/ReelName' && github.event.repository.private == false
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
-      - name: Verify the indexed NuGet asset
+      - name: Download the approved release assets and verify all seven digests
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download v1.2.2 --repo "$GITHUB_REPOSITORY" --pattern ReelName.1.2.2.nupkg
-          echo 'da01351fb68bbb7c1a943f45e5503d9db55c221ff339967f30b4e8262cd16e6a  ReelName.1.2.2.nupkg' | sha256sum -c -
-      - name: Build Linux x64 and test offline parsing and HTTP
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/release"
+          cd "$RUNNER_TEMP/release"
+          download() {
+            gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$1" > "$2"
+            echo "$3  $2" | sha256sum --check -
+          }
+          download 882999293 ReelName-1.3.0-linux-amd64.docker.tar.gz b03e883ffa964e16bc1e3a136e2b22badcae6196fd6454a880dd5e2a3cdb854b
+          download 883011824 ReelName-1.3.0-onnx.zip 49d91c33151075b5d9a0ceccbe28f7ea1a10e0308a50138afd8002acd0eb7633
+          download 883012165 ReelName-1.3.0-tests.zip 0a35411ee9287e8355bf0b366788f1ab666359c8cf9030f2863822ec8a517fc2
+          download 883010178 ReelName-1.3.0-win-x64.zip acf8ded927edc2c7df752dd49d06470a82f63361b5a9b65408f83564f8b761ff
+          download 883010240 ReelName-1.3.0.safetensors 837189d797d330645d31f7c7bb850ae5906c5eec8304f0dcd6dbf956b9a5507c
+          download 883008337 ReelName.1.3.0.nupkg e0dffa29911ce63587338865b99f01590620aa6f6c39e30d71ee8d457fa09f33
+          download 883012197 SHA256SUMS.txt 3ce1a574e0f401f2f4b0053e96ebe4b68e9b85eefdb0198e43a934f442a59589
+          sha256sum --check SHA256SUMS.txt
+          unzip -q ReelName-1.3.0-tests.zip
+      - name: Verify the shipped image, CLI, HTTP and the public fixtures
         run: |
           set -euo pipefail
-          docker build --platform linux/amd64 -t reelname:1.2.2 .
-          docker run --rm --read-only --network none reelname:1.2.2 'Example.Show.S02E03-E05.1080p.mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["episodes"] == [3,4,5]'
-          docker run --name reelname --read-only -d -p 127.0.0.1:8776:8776 reelname:1.2.2
-          trap 'docker logs reelname' EXIT
+          docker load --input "$RUNNER_TEMP/release/ReelName-1.3.0-linux-amd64.docker.tar.gz"
+          test "$(docker image inspect --format '{{.Id}}' reelname:1.3.0)" = "sha256:9f58476fa9d7b0394101207d47deb045265dace2c59e0e3f83717b63fd88787a"
+          docker run --rm --read-only --network none reelname:1.3.0 'Example.Show.S02E03-E05.1080p.mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["episodes"] == [3,4,5]'
+          docker run --name reelname --read-only -d -p 127.0.0.1:8776:8776 reelname:1.3.0
+          trap 'docker logs --tail 3 reelname; docker rm -f reelname' EXIT
           python smoke.py
-          python tests/benchmark.py --url http://127.0.0.1:8776 | tee "$RUNNER_TEMP/score.json"
-          python -c 'import json,sys; assert json.load(open(sys.argv[1])) == {"total":2659,"matched":1961,"unmatched":698}' "$RUNNER_TEMP/score.json"
-          docker run --rm --read-only --network none -e REELNAME_TITLE_INDEXES=0 reelname:1.2.2 'Mob Psycho 100 - 09 [1080p].mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["title"] == "Mob Psycho"'
-          docker image inspect reelname:1.2.2 --format '{{.Id}}'
-          docker save reelname:1.2.2 | gzip -1 > ReelName-1.2.2-linux-amd64.docker.tar.gz
-          sha256sum ReelName-1.2.2-linux-amd64.docker.tar.gz
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: reelname-docker
-          path: ReelName-1.2.2-linux-amd64.docker.tar.gz
-          retention-days: 1
-          compression-level: 0
-          if-no-files-found: error
+          python "$RUNNER_TEMP/release/tests/benchmark.py" --url http://127.0.0.1:8776 | tee "$RUNNER_TEMP/score.json"
+          python -c 'import sys,json; assert json.load(open(sys.argv[1])) == {"matched": 2584, "total": 2659, "unmatched": 75}' "$RUNNER_TEMP/score.json"
+          docker run --rm --read-only --network none -e REELNAME_TITLE_INDEXES=0 reelname:1.3.0 'Mob Psycho 100 - 09 [1080p].mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["title"] == "Mob Psycho"'

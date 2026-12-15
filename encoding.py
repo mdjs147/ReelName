@@ -1,4 +1,4 @@
-"""Raw filename -> int32 [batch, 192, 2] for the three R169 character networks."""
+"""Raw filename -> int32 [batch, 192, 2] for the three R283 character networks."""
 import numpy as np
 
 NCHAR = 8192
@@ -17,3 +17,16 @@ def encode(names):
             vals=[char_features(c) for c in f[:LENGTH-1]]
             x[i,1:len(vals)+1,:]=vals
     return x
+
+
+SYMBOLS=' abcdefghijklmnopqrstuvwxyz0123456789'
+SEP=(' ','-','’',': ')
+def context(words,i):
+    pre=' '.join(words[:i])
+    post=' '.join(words[i:])
+    seq=pre[-8:].rjust(8)+post[:8].ljust(8)
+    return [max(0,SYMBOLS.find(a.lower())) for a in seq]+[int(i==1),int(i==len(words)-1),min(len(words[i-1]),12),min(len(words[i]),12)]
+
+def encode_boundaries(words):
+    import numpy as np
+    return np.asarray([context(words,i) for i in range(1,len(words))],dtype=np.int64).reshape(-1,20)
