@@ -5,8 +5,8 @@ from zipfile import ZipFile
 import json
 import shutil
 
-EXPECTED = "e0dffa29911ce63587338865b99f01590620aa6f6c39e30d71ee8d457fa09f33"
-package = Path("ReelName.1.3.0.nupkg")
+EXPECTED = "e9d381ee3cd130c1bbe03d9f5b8fb0ad474c6396da9165b95f0bf2b9fb6e440b"
+package = Path("ReelName.1.3.1.nupkg")
 dest = Path("/opt/reelname")
 if sha256(package.read_bytes()).hexdigest() != EXPECTED:
     raise ValueError("Unexpected source package")

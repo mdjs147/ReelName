@@ -1,4 +1,4 @@
-name: Verify ReelName 1.3.0 release
+name: Verify ReelName 1.3.1 release
 on:
   workflow_dispatch:
 permissions:
@@ -23,24 +23,24 @@ jobs:
             gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$1" > "$2"
             echo "$3  $2" | sha256sum --check -
           }
-          download 882999293 ReelName-1.3.0-linux-amd64.docker.tar.gz b03e883ffa964e16bc1e3a136e2b22badcae6196fd6454a880dd5e2a3cdb854b
-          download 883011824 ReelName-1.3.0-onnx.zip 49d91c33151075b5d9a0ceccbe28f7ea1a10e0308a50138afd8002acd0eb7633
-          download 883012165 ReelName-1.3.0-tests.zip 0a35411ee9287e8355bf0b366788f1ab666359c8cf9030f2863822ec8a517fc2
-          download 883010178 ReelName-1.3.0-win-x64.zip acf8ded927edc2c7df752dd49d06470a82f63361b5a9b65408f83564f8b761ff
-          download 883010240 ReelName-1.3.0.safetensors 837189d797d330645d31f7c7bb850ae5906c5eec8304f0dcd6dbf956b9a5507c
-          download 883008337 ReelName.1.3.0.nupkg e0dffa29911ce63587338865b99f01590620aa6f6c39e30d71ee8d457fa09f33
-          download 883012197 SHA256SUMS.txt 3ce1a574e0f401f2f4b0053e96ebe4b68e9b85eefdb0198e43a934f442a59589
+          download 883715933 ReelName-1.3.1-linux-amd64.docker.tar.gz 043571f7d3de1e50479ecbd44a2bd2cacc20b4723738a1a9ae3db59327c93c4e
+          download 883730894 ReelName-1.3.1-onnx.zip a3bbbf2e73bec45d97e4a5589f2c3703df3addccec415d0d8856268047054fe7
+          download 883731744 ReelName-1.3.1-tests.zip 0a35411ee9287e8355bf0b366788f1ab666359c8cf9030f2863822ec8a517fc2
+          download 883727872 ReelName-1.3.1-win-x64.zip bf3d6b5d3cbcf44c8f3744952be742c3279d1f8c8b2112bcd0f8641f9cbfb890
+          download 883729368 ReelName-1.3.1.safetensors 4800440d214416a496ae310d6df5c8b87edfa2fb10bacdaecb0693afc6cbef9e
+          download 883727229 ReelName.1.3.1.nupkg e9d381ee3cd130c1bbe03d9f5b8fb0ad474c6396da9165b95f0bf2b9fb6e440b
+          download 883732197 SHA256SUMS.txt b8ffef8b02f0d84de84b7e4c8dd732aa8dc517ab2fdf221e2add88659fe88789
           sha256sum --check SHA256SUMS.txt
-          unzip -q ReelName-1.3.0-tests.zip
+          unzip -q ReelName-1.3.1-tests.zip
       - name: Verify the shipped image, CLI, HTTP and the public fixtures
         run: |
           set -euo pipefail
-          docker load --input "$RUNNER_TEMP/release/ReelName-1.3.0-linux-amd64.docker.tar.gz"
-          test "$(docker image inspect --format '{{.Id}}' reelname:1.3.0)" = "sha256:9f58476fa9d7b0394101207d47deb045265dace2c59e0e3f83717b63fd88787a"
-          docker run --rm --read-only --network none reelname:1.3.0 'Example.Show.S02E03-E05.1080p.mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["episodes"] == [3,4,5]'
-          docker run --name reelname --read-only -d -p 127.0.0.1:8776:8776 reelname:1.3.0
+          docker load --input "$RUNNER_TEMP/release/ReelName-1.3.1-linux-amd64.docker.tar.gz"
+          test "$(docker image inspect --format '{{.Id}}' reelname:1.3.1)" = "sha256:41bb377bec0305629df4ce09116e5e3bd2e8d1d21ea30fb93001cc9349c182ff"
+          docker run --rm --read-only --network none reelname:1.3.1 'Example.Show.S02E03-E05.1080p.mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["episodes"] == [3,4,5]'
+          docker run --name reelname --read-only -d -p 127.0.0.1:8776:8776 reelname:1.3.1
           trap 'docker logs --tail 3 reelname; docker rm -f reelname' EXIT
           python smoke.py
           python "$RUNNER_TEMP/release/tests/benchmark.py" --url http://127.0.0.1:8776 | tee "$RUNNER_TEMP/score.json"
           python -c 'import sys,json; assert json.load(open(sys.argv[1])) == {"matched": 2584, "total": 2659, "unmatched": 75}' "$RUNNER_TEMP/score.json"
-          docker run --rm --read-only --network none -e REELNAME_TITLE_INDEXES=0 reelname:1.3.0 'Mob Psycho 100 - 09 [1080p].mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["title"] == "Mob Psycho"'
+          docker run --rm --read-only --network none -e REELNAME_TITLE_INDEXES=0 reelname:1.3.1 'Mob Psycho 100 - 09 [1080p].mkv' | python -c 'import sys,json; assert json.load(sys.stdin)["title"] == "Mob Psycho"'

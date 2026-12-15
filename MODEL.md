@@ -1,17 +1,17 @@
-# ReelName 1.3.0 · R283 公开版神经网络组件
+# ReelName 1.3.1 · R283 公开版神经网络组件
 
 本版开放下载，供非商业使用，权重和计算图不含片名索引。这些组件用于研究权重、对比计算图和继续训练，不含原始数据、优化器、完整决策链或文件名真值。完整解析请使用同版本的独立程序、NuGet 或 Docker。
 
 ## Safetensors
 
-将 `ReelName-1.3.0.safetensors` 放到 `networks.py` 和 `encoding.py` 同目录。建议使用 Python 3.12、PyTorch 2.11、NumPy 2.5.4 和 safetensors 0.6.2。加载器按组严格校验所有键。
+将 `ReelName-1.3.1.safetensors` 放到 `networks.py` 和 `encoding.py` 同目录。建议使用 Python 3.12、PyTorch 2.11、NumPy 2.5.4 和 safetensors 0.6.2。加载器按组严格校验所有键。
 
 ```python
 import torch
 from encoding import encode
 from networks import load_models
 
-nets = load_models("ReelName-1.3.0.safetensors")
+nets = load_models("ReelName-1.3.1.safetensors")
 tokens = torch.from_numpy(encode(["Example.Show.S02E03.mkv"]))
 with torch.inference_mode():
     scores = nets["R111"](tokens)

@@ -1,4 +1,4 @@
-"""ReelName 1.3.0. UTF-8 command line, newline-delimited JSON and a local HTTP service."""
+"""ReelName 1.3.1. UTF-8 command line, newline-delimited JSON and a local HTTP service."""
 import argparse
 import json
 from pathlib import Path
@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path[:0] = [str(ROOT), str(ROOT / "lib")]
 from worker import load, parse
 
-VERSION = "1.3.0"
+VERSION = "1.3.1"
 MAX_BODY = 1024 * 1024
 DEFAULTS = dict(airDate=None, part=None, absolute=[], special=[], seasons=[], seasonEpisodes=[])
 BAD = {"error": "Expected a filename and optional parent, or 1 to 128 items."}
@@ -37,7 +37,9 @@ def predict(engine, request):
 
 
 def serve(engine, host, port):
-    from http.server import BaseHTTPRequestHandler, HTTPServer
+    from http.server import BaseHTTPRequestHandler
+    from transport import Busy, Dispatcher, Server
+    engine = Dispatcher(engine)
 
     class Handler(BaseHTTPRequestHandler):
         def setup(self):
@@ -73,18 +75,20 @@ def serve(engine, host, port):
                 encode(output)
             except (ValueError, UnicodeError, RecursionError):
                 return self.send_json(400, BAD)
+            except Busy:
+                return self.send_json(503, {"error": "Server busy"})
             except Exception:
                 return self.send_json(500, {"error": "Inference failed"})
             self.send_json(200, output)
 
-    with HTTPServer((host, port), Handler) as httpd:
+    with Server((host, port), Handler) as httpd:
         print(f"ReelName {VERSION} listening on {host}:{port}", file=sys.stderr, flush=True)
         httpd.serve_forever()
 
 
 def main():
     ap = argparse.ArgumentParser(prog="ReelName")
-    ap.add_argument("--version", action="version", version="ReelName 1.3.0 (R283)")
+    ap.add_argument("--version", action="version", version="ReelName 1.3.1 (R283)")
     modes = ap.add_mutually_exclusive_group(required=True)
     modes.add_argument("filename", nargs="?")
     modes.add_argument("--jsonl", action="store_true", help="One UTF-8 JSON object per line")

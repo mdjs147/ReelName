@@ -48,11 +48,60 @@ public sealed class MediaNameParser : IDisposable
     public MediaNameDetails ParseFileNameDetailed(string filename, string? parent = null) =>
         One(filename, parent, DecodeDetails);
 
+    // Synchronous callers can enqueue before taking the pipe lock. A lock owner
+    // drains already waiting singles, never sleeps to fill a batch, and keeps
+    // each caller's projection paired with its input. No additional worker.
+    private sealed class Pending(MediaNameInput input, Func<JsonElement, object> decode)
+    {
+        public readonly MediaNameInput Input = input;
+        public readonly Func<JsonElement, object> Decode = decode;
+        public object? Result;
+        public System.Runtime.ExceptionServices.ExceptionDispatchInfo? Failure;
+    }
+
+    private readonly System.Collections.Concurrent.ConcurrentQueue<Pending> _pending = new();
+
     private T One<T>(string filename, string? parent, Func<JsonElement, T> decode)
     {
         ArgumentNullException.ThrowIfNull(filename);
-        return Request([new MediaNameInput(filename, parent)], decode)[0];
+        var mine = new Pending(new MediaNameInput(filename, parent), row => decode(row)!);
+        _pending.Enqueue(mine);
+        lock (_gate)
+        {
+            while (mine.Result is null && mine.Failure is null)
+            {
+                var batch = new List<Pending>(16);
+                while (batch.Count < 16 && _pending.TryDequeue(out var next))
+                    batch.Add(next);
+                SendSingles(batch);
+            }
+            mine.Failure?.Throw();
+            return (T)mine.Result!;
+        }
     }
+
+    private void SendSingles(List<Pending> batch)
+    {
+        try
+        {
+            int index = 0;
+            var replies = Request(batch.Select(p => p.Input).ToArray(), row => batch[index++].Decode(row));
+            for (int i = 0; i < batch.Count; i++)
+                batch[i].Result = replies[i];
+        }
+        catch (InvalidOperationException) when (!_disposed && batch.Count > 1)
+        {
+            // A rejected input must not fail unrelated callers. The original
+            // Request path consumes the rejection before returning control.
+            foreach (var call in batch) SendSingles([call]);
+        }
+        catch (Exception ex)
+        {
+            foreach (var call in batch)
+                call.Failure = System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(ex);
+        }
+    }
+
 
     /// <summary>Parses in bounded batches and preserves input order, including duplicates.</summary>
     public IReadOnlyList<MediaNameDetails> ParseFileNames(IEnumerable<MediaNameInput> inputs)

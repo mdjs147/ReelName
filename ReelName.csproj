@@ -6,7 +6,7 @@
     <RootNamespace>MediaNameTrainer.Standalone</RootNamespace>
     <!-- Keep the assembly identity used by existing clients. The product and package versions advance. -->
     <AssemblyVersion>87.0.0.0</AssemblyVersion>
-    <Version>1.3.0</Version>
+    <Version>1.3.1</Version>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <DebugType>none</DebugType>

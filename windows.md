@@ -1,4 +1,4 @@
-# 映名 ReelName 1.3.0（R283）· Windows x64
+# 映名 ReelName 1.3.1（R283）· Windows x64
 
 本版开放下载，供非商业使用，默认启用本地片名索引，无需下载片名库。完整解压，保留 `runtime` 目录，不需要安装 Python 或 .NET。命令在解压目录运行。
 
@@ -18,3 +18,5 @@
 输出为 JSON。单条包含 `title`、`season`、`episodes`、`aliases`、`airDate`、`part`、`absolute`、`special`、`seasons`、`seasonEpisodes`，未知的可选值返回 `null` 或空数组。批量输出的 `results` 列表与输入顺序一致。详见 [接口和容器说明](https://github.com/mdjs147/ReelName)。许可、依赖及使用范围见 `runtime/licenses` 和 `runtime/model/release.json`。
 
 本版使用 R283 的公开索引。仅从输入恢复拼写与标点，不包含通过分集标题反查剧名或补全未知片名后缀的参考表。与内部研究版的结果可能不同。
+
+本地服务将正在等待的小请求合并为最多 16 个文件的推理批次。单个请求仍支持 128 个文件。队列满时返回 HTTP 503，请稍后重试。
