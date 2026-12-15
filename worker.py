@@ -45,14 +45,16 @@ def verify(files):
 
 def load():
     release = json.loads((ROOT / "model/release.json").read_bytes())
-    if (release["training_version"], release["release_version"]) != ("R283", "1.3.1"):
-        raise ValueError("Expected ReelName 1.3.1 (R283)")
+    if (release["training_version"], release["release_version"]) != ("R283", "1.3.2"):
+        raise ValueError("Expected ReelName 1.3.2 (R283)")
     manifest = json.loads((ROOT / "model/manifest.json").read_bytes())
     verify(manifest["files"])
     # This standalone interpreter serves more patterns than the CPython 3.12 default.
     import re
     if hasattr(re, "_MAXCACHE"):
         re._MAXCACHE = max(re._MAXCACHE, 4096)
+    if hasattr(re, "_MAXCACHE2"):
+        re._MAXCACHE2 = max(re._MAXCACHE2, 2048)
     os.environ["OPENBLAS_NUM_THREADS"] = "1"
     from title_lookup import ENABLED
     if not ENABLED:

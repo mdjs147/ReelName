@@ -69,7 +69,9 @@ class Lookup:
         self.years = years
         magic, count = HEADER.unpack_from(raw)
         self.base = BASE + count * ROW.size
-        if magic != MAGIC or self.base > len(raw):
+        from tune283.packed import Blocks
+        self.blocks = Blocks(raw, self.base) if magic == b"RN02" else None
+        if magic not in (MAGIC, b"RN02") or self.base > len(raw):
             raise ValueError("Malformed R283 index")
 
     @classmethod
@@ -83,6 +85,8 @@ class Lookup:
         if pos < 0:
             return None
         off, = struct.unpack_from("<I", self.raw, pos + 16)
+        if self.blocks is not None:
+            return self.blocks.line(off)
         pos = self.base + off
         end = self.raw.find(b"\n", pos)
         if end < 0:

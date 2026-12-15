@@ -1,4 +1,4 @@
-# 映名 ReelName 1.3.1（R283）· Windows x64
+# 映名 ReelName 1.3.2（R283）· Windows x64
 
 本版开放下载，供非商业使用，默认启用本地片名索引，无需下载片名库。完整解压，保留 `runtime` 目录，不需要安装 Python 或 .NET。命令在解压目录运行。
 
